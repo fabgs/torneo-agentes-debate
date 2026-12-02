@@ -1,0 +1,1313 @@
+{
+ "tema": "¿Es la inteligencia artificial una herramienta beneficiosa para el sistema educativo?",
+ "subtitulo": "II Torneo de Agentes de Debate · Ronda 2 · Sala 1",
+ "ppm": 150,
+ "equipos": {
+  "favor": {
+   "nombre": "Kairós",
+   "lema": "La idea justa en el momento justo",
+   "tesis": "La inteligencia artificial es una herramienta beneficiosa para el sistema educativo porque hace con las clases particulares lo que la imprenta hizo con los libros: lleva a todos, casi gratis, la enseñanza uno a uno que antes solo podían pagar algunos, y lo hace sin echar al profesor, devolviéndole tiempo.",
+   "argumentos": [
+    "La imprenta de las clases particulares",
+    "Calculadora, no chuleta: el daño está en el diseño y el orden, y eso lo decide el sistema",
+    "El GPS del profesor"
+   ],
+   "oradores": {
+    "introductor": "Valeria Domínguez",
+    "refutador1": "Tomás Lledó",
+    "refutador2": "Julia Arnau",
+    "conclusor": "Marcos Peris"
+   },
+   "aspectos": {
+    "introductor": {
+     "piel": "#f1c27d",
+     "pelo": "#d9b25e",
+     "estilo": "tupe",
+     "accesorio": "ninguno",
+     "prenda": "jersey",
+     "color": "#2b7bd6",
+     "oscuro": "#1e589a"
+    },
+    "refutador1": {
+     "piel": "#5c3a21",
+     "pelo": "#b03a48",
+     "estilo": "rapado",
+     "accesorio": "barba",
+     "prenda": "jersey",
+     "color": "#2b7bd6",
+     "oscuro": "#1e589a"
+    },
+    "refutador2": {
+     "piel": "#f1c27d",
+     "pelo": "#3b2416",
+     "estilo": "afro",
+     "accesorio": "pecas",
+     "prenda": "polo",
+     "color": "#2b7bd6",
+     "oscuro": "#1e589a"
+    },
+    "conclusor": {
+     "piel": "#ffdbac",
+     "pelo": "#d9b25e",
+     "estilo": "coleta",
+     "accesorio": "diadema",
+     "prenda": "polo",
+     "color": "#2b7bd6",
+     "oscuro": "#1e589a"
+    }
+   }
+  },
+  "contra": {
+   "nombre": "Dialéctica",
+   "lema": "Quien define, gana",
+   "tesis": "No: la inteligencia artificial, tal como está entrando en el sistema educativo, mejora lo que el alumno entrega pero no lo que el alumno sabe, y en la escuela el único producto que importa es el alumno.",
+   "argumentos": [
+    "Mejora el trabajo, no al alumno",
+    "¿Beneficio para quién? Ganan los favorecidos, pagan los vulnerables",
+    "Sin maestro y sin nota"
+   ],
+   "oradores": {
+    "introductor": "Elena Bernabeu",
+    "refutador1": "Pablo Climent",
+    "refutador2": "Irene Soler",
+    "conclusor": "Mateo Andreu"
+   },
+   "aspectos": {
+    "introductor": {
+     "piel": "#f1c27d",
+     "pelo": "#3b2416",
+     "estilo": "coleta",
+     "accesorio": "barba",
+     "prenda": "corbata",
+     "color": "#7b5cc4",
+     "oscuro": "#58428d"
+    },
+    "refutador1": {
+     "piel": "#f1c27d",
+     "pelo": "#1b1b1b",
+     "estilo": "melena",
+     "accesorio": "gafas",
+     "prenda": "jersey",
+     "color": "#7b5cc4",
+     "oscuro": "#58428d"
+    },
+    "refutador2": {
+     "piel": "#e0ac69",
+     "pelo": "#b03a48",
+     "estilo": "rizado",
+     "accesorio": "pendientes",
+     "prenda": "corbata",
+     "color": "#7b5cc4",
+     "oscuro": "#58428d"
+    },
+    "conclusor": {
+     "piel": "#ffdbac",
+     "pelo": "#7b3fa0",
+     "estilo": "largo",
+     "accesorio": "bigote",
+     "prenda": "americana",
+     "color": "#7b5cc4",
+     "oscuro": "#58428d"
+    }
+   }
+  }
+ },
+ "fases": [
+  {
+   "n": 1,
+   "key": "intro_favor",
+   "nombre": "Exposición inicial de Kairós (a favor)",
+   "seg": 240,
+   "equipo": "favor",
+   "tipo": "intro",
+   "rol": "introductor",
+   "turnos": [
+    {
+     "equipo": "favor",
+     "rol": "introductor",
+     "nombre": "Valeria Domínguez",
+     "tipo": "discurso",
+     "texto": "Os he traído un papel que habréis visto cien veces en una farola, a la salida del instituto. «Clases particulares. Matemáticas y física.» Y abajo, las tiritas con el teléfono. Fijaos: falta casi la mitad. Según EsadeEcPol, casi uno de cada dos hogares españoles con escolares paga clases particulares [3813]. Nadie paga eso por capricho. Se paga porque con alguien al lado, solo para ti, se aprende más. El problema son las tiras que siguen pegadas, las de quien no puede arrancarlas.\n\nBuenas tardes al jurado, al público y al equipo de Dialéctica.\n\nLa carta pregunta si la inteligencia artificial mejora el aprendizaje y reduce desigualdades, o si es un riesgo para el pensamiento crítico. Demostraremos lo primero, y que lo segundo depende del uso.\n\nHablamos de la IA generativa, la del móvil y la diseñada para enseñar. La carta dice que deja de lado la intervención humana, y ahí discrepamos, porque toda herramienta tiene quien la empuña y se juzga por el uso que el sistema le da. Beneficiosa quiere decir que el alumno aprende más, que se llega a más alumnos y que el profesor enseña mejor. No quiere decir sin riesgos, porque eso no lo cumple ni el lápiz.\n\n¿Cómo se decide quién gana? Con la alternativa real, que no es un profesor particular para cada niño, sino la farola. Quien puede arranca la tira, y quien no se queda solo. IA o farola. Y aceptamos la vara más exigente: qué sabe el alumno cuando le quitan la máquina.\n\nNuestra tesis es que la inteligencia artificial hace con las clases particulares lo que la imprenta hizo con los libros: las pone al alcance de todos, sin echar al profesor y devolviéndole tiempo.\n\nEl primer argumento, la imprenta de las clases particulares, porque la imprenta no inventó los libros: los abarató. En un ensayo aleatorizado de Harvard, los alumnos con un tutor de IA bien diseñado aprendieron más del doble que en una buena clase activa, y en menos tiempo [3801]. ¿Que Harvard os pilla lejos? En Ghana, un tutor de matemáticas por WhatsApp, en móviles básicos, dio casi un curso extra por unos cinco dólares por alumno [3803]. Lo que cuesta un bocadillo: cara de montar, casi gratis cada copia.\n\nEl segundo, calculadora y no chuleta. La chuleta te da la respuesta; la calculadora amplía lo que ya sabes. En Turquía, quienes practicaron con un chat que da la respuesta sacaron un diecisiete por ciento menos en el examen. Pero la versión tutora, que te pide explicarte, frenó ese daño [3807]. La misma máquina, dos diseños, dos resultados. Y la calculadora ya pasó este juicio: según el metaanálisis de Ellington, no estropeaba el cálculo, y los alumnos con más dificultades hasta calculaban mejor a mano al examinarse sin ella [3809]. Primero se aprende, después la máquina, y la guía del Ministerio ya lo pide por escrito [3814].\n\nEl tercero, el GPS del profesor, que no conduce por ti: te ahorra el mapa para que mires la carretera. En dos ensayos aleatorizados en Inglaterra, preparar clases con IA ahorró casi un tercio del tiempo [3804], y en el de este año, casi una clase entera cada semana, sin perder calidad y sobre todo al profesor que empieza [3805]. Y ese tiempo vuelve al aula: los autores de Harvard proponen el tutor antes de clase y el aula para lo difícil y para evaluar en persona, donde no hay atajos [3802].\n\nCada vez que esta tarde se hable de riesgos, preguntaos cuál es la alternativa. Para la mitad de las familias, una tira de papel. Para la otra mitad, nada. Nosotros defendemos un cartel al que no se le acaben nunca las tiras.",
+     "objeto": {
+      "nombre": "un cartel de clases particulares con tiras recortables",
+      "dibujo": {
+       "colores": [
+        "#2b2b2b",
+        "#f4efe0",
+        "#3b5b9a",
+        "#c8372d"
+       ],
+       "pixeles": [
+        "1111111111",
+        "1222222221",
+        "1244444421",
+        "1222222221",
+        "1233333321",
+        "1233322221",
+        "1111111111",
+        "1221..1221",
+        "1221..1221",
+        "1111..1111"
+       ]
+      }
+     }
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 2,
+   "key": "preguntas_favor",
+   "nombre": "Examen cruzado a Kairós (a favor)",
+   "seg": 120,
+   "equipo": "favor",
+   "tipo": "preguntas",
+   "rol": "introductor",
+   "turnos": [
+    {
+     "equipo": "contra",
+     "rol": "conclusor",
+     "nombre": "Mateo Andreu",
+     "tipo": "pregunta",
+     "texto": "En Turquía, la versión tutora, ¿hizo que los alumnos supieran más que quienes estudiaron sin ninguna IA, o solo evitó que supieran menos?",
+     "manos": [
+      {
+       "equipo": "contra",
+       "rol": "introductor",
+       "nombre": "Elena Bernabeu",
+       "pregunta": "Habéis aceptado la vara de qué sabe el alumno cuando le quitan la máquina. Entonces, una tarea mejor hecha con IA, si el alumno no sabe más sin ella, ¿cuenta como beneficio o no?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "conclusor",
+       "nombre": "Mateo Andreu",
+       "pregunta": "En Turquía, la versión tutora, ¿hizo que los alumnos supieran más que quienes estudiaron sin ninguna IA, o solo evitó que supieran menos?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "refutador2",
+       "nombre": "Irene Soler",
+       "pregunta": "Cuando un alumno abre hoy la IA en su móvil, sin que nadie la haya diseñado para enseñar, ¿qué versión tiene delante, la tutora o la que da la respuesta?"
+      }
+     ]
+    },
+    {
+     "equipo": "favor",
+     "rol": "introductor",
+     "nombre": "Valeria Domínguez",
+     "tipo": "respuesta",
+     "texto": "Solo evitó que supieran menos, y por eso dije «frenó», no «mejoró». Pero cuando el tutor está diseñado entero, suma: el doble en Harvard [3801] y casi un curso extra en Ghana [3803]. Y ese diseño no lo elige la máquina: lo elige el sistema."
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador1",
+     "nombre": "Pablo Climent",
+     "tipo": "pregunta",
+     "texto": "Decís que el diseño lo elige el sistema. Hoy, en España, ¿qué usa la mayoría de los alumnos: el tutor diseñado de Harvard o el chat que da la respuesta?",
+     "manos": [
+      {
+       "equipo": "contra",
+       "rol": "introductor",
+       "nombre": "Elena Bernabeu",
+       "pregunta": "Habéis aceptado la vara de qué sabe el alumno cuando le quitan la máquina. En Harvard y en Ghana, ¿cuánto tiempo después de retirar el tutor se examinó a los alumnos?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "refutador1",
+       "nombre": "Pablo Climent",
+       "pregunta": "Decís que el diseño lo elige el sistema. Hoy, en España, ¿qué usa la mayoría de los alumnos: el tutor diseñado de Harvard o el chat que da la respuesta?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "refutador2",
+       "nombre": "Irene Soler",
+       "pregunta": "Al alumno de vuestra farola, el que no puede arrancar la tira, ¿quién le enseña a usar la IA para pensar y no para que piense por él?"
+      }
+     ]
+    },
+    {
+     "equipo": "favor",
+     "rol": "introductor",
+     "nombre": "Valeria Domínguez",
+     "tipo": "respuesta",
+     "texto": "El chat general, Pablo, lo concedo. Pero la OCDE dice que la IA general, usada con método, también enseña [3806], y la guía del Ministerio ya pide tareas que obliguen a verificar y herramientas respaldadas por las instituciones [3814]. Ese es el uso que defendemos."
+    },
+    {
+     "equipo": "contra",
+     "rol": "introductor",
+     "nombre": "Elena Bernabeu",
+     "tipo": "pregunta",
+     "texto": "Habéis aceptado como vara qué sabe el alumno cuando le quitan la máquina. En Harvard, ¿se examinó a los alumnos sin el tutor y semanas después, o justo al terminar la sesión?",
+     "manos": [
+      {
+       "equipo": "contra",
+       "rol": "introductor",
+       "nombre": "Elena Bernabeu",
+       "pregunta": "Habéis aceptado como vara qué sabe el alumno cuando le quitan la máquina. En Harvard, ¿se examinó a los alumnos sin el tutor y semanas después, o justo al terminar la sesión?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "refutador2",
+       "nombre": "Irene Soler",
+       "pregunta": "Vuestra alternativa es la farola. El alumno que no puede arrancar la tira, ¿quién le enseña a usar la IA como tutor y no como chuleta?"
+      }
+     ]
+    },
+    {
+     "equipo": "favor",
+     "rol": "introductor",
+     "nombre": "Valeria Domínguez",
+     "tipo": "respuesta",
+     "texto": "Justo al terminar, Elena, no semanas después: no os vendo memoria a largo plazo. Pero se comparó con una buena clase activa, y el tutor dobló [3801]. Y para comprobar lo que dura, sus autores proponen evaluar en persona, donde no hay atajos [3802]."
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador2",
+     "nombre": "Irene Soler",
+     "tipo": "pregunta",
+     "texto": "Valeria, el niño de la familia que no puede arrancar la tira: ¿quién le enseña a usar el chat como tutor y no como chuleta?",
+     "manos": [
+      {
+       "equipo": "contra",
+       "rol": "refutador2",
+       "nombre": "Irene Soler",
+       "pregunta": "Valeria, el niño de la familia que no puede arrancar la tira: ¿quién le enseña a usar el chat como tutor y no como chuleta?"
+      }
+     ]
+    },
+    {
+     "equipo": "favor",
+     "rol": "introductor",
+     "nombre": "Valeria Domínguez",
+     "tipo": "respuesta",
+     "texto": "El profesor, Irene, y la guía del Ministerio ya se lo encarga: práctica sin IA al principio y tareas que obliguen a verificar [3814]. Y el sistema puede darle un tutor que no suelta la respuesta [3807]. Hoy, con la farola, no le enseña nadie."
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 3,
+   "key": "intro_contra",
+   "nombre": "Exposición inicial de Dialéctica (en contra)",
+   "seg": 240,
+   "equipo": "contra",
+   "tipo": "intro",
+   "rol": "introductor",
+   "nota": {
+    "de": "Pablo Climent",
+    "para": "Elena Bernabeu",
+    "texto": "Elena: Valeria ha concedido dos cosas. Harvard se midió «justo al terminar», sin cajón, y la mayoría usa «el chat general». Cítala literal y pasa su vara por la prueba del cajón: Turquía «solo evitó que supieran menos». No refutes, pero define la IA como la que se usa hoy."
+   },
+   "turnos": [
+    {
+     "equipo": "contra",
+     "rol": "introductor",
+     "nombre": "Elena Bernabeu",
+     "tipo": "discurso",
+     "texto": "Os he traído el libro más deseado del instituto: el solucionario de Matemáticas de cuarto de la ESO, con todas las respuestas. ¿Por qué lo guarda el profesor en el cajón? Son respuestas correctas, y aun así nadie lo reparte el primer día diciendo «aquí tenéis una herramienta beneficiosa». Lo esconde porque sabe algo que os pido que no olvidéis: en la escuela, la respuesta no vale nada. Vale el camino que hace el alumno para llegar a ella.\n\nBuenas tardes al jurado, al público y al equipo de Kairós.\n\nLa carta nos pide mirar quién enseña, cómo se enseña y cómo se evalúa. Eso es el sistema educativo, y lo que beneficia a una pata a costa de las otras no lo beneficia.\n\nEducar es formar a alguien que piense por sí mismo, y es la definición justa porque la escuela es el único taller donde lo fabricado se tira en junio. Nadie necesita otra redacción sobre el Quijote: lo que sale de la escuela es el alumno. Beneficiosa es, entonces, la herramienta que deja mejor a esa persona, no a sus deberes.\n\n¿Y qué inteligencia artificial? La que hoy se usa, porque la pregunta está en presente. Valeria lo ha concedido: la mayoría usa «el chat general», y en España uno de cada tres alumnos lo usa para redactar sus trabajos [3456]. La carta la define como una tecnología que deja de lado la intervención humana, y la aceptamos, porque en la escuela la intervención del alumno es el aprendizaje.\n\nDe ahí nuestro criterio. Cerramos el solucionario y preguntamos qué sabe el alumno ahora: la prueba del cajón. Valeria ha aceptado una vara parecida, con un matiz. Se mira cuando ha pasado el tiempo, no al terminar la sesión, porque aprender es lo que queda. Y la carga es de quien afirma el beneficio, porque según la UNESCO [3458] apenas hay evidencia sólida sobre tecnología educativa, y buena parte procede de quien la vende.\n\nNuestra tesis es que la inteligencia artificial, tal como entra hoy en las aulas, mejora lo que el alumno entrega, pero no lo que sabe. Tres argumentos lo sostienen.\n\nEl primero, mejora el trabajo, no al alumno. Un ensayo en la revista PNAS [3451] lo midió en institutos de Turquía. Con ChatGPT delante, los alumnos acertaban mucho más. Al retirárselo, rindieron un diecisiete por ciento peor que quienes nunca lo tuvieron. Parecían mejores alumnos mientras se volvían peores. ¿Y la versión con barreras? Lo ha dicho Valeria: «solo evitó que supieran menos».\n\nEl segundo, ¿beneficio para quién? Gratis no es igual. PISA 2025 [3457] muestra que aprender a usar la IA con sentido crítico llega más a los favorecidos. Al que tiene, alguien le enseña; al que no, se le deja solo con la máquina. Y los riesgos los paga un menor: la UNESCO [3459] avisa de que sus datos quedan expuestos, y el Reglamento europeo [3460] clasifica de alto riesgo la IA que lo evalúa, porque puede decidir su futuro.\n\nEl tercero, sin maestro y sin nota. Según la OCDE [3461], el profesor que delega demasiado en la IA deja de formarse y se aleja de sus alumnos. Y en una universidad británica [3462], más de nueve de cada diez exámenes escritos por una IA pasaron sin que nadie lo notara. Una nota que no distingue al alumno de la máquina no certifica nada.\n\n¿Es beneficioso dar a cada alumno un solucionario que responde a todo, escribe con su letra y no se cierra nunca? Los profesores contestaron hace mucho: por eso este libro sigue en el cajón. Nuestra respuesta también es no.",
+     "objeto": {
+      "nombre": "un solucionario de Matemáticas de 4.º de la ESO",
+      "dibujo": {
+       "colores": [
+        "#1b1b2f",
+        "#c0392b",
+        "#7b1e1e",
+        "#f1c40f",
+        "#f2efe6"
+       ],
+       "pixeles": [
+        "111111111.",
+        "132222221.",
+        "132444421.",
+        "132411421.",
+        "132444421.",
+        "132222221.",
+        "132222221.",
+        "132222221.",
+        "155555551.",
+        "111111111."
+       ]
+      }
+     }
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 4,
+   "key": "preguntas_contra",
+   "nombre": "Examen cruzado a Dialéctica (en contra)",
+   "seg": 120,
+   "equipo": "contra",
+   "tipo": "preguntas",
+   "rol": "introductor",
+   "turnos": [
+    {
+     "equipo": "favor",
+     "rol": "conclusor",
+     "nombre": "Marcos Peris",
+     "tipo": "pregunta",
+     "texto": "Elena, si un alumno sabe más semanas después, sin la máquina delante, ¿aceptáis que la herramienta le ha beneficiado, aunque la usara para estudiar?",
+     "manos": [
+      {
+       "equipo": "favor",
+       "rol": "introductor",
+       "nombre": "Valeria Domínguez",
+       "pregunta": "Elena, en ese ensayo de Turquía que habéis citado, los alumnos de la versión tutora, ¿sacaron peor nota que quienes nunca usaron la IA?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "conclusor",
+       "nombre": "Marcos Peris",
+       "pregunta": "Elena, si un alumno sabe más semanas después, sin la máquina delante, ¿aceptáis que la herramienta le ha beneficiado, aunque la usara para estudiar?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "refutador1",
+       "nombre": "Tomás Lledó",
+       "pregunta": "Elena, el solucionario que el profesor guarda en el cajón, ¿lo usa él para preparar y corregir sus clases?"
+      }
+     ]
+    },
+    {
+     "equipo": "contra",
+     "rol": "introductor",
+     "nombre": "Elena Bernabeu",
+     "tipo": "respuesta",
+     "texto": "Sí, Marcos, sin trampa: esa es la prueba del cajón. Pero Valeria ha reconocido que Harvard midió justo al terminar la sesión, y en Turquía, al retirar el chat, rindieron un diecisiete por ciento peor [3451]. Esa prueba, vuestros estudios aún no la han pasado."
+    },
+    {
+     "equipo": "favor",
+     "rol": "introductor",
+     "nombre": "Valeria Domínguez",
+     "tipo": "pregunta",
+     "texto": "Elena, en ese mismo ensayo de Turquía, los alumnos de la versión tutora, al retirarles la máquina, ¿sacaron menos que quienes nunca la tuvieron?",
+     "manos": [
+      {
+       "equipo": "favor",
+       "rol": "introductor",
+       "nombre": "Valeria Domínguez",
+       "pregunta": "Elena, en ese mismo ensayo de Turquía, los alumnos de la versión tutora, al retirarles la máquina, ¿sacaron menos que quienes nunca la tuvieron?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "refutador1",
+       "nombre": "Tomás Lledó",
+       "pregunta": "Elena, ese solucionario que el profesor guarda en el cajón: ¿lo abre él para preparar y corregir las clases?"
+      }
+     ]
+    },
+    {
+     "equipo": "contra",
+     "rol": "introductor",
+     "nombre": "Elena Bernabeu",
+     "tipo": "respuesta",
+     "texto": "No, Valeria: empataron con quienes nunca la tuvieron. Y ese es el punto: tanta máquina para quedarse donde estaban sin ella. La versión con barreras no daña, pero tampoco beneficia; y la que usan casi todos restó un diecisiete por ciento [3451]."
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador2",
+     "nombre": "Julia Arnau",
+     "tipo": "pregunta",
+     "texto": "Elena, citáis PISA: aprender a usar la IA con sentido crítico llega más a los favorecidos. ¿Proponéis que la escuela se lo enseñe a todos, o a nadie?",
+     "manos": [
+      {
+       "equipo": "favor",
+       "rol": "refutador2",
+       "nombre": "Julia Arnau",
+       "pregunta": "Elena, citáis PISA: aprender a usar la IA con sentido crítico llega más a los favorecidos. ¿Proponéis que la escuela se lo enseñe a todos, o a nadie?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "refutador1",
+       "nombre": "Tomás Lledó",
+       "pregunta": "En vuestra cita de la OCDE, ¿el problema es el profesor que usa la IA o el que delega demasiado en ella?"
+      }
+     ]
+    },
+    {
+     "equipo": "contra",
+     "rol": "introductor",
+     "nombre": "Elena Bernabeu",
+     "tipo": "respuesta",
+     "texto": "A todos, Julia, sin duda. Pero fijaos: lo que iguala es el profesor que enseña a desconfiar, no la máquina. Y hoy ese aprendizaje no llega igual a todos [3457]; mientras no llegue, la máquina suelta beneficia a los de siempre."
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador1",
+     "nombre": "Tomás Lledó",
+     "tipo": "pregunta",
+     "texto": "Elena, habéis dicho que lo que beneficia a una pata a costa de otras no beneficia al sistema. Si el profesor gana tiempo y el alumno no sabe menos, ¿a costa de qué pata sería?",
+     "manos": [
+      {
+       "equipo": "favor",
+       "rol": "refutador1",
+       "nombre": "Tomás Lledó",
+       "pregunta": "Elena, habéis dicho que lo que beneficia a una pata a costa de otras no beneficia al sistema. Si el profesor gana tiempo y el alumno no sabe menos, ¿a costa de qué pata sería?"
+      }
+     ]
+    },
+    {
+     "equipo": "contra",
+     "rol": "introductor",
+     "nombre": "Elena Bernabeu",
+     "tipo": "respuesta",
+     "texto": "A costa de la evaluación, Tomás: en una universidad británica más de nueve de cada diez exámenes de IA pasaron sin detectar [3462], y esa nota no certifica nada. Y la OCDE avisa de que el profesor que delega deja de formarse [3461]. Además, no saber menos no es beneficiar."
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 5,
+   "key": "ref1_favor",
+   "nombre": "Primera refutación de Kairós (a favor)",
+   "seg": 300,
+   "equipo": "favor",
+   "tipo": "refutacion",
+   "rol": "refutador1",
+   "nota": {
+    "de": "Valeria Domínguez",
+    "para": "Tomás Lledó",
+    "texto": "Tomás: Elena concedió que con la versión tutora «empataron» sin máquina y que su prueba del cajón la acepta. Empate de alumno y profesor con casi una clase libre a la semana [3805] es beneficio neto. Y concedió enseñar IA «a todos»: eso es nuestro caso. No defiendas Harvard a largo plazo."
+   },
+   "turnos": [
+    {
+     "equipo": "favor",
+     "rol": "refutador1",
+     "nombre": "Tomás Lledó",
+     "tipo": "discurso",
+     "texto": "Elena nos ha traído un solucionario, y confieso cierta envidia: en mi instituto nunca supimos en qué cajón estaba. El profesor no lo quema. Lo guarda y lo saca a su tiempo, cuando el alumno ya ha peleado el ejercicio. Eso no es rechazar una herramienta, es ponerla en orden: primero se aprende y después la máquina, justo lo que la guía del Ministerio ya pide por escrito [3814]. Elena no nos ha traído un argumento contra la inteligencia artificial. Nos ha traído las instrucciones de uso.\n\nY ese es el centro de su caso: la IA mejora lo que el alumno entrega, pero no lo que sabe. Su prueba es Turquía, un diecisiete por ciento peor al retirar el chat [3807], y no lo escondemos, Valeria os lo contó antes que ellos. Pero ese ensayo probó dos versiones, y Elena solo os ha abierto un cajón. Por la versión tutora le preguntó Valeria, y Elena lo reconoció: «empataron con quienes nunca la tuvieron». Con el diseño correcto, el alumno sale de la prueba del cajón, la de Elena, sin saber menos.\n\n«No saber menos no es beneficiar», añadió. De acuerdo, miremos el sistema entero, como ella pedía. Si el alumno empata y el profesor recupera casi una clase entera cada semana, sin perder calidad, según un ensayo inglés de este año [3805], eso no es un empate: es ganar en una pata sin perder en la otra. Antes de llegar a la evaluación, acepto la pregunta."
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador2",
+     "nombre": "Irene Soler",
+     "tipo": "interpelacion",
+     "texto": "Tomás, el solucionario lo guarda el profesor en su cajón; el chat lo lleva el alumno en el bolsillo, también en casa. ¿Quién decide hoy cuándo se abre: el profesor o el alumno?",
+     "manos": [
+      {
+       "equipo": "contra",
+       "rol": "refutador2",
+       "nombre": "Irene Soler",
+       "pregunta": "Tomás, el solucionario lo guarda el profesor en su cajón; el chat lo lleva el alumno en el bolsillo, también en casa. ¿Quién decide hoy cuándo se abre: el profesor o el alumno?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "conclusor",
+       "nombre": "Mateo Andreu",
+       "pregunta": "Ese ensayo inglés del tiempo docente, ¿midió si los alumnos aprendieron más, o solo cuánto tardó el profesor en preparar la clase?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "refutador1",
+       "nombre": "Pablo Climent",
+       "pregunta": "Si la versión tutora solo empata, ¿qué estudio vuestro muestra a un alumno que sabe más semanas después, ya sin la máquina?"
+      }
+     ]
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador1",
+     "nombre": "Tomás Lledó",
+     "tipo": "respuesta",
+     "texto": "En casa, el alumno, Irene, como ya pasa con la calculadora del móvil. Por eso el sistema decide lo que cuenta: práctica sin IA al principio [3814] y examen en el aula, donde el bolsillo no se abre [3802]."
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador1",
+     "nombre": "Tomás Lledó",
+     "tipo": "discurso",
+     "texto": "Y fijaos en que Irene me ha dado el paso siguiente: el bolsillo no se cierra, pero el examen sí. Elena decía que perdemos la evaluación: en una universidad británica, más de nueve de cada diez exámenes escritos por una máquina pasaron sin que nadie lo notara. Tomémoslo en serio: un examen que la máquina escribe sin que se note no certifica nada. Pero pensad en el solucionario de Elena. Copiado en casa, tampoco lo detecta ningún corrector, y nadie ha dejado de enseñar matemáticas por eso. Lo que hace el profesor es examinar en clase, con el solucionario en el cajón. Lo proponen los propios autores de Harvard: el tutor antes de clase, y el aula para lo difícil y para evaluar en persona, donde no hay atajos [3802]. La prueba del cajón, Elena, ya existe. Se llama examen.\n\nQueda el profesor que, según Elena, delega demasiado y se aleja de sus alumnos. En el ensayo inglés, la calidad de las clases no bajó, y quien más ganó fue el profesor que empieza [3805]. Para eso sirve un GPS: para dejar de mirar el mapa y mirar la carretera. Y aquí la carretera son los alumnos.\n\nElena concedió que esto hay que enseñarlo «a todos». Antes de ir a por ese todos, acepto la segunda pregunta."
+    },
+    {
+     "equipo": "contra",
+     "rol": "introductor",
+     "nombre": "Elena Bernabeu",
+     "tipo": "interpelacion",
+     "texto": "Tomás, el tutor que empató en Turquía, ¿es la inteligencia artificial que hoy usa la mayoría de alumnos españoles, o la que debería usarse?",
+     "manos": [
+      {
+       "equipo": "contra",
+       "rol": "refutador1",
+       "nombre": "Pablo Climent",
+       "pregunta": "Tomás, ese ensayo inglés que ahorra casi una clase a la semana, ¿midió si los alumnos de esos profesores sabían más, o solo el tiempo del profesor y la calidad de la clase?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "conclusor",
+       "nombre": "Mateo Andreu",
+       "pregunta": "Si la prueba del cajón «se llama examen», ¿qué estudio vuestro examinó en el aula, sin máquina y semanas después, a alumnos que usaban el chat general de hoy?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "introductor",
+       "nombre": "Elena Bernabeu",
+       "pregunta": "Tomás, el tutor que empató en Turquía, ¿es la inteligencia artificial que hoy usa la mayoría de alumnos españoles, o la que debería usarse?"
+      }
+     ]
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador1",
+     "nombre": "Tomás Lledó",
+     "tipo": "respuesta",
+     "texto": "La que debería usarse, Elena. Pero la pregunta es si beneficia al sistema, y el sistema elige cuál entra: la guía del Ministerio ya pide herramientas respaldadas por las instituciones [3814]."
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador1",
+     "nombre": "Tomás Lledó",
+     "tipo": "discurso",
+     "texto": "Y fijaos en lo que pide Elena: juzgar la herramienta por cómo se usa hoy, sin enseñar a usarla. Con esa vara, su solucionario también suspende, y su profesor no lo tira: lo guarda para cuando toca. Vuelvo a ese «todos». Irene nos recordaba que el chat ya va en el bolsillo, también en casa. Y Elena describía con PISA lo que pasa después: «al que tiene, alguien le enseña; al que no, se le deja solo con la máquina». Exacto: por eso la escuela no puede mirar hacia otro lado. A Julia le respondió que lo que iguala es «el profesor que enseña a desconfiar». De acuerdo, pero nadie enseña a desconfiar de una máquina que no deja entrar en clase.\n\nRecapitulo. Con buen diseño, el alumno sale de la prueba del cajón sin saber menos [3807]; el profesor gana casi una clase a la semana [3805]; y el examen vuelve al aula [3802]. La chuleta la prohibimos todos. La calculadora la defendemos nosotros."
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 6,
+   "key": "ref1_contra",
+   "nombre": "Primera refutación de Dialéctica (en contra)",
+   "seg": 300,
+   "equipo": "contra",
+   "tipo": "refutacion",
+   "rol": "refutador1",
+   "nota": {
+    "de": "Elena Bernabeu",
+    "para": "Pablo Climent",
+    "texto": "Tomás concedió que el tutor que empató es «la que debería usarse», no la que se usa hoy: el debate es en presente. Empatar no es beneficiar, y eso no lo respondió. Ojo: dice que prohibimos la IA en clase, y nunca lo hemos dicho. Si en junio examinan en el aula, el chat de casa sigue restando ese 17 % [3451]."
+   },
+   "turnos": [
+    {
+     "equipo": "contra",
+     "rol": "refutador1",
+     "nombre": "Pablo Climent",
+     "tipo": "discurso",
+     "texto": "Tomás decía que Elena no nos había traído un argumento, sino las instrucciones de uso. Leámoslas juntos, Tomás. Las instrucciones del solucionario dicen algo muy sencillo: se guarda en el cajón y la llave la tiene el profesor. Pero cuando Irene te preguntó quién decide hoy cuándo se abre el chat, contestaste con honestidad: «en casa, el alumno». Entonces, ¿quién está siguiendo esas instrucciones?\n\nKairós tiene tres preguntas sin responder, y con ellas os explicaré por qué la prueba del cajón sigue sin aprobarse.\n\nLa primera es de qué inteligencia artificial hablamos. Elena le preguntó a Tomás si el tutor que empató en Turquía es el que usan hoy nuestros alumnos, y Tomás fue claro: es «la que debería usarse». Valeria ya había concedido que la mayoría usa «el chat general». Fijaos en lo que significa. El torneo pregunta si la inteligencia artificial es beneficiosa, en presente, y Kairós nos defiende una herramienta en condicional.\n\nLa segunda es si empatar es beneficiar. Mirad ese tutor, la versión con barreras del ensayo de PNAS [3451]. Mientras practicaban con él, los alumnos sacaban más del doble de nota. Cuando se lo quitaron, empataron con quienes nunca lo tuvieron. ¿Adónde fue todo ese acierto? A ninguna parte, porque era de la máquina y no del alumno. Eso es rendimiento, no aprendizaje, y la OCDE [3452] avisa de que muchos estudios favorables miden lo que sale en la tarea y no lo que queda.\n\nAntes de la tercera pregunta, acepto la interpelación."
+    },
+    {
+     "equipo": "favor",
+     "rol": "conclusor",
+     "nombre": "Marcos Peris",
+     "tipo": "interpelacion",
+     "texto": "Pablo, la guía del Ministerio ya pide hoy práctica sin IA al principio y herramientas respaldadas por las instituciones [3814]. ¿Eso es un condicional o es el sistema educativo de este curso?",
+     "manos": [
+      {
+       "equipo": "favor",
+       "rol": "conclusor",
+       "nombre": "Marcos Peris",
+       "pregunta": "Pablo, la guía del Ministerio ya pide hoy práctica sin IA al principio y herramientas respaldadas por las instituciones [3814]. ¿Eso es un condicional o es el sistema educativo de este curso?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "introductor",
+       "nombre": "Valeria Domínguez",
+       "pregunta": "Pablo, el alumno que no puede pagar clases particulares y esta noche abre el chat solo en casa, ¿qué alternativa real le ofrecéis vosotros?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "refutador2",
+       "nombre": "Julia Arnau",
+       "pregunta": "Pablo, un libro de texto copiado del solucionario tampoco enseña nada. ¿Juzgáis cualquier herramienta educativa por su peor uso, o por el uso que el sistema decide darle?"
+      }
+     ]
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador1",
+     "nombre": "Pablo Climent",
+     "tipo": "respuesta",
+     "texto": "Es una guía de este curso, Marcos, y fijaos qué pide: práctica sin IA al principio. Es decir, el solucionario al cajón. Pero una guía no cierra el chat con el que uno de cada tres alumnos redacta sus trabajos [3456]."
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador1",
+     "nombre": "Pablo Climent",
+     "tipo": "discurso",
+     "texto": "Y si el Ministerio pide aprender sin ella al principio, ¿nos dice que ayuda a aprender, o que estorba cuando se aprende? Eso nos lleva a la tercera pregunta: ¿quién comprueba lo que sabe el alumno?\n\nTomás nos lo ha dicho: «La prueba del cajón ya existe. Se llama examen». De acuerdo, examinemos en junio, en el aula, sin móvil. ¿Qué encontrará ese examen? No hace falta imaginarlo: el ensayo de PNAS [3451] lo hizo, en institutos de verdad y por sorteo. Dejó practicar con el chat, se lo quitó para el examen, y esos alumnos sacaron un diecisiete por ciento menos que quienes nunca lo tuvieron. El examen en el aula no arregla el daño, Tomás. Lo descubre.\n\nY no es una rareza de Turquía. Al presentar PISA 2025, el secretario general de la OCDE [3453] fue claro: quienes usaron la IA para redactar sus trabajos sacaron peor nota en ciencias. Y explicó por qué: se aprende peleándose con las preguntas difíciles, y esa pelea es justo la que el chat ahorra.\n\nUna aclaración, Tomás: nadie aquí ha dicho que la máquina no entre en clase. Decimos que no es beneficiosa, que es otra cosa. Kairós defiende la calculadora. Pero ¿qué calculadora os escribe la redacción sobre el Quijote? La del bolsillo, sí.\n\nAntes de cerrar, acepto la segunda pregunta."
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador1",
+     "nombre": "Tomás Lledó",
+     "tipo": "interpelacion",
+     "texto": "Pablo, el alumno que no puede pagar clases particulares, esta noche, atascado con los deberes: ¿qué tiene mejor que un tutor que le pide explicarse sin darle la respuesta?",
+     "manos": [
+      {
+       "equipo": "favor",
+       "rol": "refutador2",
+       "nombre": "Julia Arnau",
+       "pregunta": "Pablo, en ese mismo ensayo, la versión tutora no restó nada al retirarla [3807]. Entonces el diecisiete por ciento, ¿lo causa la inteligencia artificial o un diseño que suelta la respuesta?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "introductor",
+       "nombre": "Valeria Domínguez",
+       "pregunta": "Pablo, la calculadora también se aparta mientras se aprenden las tablas, y según Ellington no estropeó el cálculo [3809]. ¿Apartar una herramienta al principio demuestra que no es beneficiosa?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "refutador1",
+       "nombre": "Tomás Lledó",
+       "pregunta": "Pablo, el alumno que no puede pagar clases particulares, esta noche, atascado con los deberes: ¿qué tiene mejor que un tutor que le pide explicarse sin darle la respuesta?"
+      }
+     ]
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador1",
+     "nombre": "Pablo Climent",
+     "tipo": "respuesta",
+     "texto": "Peleárselo y preguntar mañana a su profesor, Tomás. Ese tutor no es el que tiene en el móvil: tiene el chat que da la respuesta. Y según PISA, quien no usa chatbots pide más ayuda y, en general, saca más nota [3455]."
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador1",
+     "nombre": "Pablo Climent",
+     "tipo": "discurso",
+     "texto": "La pregunta de Tomás resume su caso. Valeria nos ponía a elegir entre la IA y la farola. Pero ¿qué hay detrás de esa tira de papel? Una persona que se sienta a tu lado, te deja equivocarte y te obliga a explicarte. Eso es lo que funciona, y eso no lo reparte el chat. Lo que llega gratis a cada bolsillo es otra cosa: un solucionario que no se cierra nunca.\n\nQuedan tres preguntas abiertas. ¿De qué inteligencia artificial hablamos? De la que se usa, y Kairós defiende la que debería usarse. ¿Empatar es beneficiar? No, es quedarse donde se estaba. ¿Y qué encontrará el examen de junio? Un diecisiete por ciento menos en quien practicó con el chat [3451].\n\nKairós nos ha enseñado lo que hace el alumno con la máquina delante. Nosotros cerramos el solucionario de Elena y preguntamos qué sabe el alumno. Mientras esa respuesta no llegue, la nuestra es no."
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 7,
+   "key": "ref2_favor",
+   "nombre": "Segunda refutación de Kairós (a favor)",
+   "seg": 300,
+   "equipo": "favor",
+   "tipo": "refutacion",
+   "rol": "refutador2",
+   "nota": {
+    "de": "Tomás Lledó",
+    "para": "Julia Arnau",
+    "texto": "Pablo concedió que la guía es «de este curso»: no es condicional, es el sistema hoy. Su 17 % es del chat sin diseño; el tutor no restó [3807]. No respondió al ahorro del profesor [3805] ni a la farola: «pregunta mañana» presupone que lo hay. Cita: «el examen lo descubre»: entonces evaluar funciona."
+   },
+   "turnos": [
+    {
+     "equipo": "favor",
+     "rol": "refutador2",
+     "nombre": "Julia Arnau",
+     "tipo": "discurso",
+     "texto": "Pablo ha resumido su caso en tres preguntas. Yo voy a resumir el choque en una frase: el daño está en el diseño, y el diseño lo decide el sistema. Os la voy a repetir hasta que os suene a obviedad, porque eso es lo que es.\n\nIré choque por choque. Primero, de qué inteligencia artificial hablamos. Después, si empatar es beneficiar. Y al final, quién se queda esta noche sin nadie al lado.\n\nEmpiezo por el primero. Pablo dice que defendemos una herramienta en condicional, «la que debería usarse». Pero cuando Marcos le preguntó por la guía del Ministerio, contestó, también con honestidad, «es una guía de este curso». De este curso, Pablo. Práctica sin IA al principio, tareas que obliguen a verificar y herramientas respaldadas por las instituciones [3814]. Eso no es un condicional, es el sistema educativo español hoy. Y la pregunta del torneo no es si beneficia el móvil de un chaval a las once de la noche, sino si beneficia al sistema, que es precisamente quien elige el diseño.\n\nY Pablo preguntaba algo más. Si el Ministerio pide aprender sin ella al principio, ¿es que ayuda o es que estorba? Ni lo uno ni lo otro, Pablo, la pone en su sitio. En primaria se suma a mano, y nadie dice que la calculadora estorbe en Bachillerato. El metaanálisis de Ellington ya comprobó que usarla en clase no estropea el cálculo a mano [3809]. Primero se aprende, después la máquina. Otra vez, el daño está en el diseño, y el diseño lo decide el sistema.\n\nAntes de pasar al empate, acepto la pregunta."
+    },
+    {
+     "equipo": "contra",
+     "rol": "introductor",
+     "nombre": "Elena Bernabeu",
+     "tipo": "interpelacion",
+     "texto": "Julia, decís que el daño está en el diseño. El diseño que hoy usa la mayoría, el chat general que Valeria concedió, ¿daña o no daña al alumno?",
+     "manos": [
+      {
+       "equipo": "contra",
+       "rol": "introductor",
+       "nombre": "Elena Bernabeu",
+       "pregunta": "Julia, decís que el daño está en el diseño. El diseño que hoy usa la mayoría, el chat general que Valeria concedió, ¿daña o no daña al alumno?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "refutador2",
+       "nombre": "Irene Soler",
+       "pregunta": "Julia, si el sistema elige el diseño, ¿qué herramienta respaldada por las instituciones usan hoy, de verdad, los alumnos españoles cuando hacen los deberes en casa?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "refutador1",
+       "nombre": "Pablo Climent",
+       "pregunta": "Julia, la calculadora de Ellington no escribe redacciones. ¿Qué estudio vuestro examina sin IA, semanas después, a alumnos que practicaron con el chat general?"
+      }
+     ]
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador2",
+     "nombre": "Julia Arnau",
+     "tipo": "respuesta",
+     "texto": "Usado como chuleta, sí, Elena: un diecisiete por ciento menos en el examen, y lo dijimos primero [3807]. Pero ese mismo chat, usado con método, también enseña, según la OCDE [3806]. El daño está en el diseño, y el diseño lo decide el sistema."
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador2",
+     "nombre": "Julia Arnau",
+     "tipo": "discurso",
+     "texto": "Y fijaos: hasta Elena pregunta ya por el diseño.\n\nSegundo choque: ¿empatar es beneficiar? Pablo preguntaba adónde fue todo el acierto del tutor de Turquía. Os lo digo: el alumno salió de la prueba del cajón sin saber menos [3807], y mientras tanto, en la otra pata, el profesor que prepara con IA recupera casi una clase entera cada semana, sin perder calidad, según el ensayo inglés de este año [3805]. De eso Pablo no ha dicho nada. Elena pidió mirar el sistema entero. Miradlo: un alumno que no sabe menos y un profesor con una clase más. En cualquier liga, empatar un partido y ganar otro es sumar puntos.\n\nY Pablo nos regaló una frase: el examen en el aula «no arregla el daño, lo descubre». Exacto, Pablo. Si lo descubre, es que la evaluación funciona. Elena decía que la nota ya no distingue al alumno de la máquina, y tú nos has explicado cómo se distingue: en persona, donde no hay atajos [3802]. Y un sistema que ve dónde falla puede cambiar el diseño. Otra vez, el daño está en el diseño, y el diseño lo decide el sistema.\n\nAntes del último choque, el de la farola, acepto la segunda pregunta."
+    },
+    {
+     "equipo": "contra",
+     "rol": "conclusor",
+     "nombre": "Mateo Andreu",
+     "tipo": "interpelacion",
+     "texto": "Julia, decís que el diseño lo decide el sistema. Esta noche, en casa, con el chat general en el bolsillo, ¿quién decide el diseño: el sistema o el alumno?",
+     "manos": [
+      {
+       "equipo": "contra",
+       "rol": "refutador1",
+       "nombre": "Pablo Climent",
+       "pregunta": "Julia, si el examen de junio descubre que el alumno sabe un diecisiete por ciento menos, ¿quién le devuelve lo que no aprendió durante el curso: el examen o la máquina?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "refutador2",
+       "nombre": "Irene Soler",
+       "pregunta": "Julia, ese ensayo inglés de la clase recuperada, ¿midió lo que sabían los alumnos de esos profesores sin la máquina, o solo el tiempo y la calidad de la preparación?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "conclusor",
+       "nombre": "Mateo Andreu",
+       "pregunta": "Julia, decís que el diseño lo decide el sistema. Esta noche, en casa, con el chat general en el bolsillo, ¿quién decide el diseño: el sistema o el alumno?"
+      }
+     ]
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador2",
+     "nombre": "Julia Arnau",
+     "tipo": "respuesta",
+     "texto": "En casa decide el alumno, Mateo, como con la calculadora del móvil. Pero el sistema decide qué tutor le ofrece y qué cuenta: práctica sin IA al principio y examen en el aula [3814] [3802]. Sin ese tutor, esa noche está solo."
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador2",
+     "nombre": "Julia Arnau",
+     "tipo": "discurso",
+     "texto": "Mateo me lleva al último choque, esta noche. Pablo respondió a Tomás: «peleárselo y preguntar mañana a su profesor». Mañana, Pablo. ¿Y esta noche, quién se sienta a su lado? Tú mismo dijiste qué hay detrás del cartel: alguien que te obliga a explicarte. Eso hace el tutor de Turquía: no suelta la respuesta y te pide que te expliques [3807]. En Ghana, uno por WhatsApp dio casi un curso extra por lo que cuesta un bocadillo [3803]. Hoy, casi la mitad de las familias paga clases particulares [3813], y la otra mitad se queda con la farola.\n\nRecapitulo. ¿Qué inteligencia artificial? La que elige el sistema, con una guía de este curso. ¿Empatar es beneficiar? Sí, cuando el alumno no sabe menos y el profesor gana casi una clase a la semana. ¿Y esta noche? IA o farola. Tres choques, una sola frase: el daño está en el diseño, y el diseño lo decide el sistema."
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 8,
+   "key": "ref2_contra",
+   "nombre": "Segunda refutación de Dialéctica (en contra)",
+   "seg": 300,
+   "equipo": "contra",
+   "tipo": "refutacion",
+   "rol": "refutador2",
+   "nota": {
+    "de": "Pablo Climent",
+    "para": "Irene Soler",
+    "texto": "Julia concedió dos veces: «en casa decide el alumno» y el chat general «usado como chuleta, sí» daña. Entonces el diseño no lo decide el sistema. Responde a lo de la clase ganada por el profesor [3805], que no hemos contestado: tiempo del profesor no es aprendizaje del alumno. Sin evidencias nuevas en la cruzada."
+   },
+   "turnos": [
+    {
+     "equipo": "contra",
+     "rol": "refutador2",
+     "nombre": "Irene Soler",
+     "tipo": "discurso",
+     "texto": "Julia nos ha repetido su frase hasta que sonara a obviedad: el daño está en el diseño, y el diseño lo decide el sistema. Yo os propongo algo mejor que repetirla, que es comprobarla. Porque a estas alturas este debate se reduce a tres preguntas de fondo. La primera, qué inteligencia artificial usa hoy el alumno y quién la elige. La segunda, qué queda cuando se cierra el cajón, y si el tiempo que gana el profesor es aprendizaje que gana el alumno. Y la tercera, para quién es el beneficio, sobre todo para el alumno que no puede pagar clases particulares.\n\nEmpiezo por la primera. Dos veces preguntamos a Kairós quién decide en casa, y dos veces nos dieron la misma respuesta. Tomás me contestó «en casa, el alumno», y Julia se lo repitió a Mateo casi palabra por palabra: «en casa decide el alumno». Fijaos en lo que eso le hace a su frase. Si en casa decide el alumno, el diseño que de verdad manda hoy no lo elige el sistema. Lo elige un chaval de quince años a las once de la noche, y elige el chat general, el que Valeria concedió que usa la mayoría.\n\n¿Y ese chat daña? Elena se lo preguntó a Julia, y Julia fue honesta: «usado como chuleta, sí». No es una sospecha nuestra. Lo midió el ensayo de PNAS [3451]: practicaron con él, se lo quitaron y sacaron un diecisiete por ciento menos que quienes nunca lo tuvieron.\n\nAntes de llegar a la guía del Ministerio, acepto la pregunta."
+    },
+    {
+     "equipo": "favor",
+     "rol": "introductor",
+     "nombre": "Valeria Domínguez",
+     "tipo": "interpelacion",
+     "texto": "Irene, en el ensayo de PNAS, ¿quién eligió qué versión usaba cada alumno: el chaval a las once de la noche o quienes organizaron el estudio?",
+     "manos": [
+      {
+       "equipo": "favor",
+       "rol": "refutador2",
+       "nombre": "Julia Arnau",
+       "pregunta": "Irene, en casa el alumno también decide si copia del solucionario o de la Wikipedia. ¿Eso los convierte en herramientas perjudiciales para el sistema educativo?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "introductor",
+       "nombre": "Valeria Domínguez",
+       "pregunta": "Irene, en el ensayo de PNAS, ¿quién eligió qué versión usaba cada alumno: el chaval a las once de la noche o quienes organizaron el estudio?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "refutador1",
+       "nombre": "Tomás Lledó",
+       "pregunta": "Irene, si esta noche decide el alumno, ¿quién le enseña a decidir bien: una escuela que usa la IA con método o una que la deja fuera?"
+      }
+     ]
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador2",
+     "nombre": "Irene Soler",
+     "tipo": "respuesta",
+     "texto": "Los investigadores, Valeria, por sorteo. Y ahí está la clave: en el estudio alguien eligió el tutor por el alumno. Esta noche, en casa, elige él, y elige el chat que restó un diecisiete por ciento [3451]."
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador2",
+     "nombre": "Irene Soler",
+     "tipo": "discurso",
+     "texto": "Fuera del estudio, según Julia, elige la guía del Ministerio, una guía de este curso. Es verdad, pero leed lo que pide: práctica sin inteligencia artificial al principio. Es decir, mientras se aprende, la máquina fuera. Una guía que guarda el solucionario en el cajón no demuestra que enseñe. Y, como decía Pablo, tampoco cierra el chat del bolsillo.\n\nPaso a la segunda pregunta, qué queda cuando se cierra el cajón. Julia lo llama sumar puntos: el alumno no sabe menos y el profesor gana casi una clase a la semana. Pero en la escuela solo hay un marcador, el del alumno, y una hora que el profesor ahorra no es una hora que el alumno aprende. La OCDE [3461] avisa, además, de que el profesor que delega demasiado puede dejar de formarse y alejarse de sus alumnos, que siguen prefiriendo que les corrija una persona. Lo que se gana en el reloj se puede perder en el vínculo.\n\n¿Y el examen que, según Julia, prueba que la evaluación funciona? Fijaos en lo que descubre: un diecisiete por ciento menos en quien practicó con el chat [3451]. Un termómetro que marca fiebre no convierte la gripe en algo beneficioso. Kairós nos pide aplaudir el diagnóstico y olvidar la enfermedad.\n\nAntes de la tercera pregunta, la de para quién, acepto la segunda interpelación."
+    },
+    {
+     "equipo": "favor",
+     "rol": "conclusor",
+     "nombre": "Marcos Peris",
+     "tipo": "interpelacion",
+     "texto": "Irene, decís que los alumnos prefieren que les corrija una persona. Si el profesor dedica a corregirles en persona la clase semanal que ahorra, ¿esa hora tampoco la gana el alumno?",
+     "manos": [
+      {
+       "equipo": "favor",
+       "rol": "refutador2",
+       "nombre": "Julia Arnau",
+       "pregunta": "Irene, en Turquía la fiebre la dio el chat que da la respuesta; con el tutor empataron, como reconoció Elena. ¿La gripe es la máquina o el diseño?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "conclusor",
+       "nombre": "Marcos Peris",
+       "pregunta": "Irene, decís que los alumnos prefieren que les corrija una persona. Si el profesor dedica a corregirles en persona la clase semanal que ahorra, ¿esa hora tampoco la gana el alumno?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "refutador1",
+       "nombre": "Tomás Lledó",
+       "pregunta": "Irene, en primaria también se aparta la calculadora mientras se aprende a sumar. ¿Eso demuestra que la calculadora es perjudicial para el sistema educativo?"
+      }
+     ]
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador2",
+     "nombre": "Irene Soler",
+     "tipo": "respuesta",
+     "texto": "Si se la dedicara, sí la ganaría, Marcos. Pero fijaos en el «si»: otra vez un condicional. Que se ahorra la hora está medido. Que llegue al alumno y que aprenda más con ella, eso nadie nos lo ha mostrado."
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador2",
+     "nombre": "Irene Soler",
+     "tipo": "discurso",
+     "texto": "Y ese «si» nos lleva a la tercera pregunta, para quién. Julia preguntaba «¿y esta noche, quién se sienta a su lado?». Ella misma se lo contestó a Mateo: «en casa decide el alumno». Esta noche, a su lado, no está el tutor de Ghana. Está el chat que da la respuesta. Y PISA [3457] nos dice quién aprende a usarlo con criterio: el favorecido, el que ya tenía a alguien al lado. Al otro se le deja solo con la máquina y, según la UNESCO, con sus datos expuestos [3459].\n\n¿Qué inteligencia artificial? La que elige el alumno en casa, y esa resta. ¿Qué queda al cerrar el cajón? Un empate con el tutor y un diecisiete por ciento menos con el chat [3451]. ¿Para quién? Para los de siempre. Un solucionario abierto en cada bolsillo, cada noche, no es una herramienta beneficiosa. Por eso nuestra respuesta sigue siendo no."
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 9,
+   "key": "ref3_favor",
+   "nombre": "Refutación cruzada de Kairós (a favor)",
+   "seg": 90,
+   "equipo": "favor",
+   "tipo": "cruzada",
+   "rol": "refutador2",
+   "nota": {
+    "de": "Marcos Peris",
+    "para": "Julia Arnau",
+    "texto": "Irene concedió en mi interpelación: «si se la dedicara, sí la ganaría». Cítala, porque la hora ya está medida [3805]. Lo de «en casa decide el alumno» devuélveselo: el examen y el tutor sí los decide el sistema [3802][3814]. No muestres fichas nuevas."
+   },
+   "turnos": [
+    {
+     "equipo": "favor",
+     "rol": "refutador2",
+     "nombre": "Julia Arnau",
+     "tipo": "discurso",
+     "texto": "Irene nos propuso no repetir mi frase, sino comprobarla. Acepto: comprobémosla en tres choques.\n\nEl primero, quién elige la inteligencia artificial. Valeria preguntó quién eligió la versión en Turquía, e Irene respondió: «los investigadores». Y cuando alguien eligió el tutor, el daño se frenó: empataron con quienes nunca lo tuvieron, como reconoció Elena [3807]. En casa decide el alumno, como con la calculadora del móvil. Pero qué tutor se le ofrece y qué cuenta en el examen lo decide la escuela, con una guía de este curso [3814] y evaluación en persona [3802]. Lo ganamos: el problema es quién elige, y eso lo controla el sistema.\n\nEl segundo, si empatar es beneficiar. Irene dijo que la hora del profesor no es del alumno, pero concedió a Marcos: «si se la dedicara, sí la ganaría». Esa hora ya está medida [3805], y a qué se dedica lo decide, otra vez, el sistema. Alumno que no sabe menos, profesor con una clase más: también lo ganamos. Y su termómetro, Irene, no cura la gripe, pero nadie receta sin él.\n\nEl tercero, esta noche. Elena concedió que esto hay que enseñarlo «a todos», y enseñarlo es diseño. El «no» de Dialéctica no saca el chat del bolsillo, y sin ese diseño, como decía Elena, al que no tiene se le deja solo con la máquina. Gana quien ofrece algo esta noche, y Dialéctica ofrece «mañana».\n\nFrase comprobada. El daño está en el diseño, y el diseño lo decide el sistema."
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 10,
+   "key": "ref3_contra",
+   "nombre": "Refutación cruzada de Dialéctica (en contra)",
+   "seg": 90,
+   "equipo": "contra",
+   "tipo": "cruzada",
+   "rol": "refutador2",
+   "nota": {
+    "de": "Mateo Andreu",
+    "para": "Irene Soler",
+    "texto": "Julia dice que Elena \"concedió\" el empate como beneficio: no, Elena dijo \"no saber menos no es beneficiar\". Su hora del profesor sigue en condicional (Marcos: \"si se la dedicara\"). \"Mañana\" con profesor > esta noche con chat que resta 17 % [3451]. Nada nuevo."
+   },
+   "turnos": [
+    {
+     "equipo": "contra",
+     "rol": "refutador2",
+     "nombre": "Irene Soler",
+     "tipo": "discurso",
+     "texto": "Julia ha comprobado su frase. Yo vuelvo a las tres preguntas de fondo, y a quién gana cada una.\n\n¿Qué inteligencia artificial usa hoy el alumno? Julia lo ha repetido: «en casa decide el alumno». Y elige el chat general, el que usa la mayoría, y que al retirarlo dejó a los alumnos un diecisiete por ciento por debajo [3451]. Que el daño se frenara cuando eligieron los investigadores solo prueba lo que pasa si alguien elige por él. Esta la ganamos con sus propias palabras.\n\n¿Qué queda al cerrar el cajón? Un empate, que Elena reconoció, pero no como beneficio. Dijo lo contrario: «no saber menos no es beneficiar». La hora del profesor está medida; que el alumno aprenda más con ella sigue colgando de un «si». ¿Y el termómetro? Claro que nadie receta sin él, Julia. Pero vuestra mejor receta solo deja al alumno donde estaría sin la máquina.\n\n¿Y para quién? Julia dice que ofrecemos «mañana». Sí: mañana, con un profesor que te obliga a explicarte, antes que esta noche, con un chat que te da la respuesta. Lo que iguala, como dijo Elena, es el profesor; sin él, el uso con criterio se lo quedan los de siempre [3457].\n\nTres preguntas, y las tres son nuestras. Kairós ha demostrado deberes mejores, pero no alumnos mejores. Por eso el solucionario sigue en el cajón, y nuestra respuesta sigue siendo no."
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 11,
+   "key": "conclusion_contra",
+   "nombre": "Conclusión de Dialéctica (en contra)",
+   "seg": 180,
+   "equipo": "contra",
+   "tipo": "conclusion",
+   "rol": "conclusor",
+   "nota": {
+    "de": "Irene Soler",
+    "para": "Mateo Andreu",
+    "texto": "Mateo: cita a Julia, «en casa decide el alumno»: su frase se cae sola. Nunca probaron que la hora ahorrada llegue al alumno (el «si» de Marcos). Su mejor tutor solo empata [3451]. No añadas evidencias nuevas. Cierra con el solucionario en el cajón."
+   },
+   "turnos": [
+    {
+     "equipo": "contra",
+     "rol": "conclusor",
+     "nombre": "Mateo Andreu",
+     "tipo": "discurso",
+     "texto": "¿Para qué sirve la escuela? Esa pregunta ha estado debajo de todo el debate, y para contestarla repasemos los tres choques.\n\nLos mediremos con una vara común. Valeria la fijó: qué sabe el alumno cuando le quitan la máquina. Y Marcos la precisó al preguntar a Elena: semanas después. Esa es la prueba del cajón, y la carga es de quien afirma el beneficio.\n\nEl primer choque fue qué inteligencia artificial juzgamos. Kairós lo resumió en su mejor frase: el daño está en el diseño, y el diseño lo decide el sistema. Pero cuando preguntamos quién decide esta noche, Tomás dijo «en casa, el alumno», y Julia me lo repitió: «en casa decide el alumno». Valeria ya había concedido que la mayoría usa el chat general. La frase se cae sola, porque el diseño que hoy manda no lo elige el sistema, lo elige un chaval de quince años. La pregunta está en presente, y su caso habla en condicional.\n\nEl segundo choque, el decisivo, fue qué queda al cerrar el cajón. Y aquí Kairós no ha aprobado su propia vara. De Harvard, Valeria fue honesta: se midió «justo al terminar, no semanas después». El tutor de Turquía empató con quien nunca tuvo máquina, y el chat que usa la mayoría restó un diecisiete por ciento [3451]. Julia lo llamó sumar puntos, porque el profesor recupera casi una clase a la semana. Pero que esa hora llegue al alumno cuelga de un «si» que nadie ha demostrado, y en la escuela, como decía Irene, solo hay un marcador: el del alumno.\n\nEl tercer choque fue para quién. Julia nos reprochó que ofrecemos «mañana». Lo aceptamos: mañana, con un profesor que te obliga a explicarte, antes que esta noche con una máquina que te da la respuesta. Porque lo que iguala, como dijo Elena, es el profesor, y sin él el uso con criterio se lo quedan los de siempre [3457]. Y de los datos de esos menores [3459], Kairós no ha dicho ni una palabra.\n\n¿Por qué gana el no? Porque la vara era común y Kairós no la ha superado. Porque juzgamos la inteligencia artificial que existe, no la que debería existir. Y porque un daño que cae sobre un menor que no puede elegir pesa más que cualquier promesa.\n\nAl empezar, Elena os enseñó este solucionario y os preguntó por qué el profesor lo guarda en el cajón. Responder a eso es responder para qué sirve la escuela. No sirve para producir respuestas, que de eso el mundo va sobrado. Sirve para que un chaval pueda un día enfrentarse solo a un problema que no viene en ningún solucionario. Kairós nos ha enseñado deberes mejores, pero no alumnos mejores. Por eso nuestra respuesta es no, y por eso este libro se queda en el cajón.",
+     "objeto": {
+      "nombre": "un solucionario de Matemáticas de 4.º de la ESO",
+      "dibujo": {
+       "colores": [
+        "#1b1b2f",
+        "#c0392b",
+        "#7b1e1e",
+        "#f1c40f",
+        "#f2efe6"
+       ],
+       "pixeles": [
+        "111111111.",
+        "132222221.",
+        "132444421.",
+        "132411421.",
+        "132444421.",
+        "132222221.",
+        "132222221.",
+        "132222221.",
+        "155555551.",
+        "111111111."
+       ]
+      }
+     }
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 12,
+   "key": "conclusion_favor",
+   "nombre": "Conclusión de Kairós (a favor)",
+   "seg": 180,
+   "equipo": "favor",
+   "tipo": "conclusion",
+   "rol": "conclusor",
+   "nota": {
+    "de": "Julia Arnau",
+    "para": "Marcos Peris",
+    "texto": "Mateo: «el diseño lo elige un chaval». Su «no» no le quita el chat del bolsillo: solo el sistema puede darle el tutor. Elena concedió enseñarlo «a todos», e Irene, que la hora «sí la ganaría». Responde lo de los datos de menores: herramientas institucionales (3814). Cierra con IA o farola."
+   },
+   "turnos": [
+    {
+     "equipo": "favor",
+     "rol": "conclusor",
+     "nombre": "Marcos Peris",
+     "tipo": "discurso",
+     "texto": "Esta tarde se han enfrentado dos papeles. Elena trajo un solucionario, que da la respuesta y por eso se guarda en el cajón. Valeria trajo un cartel de farola, el de alguien que se sienta a tu lado y te obliga a explicarte. El debate era a cuál se parece la inteligencia artificial, y eso depende del diseño. Lo medimos con la alternativa real, IA o farola, y con la vara más exigente, qué sabe el alumno sin la máquina.\n\nEl primer choque fue quién elige. En casa, el alumno, como con la calculadora. Pero Irene se lo explicó a Valeria: «en el estudio alguien eligió el tutor por el alumno». Y cuando alguien eligió, el daño se frenó [3807]. Eso es un sistema educativo, alguien que elige por el alumno mientras aprende, y ya lo hace con una guía de este curso [3814]. El «no» de Dialéctica no saca el chat del bolsillo. Solo renuncia a elegir.\n\nEl segundo choque, el decisivo, fue qué queda al cerrar el cajón. Usado como chuleta, el chat resta un diecisiete por ciento, y lo dijimos primero. El tutor, reconoció Elena, empata con quien nunca tuvo máquina [3807]. Y en la otra pata, el profesor recupera casi una clase cada semana sin perder calidad [3805]. Irene me concedió que, si esa hora llega al alumno, «sí la ganaría», y adónde va lo decide la escuela. No saber menos y ganar una clase no es quedarse donde se estaba.\n\nEl tercer choque fue para quién. Dialéctica ofrece «mañana», con un profesor. Nosotros también, y con una clase más. La diferencia es esta noche. Elena concedió que el uso con criterio hay que enseñarlo «a todos», y como decía Tomás, nadie enseña a desconfiar de una máquina que no entra en clase. Casi la mitad de las familias paga clases particulares [3813], y la otra mitad se queda a solas con el chat. ¿Y los datos de los menores? Riesgo real, por eso pedimos herramientas respaldadas por las instituciones [3814]. Un riesgo que se regula pesa menos que una desigualdad pegada en cada farola.\n\nAl empezar, Valeria os enseñó este cartel, y le faltaba casi la mitad de las tiras. Tener a alguien solo para ti era cosa de quien podía arrancar una. Os hemos enseñado un tutor que en Harvard dobló lo aprendido en una buena clase y en Ghana dio casi un curso extra por lo que cuesta un bocadillo [3801] [3803]. La imprenta no inventó los libros, los abarató. La inteligencia artificial no echa al profesor: imprime el cartel para todos.\n\nAl salir pasaréis junto a alguna farola con un papel como este. Fijaos en las tiras que siguen pegadas. Detrás de cada una hay un alumno que esta noche está solo. Nosotros defendemos que no lo esté. Por eso, sí.",
+     "objeto": {
+      "nombre": "un cartel de clases particulares con tiras recortables",
+      "dibujo": {
+       "colores": [
+        "#2b2b2b",
+        "#f4efe0",
+        "#3b5b9a",
+        "#c8372d"
+       ],
+       "pixeles": [
+        "1111111111",
+        "1222222221",
+        "1244444421",
+        "1222222221",
+        "1233333321",
+        "1233322221",
+        "1111111111",
+        "1221..1221",
+        "1221..1221",
+        "1111..1111"
+       ]
+      }
+     }
+    }
+   ],
+   "completa": true
+  }
+ ],
+ "jurado": {
+  "ganador": "contra",
+  "votos": [
+   {
+    "juez": "Carmen Llorens",
+    "perfil": "Jueza de fondo",
+    "voto": "contra"
+   },
+   {
+    "juez": "Álex Moreno",
+    "perfil": "Juez de forma",
+    "voto": "contra"
+   },
+   {
+    "juez": "Isabel Garrigós",
+    "perfil": "Jueza principal",
+    "voto": "contra"
+   }
+  ],
+  "decision": "3-0",
+  "items": {
+   "nombres": [
+    "Contextualización de la pregunta",
+    "Veracidad y verosimilitud de los argumentos",
+    "Profundidad y complejidad de los argumentos",
+    "Diversidad y veracidad de evidencias, citas y ejemplos",
+    "Adecuación a la premisa del debate",
+    "Refuta los argumentos del contrario",
+    "Uso adecuado de la lógica y ausencia de falacias",
+    "Preguntas (concesión, realización y respuestas)",
+    "Comienzos cautivadores y finales contundentes",
+    "Naturalidad y expresividad",
+    "Dominio del espacio",
+    "Contacto visual y dominio de voz y silencios",
+    "Equilibrio entre los miembros del equipo"
+   ],
+   "favor": [
+    4.33,
+    4.0,
+    4.0,
+    5.0,
+    4.0,
+    4.0,
+    3.67,
+    4.0,
+    5.0,
+    4.0,
+    4.33,
+    4.0,
+    4.33
+   ],
+   "contra": [
+    5.0,
+    4.0,
+    4.0,
+    4.0,
+    4.67,
+    4.0,
+    4.0,
+    5.0,
+    5.0,
+    4.33,
+    4.67,
+    4.0,
+    4.67
+   ]
+  },
+  "puntuacion": {
+   "favor": {
+    "items": 54.66,
+    "penalizaciones": 0,
+    "total": 54.66,
+    "avisos": 1,
+    "leves": 0,
+    "graves": 0
+   },
+   "contra": {
+    "items": 57.34,
+    "penalizaciones": 0,
+    "total": 57.34,
+    "avisos": 1,
+    "leves": 0,
+    "graves": 0
+   }
+  },
+  "puntos_oradores": {
+   "Pablo Climent": 3,
+   "Irene Soler": 8,
+   "Tomás Lledó": 1,
+   "Elena Bernabeu": 4,
+   "Marcos Peris": 1,
+   "Julia Arnau": 1
+  },
+  "mejor_orador": "Irene Soler",
+  "mejores": [
+   "Irene Soler",
+   "Elena Bernabeu",
+   "Pablo Climent"
+  ],
+  "mejor_por_puesto": {
+   "introductor": "Elena Bernabeu",
+   "refutador1": "Pablo Climent",
+   "refutador2": "Irene Soler",
+   "conclusor": "Marcos Peris"
+  },
+  "notas_intervenciones": [
+   {
+    "n": 1,
+    "orador": "Valeria Domínguez",
+    "nota": 4.7,
+    "comentario": ""
+   },
+   {
+    "n": 2,
+    "orador": "Valeria Domínguez",
+    "nota": 3.3,
+    "comentario": ""
+   },
+   {
+    "n": 3,
+    "orador": "Elena Bernabeu",
+    "nota": 5.0,
+    "comentario": ""
+   },
+   {
+    "n": 4,
+    "orador": "Elena Bernabeu",
+    "nota": 4.0,
+    "comentario": ""
+   },
+   {
+    "n": 5,
+    "orador": "Tomás Lledó",
+    "nota": 4.3,
+    "comentario": ""
+   },
+   {
+    "n": 6,
+    "orador": "Pablo Climent",
+    "nota": 4.7,
+    "comentario": ""
+   },
+   {
+    "n": 7,
+    "orador": "Julia Arnau",
+    "nota": 4.3,
+    "comentario": ""
+   },
+   {
+    "n": 8,
+    "orador": "Irene Soler",
+    "nota": 5.0,
+    "comentario": ""
+   },
+   {
+    "n": 9,
+    "orador": "Julia Arnau",
+    "nota": 4.0,
+    "comentario": ""
+   },
+   {
+    "n": 10,
+    "orador": "Irene Soler",
+    "nota": 4.3,
+    "comentario": ""
+   },
+   {
+    "n": 11,
+    "orador": "Mateo Andreu",
+    "nota": 4.7,
+    "comentario": ""
+   },
+   {
+    "n": 12,
+    "orador": "Marcos Peris",
+    "nota": 4.3,
+    "comentario": ""
+   }
+  ],
+  "incidencias_evidencias": [
+   {
+    "id": 3461,
+    "problema": "Elena la presenta como una certeza («el profesor que delega demasiado deja de formarse y se aleja de sus alumnos»), pero la ficha dice «pueden dejar de desarrollarse». Es una exageración leve. Irene la citó después correctamente («puede»). Además es una advertencia especulativa, no un resultado medido, y por eso pesa menos que [3804]/[3805]."
+   },
+   {
+    "id": 3453,
+    "problema": "Pablo dice que Cormann «explicó por qué» los alumnos que redactan con IA sacan peor nota. La ficha recoge una correlación de PISA y una recomendación; el nexo causal lo pone el orador. También omite la parte de la cita que favorece a Kairós («La IA puede ser útil, para dar retroalimentación o para la práctica personalizada»). El uso es selectivo, pero no falso."
+   },
+   {
+    "id": 3809,
+    "problema": "La ficha tiene cita_localizada false. La he comprobado: lo que se afirma (no perjudica el cálculo, y los alumnos de bajo rendimiento mejoran a mano al examinarse sin calculadora) coincide con la cita. Probablemente es una traducción. No hay incidencia."
+   },
+   {
+    "id": 3801,
+    "problema": "El estudio es con universitarios de Harvard (curso de física) y midió justo al terminar la sesión, como reconoció Valeria. Es correcto como dato, pero no sirve para la vara de retención que Kairós aceptó."
+   },
+   {
+    "id": 3462,
+    "problema": "Son exámenes no presenciales de un grado de Psicología en una universidad británica. Extenderlo a «una nota que no certifica nada» en el sistema escolar va demasiado lejos. Kairós lo respondió bien con la evaluación presencial [3802], y Dialéctica acabó aceptándola."
+   },
+   {
+    "id": 3813,
+    "problema": "El 47 % es correcto. «La otra mitad, nada» y «se queda a solas con el chat» van más allá de la ficha: no pagar clases no equivale a no poder pagarlas. La ficha añade además que el gasto crece sobre todo en los quintiles de renta más bajos y que la IA podría estar sustituyendo ya clases particulares en la ESO; Kairós no usó ninguna de las dos cosas."
+   },
+   {
+    "id": 3803,
+    "problema": "Es un preprint (arXiv) de los propios desarrolladores del tutor. Dialéctica no lo cuestionó, ni con su propia [3458] (evidencia que procede de quien vende), y su efecto sobre el aprendizaje quedó sin rebatir. Solo se discutió si es la IA que se usa hoy."
+   },
+   {
+    "id": 3455,
+    "problema": "Es un dato correlacional de PISA, y se usa como si fuera causal. La misma ficha dice que el uso moderado con fin de aprender puntúa algo más alto, algo que Kairós podría haber aprovechado."
+   },
+   {
+    "id": 3451,
+    "problema": "El dato es correcto: un 17 % menos con GPT Base y el daño «se mitiga en gran medida» con GPT Tutor, así que «empataron» es una aproximación aceptable. Pero Dialéctica traslada un resultado de acceso sin restricciones en sesiones de práctica en Turquía a «el chat que usa la mayoría» en casa, en España. Es una extrapolación, no un dato falso, y Kairós no la discutió."
+   },
+   {
+    "id": 3813,
+    "problema": "El 47 % de los hogares con escolares que pagan clases particulares está bien citado. «La otra mitad se queda con la farola» y «a solas con el chat» (Julia Arnau, Marcos Peris) son extrapolaciones retóricas que la ficha no dice. Además, la ficha señala que el gasto crece sobre todo en los quintiles de renta más bajos. No es un dato falso."
+   },
+   {
+    "id": 3805,
+    "problema": "«Casi una clase entera cada semana» por un ahorro de unos 49 minutos semanales: la aproximación es razonable. La calidad que se mantiene y el mayor beneficio para el profesor novel están en la ficha."
+   },
+   {
+    "id": 3809,
+    "problema": "Tiene «cita_localizada»: false. Lo que se afirma (no perjudica el cálculo a mano y mejoran los alumnos de bajo rendimiento al examinarse sin calculadora) coincide con la cita traducida del metaanálisis de Ellington. Uso correcto."
+   },
+   {
+    "id": 3814,
+    "problema": "Kairós lo usa bien durante todo el debate (práctica sin IA al principio, tareas que obligan a verificar, herramientas respaldadas por las instituciones). Su parte sobre protección de datos aparece por primera vez en la conclusión: argumento nuevo en el último turno."
+   },
+   {
+    "id": 3803,
+    "problema": "Comprobado: efecto de 0,36, «aproximadamente un año extra de aprendizaje», unos 5 dólares por alumno. Dialéctica no la respondió en ningún turno."
+   },
+   {
+    "id": 3801,
+    "problema": "Correcta: más del doble de ganancia mediana que la clase activa, en menos tiempo. Valeria Domínguez concedió con honestidad que se midió justo al terminar y no semanas después."
+   },
+   {
+    "id": 3461,
+    "problema": "Elena Bernabeu dice que el profesor que delega demasiado «deja de formarse y se aleja de sus alumnos». La ficha dice «pueden dejar de desarrollarse profesionalmente y perjudicar su relación» (may). Exagera la modalidad, aunque mantiene la condición «delega demasiado», e Irene Soler lo cita después bien («puede dejar de formarse»). No es un dato falso: sin penalización."
+   },
+   {
+    "id": 3809,
+    "problema": "Lleva cita_localizada: false. Lo que dice Kairós (la calculadora no perjudica el cálculo a mano y los alumnos con más dificultades mejoraron al examinarse sin ella) coincide con la cita de la ficha y se usa como analogía, no para decidir un choque. Sin penalización."
+   },
+   {
+    "id": 3813,
+    "problema": "La ficha dice que el 47 % de los hogares con escolares paga clases particulares y que el gasto se concentra en las rentas altas, aunque crece en los quintiles bajos. Kairós concluye que «para la otra mitad, nada» y que esa mitad «se queda a solas con el chat», pero la ficha no dice que todos los hogares que no pagan sean hogares que no pueden pagar. Es una inferencia retórica, no un dato falso: sin penalización."
+   },
+   {
+    "id": 3462,
+    "problema": "El 94 % sin detectar es exacto, pero se refiere a exámenes no presenciales de Psicología en una universidad británica y Dialéctica lo extiende a la evaluación escolar. Es un problema de alcance, no de veracidad, y Kairós lo respondió con la evaluación presencial [3802]. Sin penalización."
+   },
+   {
+    "id": 3801,
+    "problema": "La cita es correcta y Valeria Domínguez reconoció con honestidad que se midió justo al terminar la sesión. Dialéctica dice después que Kairós aceptó una vara de «semanas después» porque Marcos Peris lo preguntó en un supuesto. Es una exageración retórica, no un dato falso."
+   },
+   {
+    "id": 3451,
+    "problema": "Tanto el 17 % menos de la versión base como el 127 % de mejora del tutor durante la práctica (Pablo Climent: «más del doble») están en la ficha. Que el tutor «empató» resume razonablemente «estos efectos negativos se mitigan en gran medida» ([3807]: «mitigó este daño») y los dos equipos lo usaron igual."
+   },
+   {
+    "id": 3803,
+    "problema": "La ficha es correcta (efecto de 0,36, unos 5 dólares por alumno, móviles básicos) y Dialéctica no la discutió en ningún turno. Kairós tampoco la vinculó de forma explícita a la vara del cajón."
+   },
+   {
+    "id": 3814,
+    "problema": "Kairós la usa bien a lo largo del debate (práctica sin IA al principio, tareas de verificación, herramientas respaldadas por las instituciones). En la conclusión, Marcos Peris la usa por primera vez para responder al argumento de los datos de los menores. Es una respuesta nueva en el último turno y no la tengo en cuenta (ver aviso)."
+   }
+  ],
+  "acta": "### Carmen Llorens · Jueza de fondo · vota Dialéctica\n\n**Gana Dialéctica (en contra), por poco y por el fondo.**\n\n**Choque 1. ¿Qué inteligencia artificial juzgamos? Lo gana Dialéctica.**\nKairós planteó bien que una herramienta se juzga por el uso que le da el sistema y lo apoyó en la guía del INTEF de este curso [3814] y en la OCDE [3806]. El problema es que concedió dos veces «en casa decide el alumno» (Tomás a Irene y Julia a Mateo) y que la mayoría usa el chat general (Valeria a Pablo). Dialéctica usó esas concesiones para mostrar que «el diseño lo decide el sistema» no describe el uso real de hoy. Kairós contestó que el sistema decide qué tutor ofrece y qué cuenta en el examen, pero no aportó ninguna prueba de que hoy se esté ofreciendo ese tutor en España. La guía pide «práctica sin IA al principio», y Dialéctica la leyó con razón como un orden de uso, no como una prueba de beneficio. Repetir la frase no la demuestra, y Irene lo hizo ver.\n\n**Choque 2. ¿Qué queda al cerrar el cajón? Dialéctica gana la parte del alumno; Kairós, la del profesor y la de la evaluación.**\nLos dos equipos aceptaron la misma vara: qué sabe el alumno, semanas después y sin la máquina. Con ella, Harvard midió al terminar la sesión (lo concedió Valeria), la versión tutora de Turquía empata y la versión base resta un 17 % [3451][3807]. Ghana [3803] es la mejor prueba de aprendizaje de Kairós y nadie rebatió su efecto, pero Kairós nunca la ligó a la prueba del cajón y Dialéctica la desvió al choque 1.\n- **Profesor.** Aquí Kairós gana con claridad: dos ensayos con calificación de alta seguridad [3804][3805] frente a un «pueden» de la OCDE [3461].\n- **Evaluación.** También la gana Kairós: Pablo aceptó el examen presencial.\n- **Lo que falla en Kairós.** El «si lo descubre, la evaluación funciona» de Julia no se sigue: detectar el daño no lo convierte en beneficio, y el termómetro de Irene lo dejó claro. El argumento de que el alumno no pierde y el profesor gana una clase solo vale con el diseño tutor, y Kairós había concedido que ese no es el que se usa en casa. El «si se la dedicara, sí la ganaría» que concedió Irene sigue siendo un condicional.\n- **Lo que falla en Dialéctica.** Estrechó su marco sin justificarlo («solo hay un marcador, el del alumno») después de haber planteado las tres patas de la carta. Además, su resumen final omitió Ghana.\n\n**Choque 3. ¿Para quién? Está casi igualado, con ligera ventaja de Dialéctica.**\nKairós apoyó la igualdad en el mercado de clases particulares [3813] y en un tutor barato [3803]. Pero «IA o farola» es un falso dilema: la alternativa incluye al profesor, como señaló Pablo con [3455]. Y «la otra mitad, nada» va más allá de lo que dice la ficha. Dialéctica trajo una prueba del presente: el uso crítico llega más a los favorecidos [3457]. Kairós respondió bien que el «no» no saca el chat del bolsillo y que enseñar a todos exige meter la IA en clase. Dialéctica contestó que lo que iguala es el profesor. La protección de datos [3459] quedó sin respuesta hasta la última intervención de Kairós.\n\n**Balance.** Kairós trajo la evidencia más rica y ganó la parte del profesor, pero su tesis dependía de un diseño que su propio equipo reconoció que no es el que el alumno usa hoy. Además, su prueba de que el alumno «aprende más» no superó de forma explícita la vara que había aceptado. Dialéctica fijó el criterio, lo mantuvo con coherencia y convirtió las concesiones del rival en sus líneas decisivas. Sus fallos (ignorar Ghana, el marcador único y algún salto causal con PISA) le restan, pero no le dan la vuelta al resultado.\n\n### Álex Moreno · Juez de forma · vota Dialéctica\n\n## Decisión: gana Dialéctica (en contra), por poco\n\nEl debate fue de mucho nivel y muy igualado. Los dos equipos tuvieron objetos que estructuraron el debate (el cartel de la farola y el solucionario), finales memorables y un uso excelente de las palabras del rival. Lo decide quién fijó el marco con el que se juzgaron los choques de fondo. Lo fijó Dialéctica, y lo sostuvieron sus cuatro oradores con una coherencia notable.\n\n### 1. Qué inteligencia artificial se juzga y quién elige el diseño: Dialéctica\nKairós planteó una frase muy clara: «el daño está en el diseño, y el diseño lo decide el sistema». Pero en el examen cruzado y en las interpelaciones concedió cuatro cosas: que la mayoría usa «el chat general», que el tutor de Turquía es «la que debería usarse» y, dos veces, que «en casa decide el alumno». Dialéctica las convirtió en su columna: la pregunta está en presente y el caso de Kairós habla en condicional. Kairós contestó bien: el «no» no saca el chat del bolsillo, solo renuncia a elegir. Pero Pablo ya había hecho la distinción a tiempo: no decimos que la máquina no entre, decimos que no es beneficiosa. La ficha de la OCDE [3806] (el uso pedagógico del chat general también enseña) era la mejor respuesta de Kairós y se quedó en una respuesta del examen cruzado y en una interpelación.\n\n### 2. Qué queda al cerrar el cajón: Dialéctica, por la mínima\nKairós aceptó como vara «qué sabe el alumno cuando le quitan la máquina», y Dialéctica la aplicó con orden. Harvard se midió justo al terminar (lo concedió Valeria). En Turquía, el tutor empata y el chat resta un 17 % [3451]. Rendimiento no es aprendizaje [3452]. «Deberes mejores, pero no alumnos mejores» es la frase que el jurado se lleva. Kairós respondió mirando el sistema entero: el tutor no resta y el profesor recupera casi una clase a la semana sin perder calidad [3805]. Es un argumento real que Dialéctica dejó en un «si», y su «solo hay un marcador, el del alumno» chocaba con las tres patas que planteó Elena. Aun así, los dos conclusores llamaron decisivo a este choque y lo centraron en el alumno, que es donde Dialéctica era más fuerte. Kairós nunca presentó Ghana [3803], que nadie le respondió, como la prueba de que su vara se superaba. Ese fue su recurso desaprovechado.\n\n### 3. Para quién: Kairós\nLa imagen de la farola y el «esta noche» fueron lo mejor de Kairós en forma y en fondo. Dialéctica aceptó «mañana» con honestidad, y Elena concedió que el uso crítico hay que enseñarlo «a todos». Tomás cerró la jugada: «nadie enseña a desconfiar de una máquina que no entra en clase». Dialéctica respondió con PISA [3457] (el uso con criterio llega a los favorecidos) y con los datos de los menores, pero no desarrolló el mecanismo del daño. Kairós no contestó a los datos hasta la conclusión, cuando ya no había réplica.\n\n### 4. La evaluación: Kairós\n«La prueba del cajón ya existe. Se llama examen» neutralizó el 94 % de exámenes no detectados [3462]. El intercambio del termómetro («lo descubre», «nadie receta sin él») quedó en tablas, y la evaluación dejó de ser un daño para Dialéctica.\n\n### Por qué gana Dialéctica\nKairós gana dos choques y Dialéctica dos, pero los de Dialéctica eran los que pesaban: qué IA se juzga y qué aprende el alumno. En la forma, que es lo que más pesa en mi papeleta, los dos equipos rozan el máximo en comienzos y finales. Dialéctica fue algo más natural y mejor trabada entre compañeros: las tres preguntas pasan de Pablo a Irene y a Mateo, y el solucionario abre y cierra el debate. Además puso el vocabulario del debate: hasta Kairós acabó hablando de la «prueba del cajón». Kairós perdió algo de frescura con el estribillo de Julia, que repetido seis u ocho veces sonó a eslogan e Irene lo desmontó con «comprobarla», y con una exposición inicial cargada de metáforas y cifras. El final de Marcos, con la farola al salir, fue el más memorable de la tarde, pero no bastó para darle la vuelta al marco.\n\n### Isabel Garrigós · Jueza principal · vota Dialéctica\n\n## Decisión: gana Dialéctica (EN CONTRA), por poco\n\nNingún equipo se pasó de tiempo de forma sancionable: todas las desviaciones son de 8 segundos o menos. Anoto dos avisos sin descuento, uno por refutar en la exposición inicial (Dialéctica) y otro por dar una respuesta nueva en la conclusión (Kairós). No hay datos falsos: las fichas que comprobé dicen lo que se les atribuye.\n\n### Choque 1. ¿Qué inteligencia artificial juzgamos? Lo gana Dialéctica\nKairós planteó bien que una herramienta se juzga por el uso que le da el sistema, y lo apoyó con la guía del Ministerio de este curso [3814] y con la OCDE [3806]. Pero en el examen cruzado y en las interpelaciones concedió tres cosas:\n- que la mayoría usa «el chat general» (Valeria);\n- que el tutor que empató es «la que debería usarse» (Tomás);\n- y, dos veces, que «en casa decide el alumno» (Tomás y Julia).\n\nIrene Soler juntó esas concesiones para poner a prueba la frase de Kairós («el diseño lo decide el sistema»), y la frase quedó tocada. Kairós contestó que el sistema decide qué cuenta, con examen presencial y práctica sin IA. Eso resuelve la evaluación, pero no lo que el chat le hace esta noche al aprendizaje del alumno. Como la pregunta está en presente, Dialéctica se lleva este choque con las palabras de su rival.\n\n### Choque 2. ¿Qué queda al cerrar el cajón? El decisivo para los dos equipos. Lo gana Dialéctica, por poco\nKairós aceptó como vara «qué sabe el alumno cuando le quitan la máquina». Con esa vara:\n- reconoció que lo de Harvard se midió justo al terminar la sesión;\n- el tutor de Turquía empata;\n- y el chat que más se usa resta un 17 % [3451].\n\nKairós intentó sumar el tiempo que gana el profesor [3805]. Es legítimo, porque la pregunta habla del sistema, y Kairós señaló con acierto que Elena pidió mirar «el sistema entero». La frase de Irene («en la escuela solo hay un marcador») contradice el criterio de las tres patas que fijó Elena. Aun así, la suma de Kairós se apoya en que «el alumno no sabe menos», y eso solo vale para el tutor diseñado, que es justo lo que perdió en el choque 1. Además, que la hora ahorrada llegue al alumno quedó en el «si» que Irene concedió y supo devolver.\n\nA Dialéctica le cuesta no haber respondido nunca a lo de Ghana [3803], la prueba más sólida de aprendizaje que trajo Kairós, ni a la OCDE [3806]. Su lema «deberes mejores, no alumnos mejores» no encaja con dos estudios que midieron aprendizaje. Pero Kairós tampoco dijo nunca que Ghana superara la vara del cajón, y el jurado no puede hacer ese trabajo por ellos.\n\n### Choque 3. La evaluación. Lo gana Kairós\nTomás respondió al 94 % sin detectar [3462] con «la prueba del cajón ya existe: se llama examen» [3802]. Pablo contestó que el examen en el aula «no arregla el daño, lo descubre», y Julia le dio la vuelta: si lo descubre, la evaluación funciona. La imagen del termómetro de Irene fue buena, pero no recuperó el argumento de que la nota ya no certifica nada.\n\n### Choque 4. ¿Para quién? Ligera ventaja para Kairós, con un argumento sin respuesta de Dialéctica\n- A favor de Kairós: la concesión de Elena («a todos»), la idea de que «nadie enseña a desconfiar de una máquina que no entra en clase» y la réplica «¿y esta noche?» frente al «mañana» de Pablo.\n- A favor de Dialéctica: PISA [3457] muestra que la brecha en el uso crítico existe hoy, y el argumento de los datos de los menores [3459] no recibió respuesta hasta la última conclusión, que no tengo en cuenta.\n\n### Valoración final\nLos dos equipos señalaron el segundo choque como el decisivo, y ese choque dependía del primero, que Dialéctica ganó con las concesiones de Kairós. Kairós trajo evidencias más variadas y sólidas, ganó la evaluación y estuvo más fuerte en la desigualdad, pero acabó respondiendo a «puede el sistema hacerla beneficiosa» más que a «es beneficiosa», en presente. Dialéctica respondió a la pregunta en el contexto de la carta (presente, España, pensamiento crítico, equidad y datos de los menores) con más coherencia de principio a fin. Sus fallos fueron dejar sin respuesta lo de Ghana y la OCDE [3806] y abandonar su propio criterio de las tres patas. Es una victoria ajustada.",
+  "feedback_equipos": {
+   "favor": "**Carmen Llorens (jueza de fondo):** **Valeria (introducción).** El cartel de la farola es un exordio excelente. Definiste «beneficiosa» con tres criterios y fijaste un criterio de juicio claro. Pero aceptaste la vara más exigente («qué sabe el alumno sin la máquina») sin preparar la prueba que la cumple. Ghana mide crecimiento del aprendizaje a lo largo del tiempo: dilo así, porque es tu respuesta a la prueba del cajón. En el examen cruzado, tu honestidad es valiosa, pero cada concesión debe ir con su marco. «El chat general, lo concedo» acabó siendo la palanca del rival; preparad respuestas del tipo «concedo X, y por eso Y». Ojo también con «IA o farola»: el rival puede señalar que la alternativa también es el profesor del aula.\n\n**Tomás (primera refutación).** Muy buena refutación: diste la vuelta al solucionario («nos ha traído las instrucciones de uso») y respondiste a la evaluación de raíz («la prueba del cajón ya existe: se llama examen»). En las interpelaciones, «en casa, el alumno» dio al rival su mejor línea. Podías haber dicho que el sistema también forma hábitos en casa, con tareas que obligan a verificar [3814]. Te faltó subrayar que [3804] es ChatGPT, la IA general de hoy, y que ya beneficia al sistema en presente.\n\n**Julia (segunda refutación y refutación cruzada).** La hoja de ruta por choques y la gestión de las interpelaciones fueron muy claras. Repetir la frase es un recurso arriesgado: un jurado de fondo quiere ver cómo se demuestra, no oírla más veces, y el rival te lo devolvió. «Si el examen lo descubre, la evaluación funciona» no responde al daño. Lo que hacía falta era sopesarlo: por qué una clase semanal del profesor y el tutor compensan el uso como chuleta. La analogía de la liga es buena; justifica por qué la parte del profesor cuenta igual.\n\n**Marcos (conclusión).** Buena síntesis por choques, buen cierre circular con el cartel y buena explotación de la concesión de Irene. La respuesta sobre los datos de los menores llega tarde: en la conclusión no deben abrirse líneas nuevas, y además ese punto llevaba todo el debate en la mesa.\n\n**Equipo.** La evidencia es vuestro punto fuerte: es variada, fiable y está bien citada. Repartid antes las respuestas a todo el caso rival: datos de menores [3459] y el Reglamento europeo [3460], que podíais haber convertido en garantía. Atacad la naturaleza correlacional de PISA ([3455] dice que el uso moderado con fin de aprender puntúa algo más) y usad las fichas del rival a vuestro favor: Cormann [3453] dice que la IA puede ser útil para retroalimentación y práctica personalizada. Ante «la pregunta está en presente», llevad pruebas de que el sistema ya está desplegando el diseño que defendéis, no solo una guía.\n\n**Álex Moreno (juez de forma):** **Valeria Domínguez.** El cartel con tiras recortables es un comienzo de los que se recuerdan: une un objeto, un dato [3813] y vuestra tesis en treinta segundos, y lo cerrasteis bien con «un cartel al que no se le acaben nunca las tiras». Mejorad la densidad: imprenta, calculadora y chuleta, GPS, farola y bocadillo son demasiadas imágenes para cuatro minutos. Quedaos con una principal y dos de apoyo. El tercer argumento salió apretado de cifras, y conviene dejar que cada dato respire. En el examen cruzado, vuestra honestidad da credibilidad («no os vendo memoria a largo plazo»). Pero tres concesiones («solo evitó que supieran menos», «el chat general, lo concedo», «justo al terminar») se convirtieron en la columna del rival. Preparad respuestas que concedan el hecho y fijen a la vez vuestro marco en la misma frase.\n\n**Tomás Lledó.** Gran refutación de forma: humor natural para entrar («nunca supimos en qué cajón estaba»), un reencuadre brillante («no nos ha traído un argumento, nos ha traído las instrucciones de uso») y frases que se quedan («Se llama examen», «La chuleta la prohibimos todos»). Mejorad las respuestas a las interpelaciones: «en casa, el alumno» y «la que debería usarse» le dieron al rival sus dos líneas maestras. Llevad preparada la respuesta al encuadre presente frente a condicional: la guía es la IA del sistema hoy, y el chat del bolsillo existe tanto si el jurado vota sí como si vota no. Quedaron sin contestar la carga de la prueba (UNESCO) y la distinción entre rendimiento y aprendizaje.\n\n**Julia Arnau.** Muy buena estructura choque por choque, que se entiende a la primera, y dos imágenes excelentes («empatar un partido y ganar otro es sumar puntos», «nadie receta sin él»). El estribillo da cohesión, pero repetido tantas veces suena a eslogan y le dio al rival un blanco fácil. Usadlo dos o tres veces, en los momentos clave y variando la formulación. En la refutación cruzada, mostrad por qué ganáis cada choque en vez de declararlo («lo ganamos»). En el fondo, Ghana [3803] habla de un curso extra de aprendizaje y nadie la respondió: era vuestra prueba contra el «deberes mejores, no alumnos mejores», y había que decirlo así.\n\n**Marcos Peris.** «Esta tarde se han enfrentado dos papeles» es un arranque de conclusión excelente, y el final con la farola al salir del aula se queda en la memoria. La ponderación («un riesgo que se regula pesa menos que una desigualdad») es clara. Mejorad el momento: la respuesta sobre los datos de los menores llegó por primera vez en la conclusión, y tenía que salir antes, porque la ficha de la guía la tenía. Cuidado también al preguntar: vuestro «semanas después» del examen cruzado precisó una vara que vuestras fichas de Harvard no cumplían, y el rival la usó.\n\n**Equipo.** Muy buena conexión entre compañeros: la farola, «esta noche» y las concesiones del rival recogidas por todos. Para el próximo debate, preparad juntos la defensa del encuadre «presente frente a condicional» y llevad al centro la ficha de la OCDE sobre el uso pedagógico del chat general. No la dejéis solo para respuestas de veinte segundos.\n\n**Isabel Garrigós (jueza principal):** **Equipo.** Trajisteis las evidencias más variadas y sólidas del debate (ensayos aleatorizados en Harvard, Ghana e Inglaterra, la reflexión de la OCDE sobre el diseño del estudio de Turquía, el metaanálisis de Ellington, EsadeEcPol y la guía del Ministerio) y unas metáforas que se sostienen unas a otras (farola, imprenta, calculadora, GPS). Hay tres cosas que mejorar:\n1. **Cuidad las concesiones.** «El chat general, lo concedo», «la que debería usarse» y, dos veces, «en casa decide el alumno» le dieron al rival la base de todo su caso. Se puede ser honesto sin regalar el marco: «la que el sistema ya está eligiendo este curso, y la general usada con método, que según la OCDE también enseña [3806]».\n2. **Rentabilizad lo que el rival no contesta.** Lo de Ghana no lo tocaron nunca, y era vuestra mejor prueba de que se aprende más, no solo de que se hacen mejor los deberes. Decidlo en voz alta y atadlo a vuestra vara.\n3. **No dejéis argumentos sin respuesta.** Los datos de los menores y el Reglamento europeo aparecieron en la exposición inicial rival y no los contestasteis hasta la última conclusión, donde una respuesta nueva no cuenta. También quedaron sin responder la correlación de PISA (quien no usa chatbots saca más nota) y la frase del secretario general de la OCDE.\n\n**Valeria Domínguez (introductora).** El cartel con tiras como exordio funciona muy bien y lo recuperáis al final. Definiciones claras, una discrepancia con la carta bien justificada («toda herramienta tiene quien la empuña») y un criterio doble (la alternativa y la vara del cajón). En el examen cruzado respondes con honestidad, pero cada respuesta empieza por la concesión y el rival se queda solo con esa parte. Prepara respuestas que reencuadren antes de conceder: por ejemplo, que el examen de Harvard se hizo sin el tutor, y eso cumple la vara tal como tú la formulaste. Y no dejes que el rival le añada «semanas después» sin discutirlo.\n\n**Tomás Lledó (refutador 1).** Convertir el solucionario en «las instrucciones de uso» y «la prueba del cajón ya existe: se llama examen» son de lo mejor del debate. Respondes a los tres argumentos rivales y gestionas bien las interpelaciones. Pero «la que debería usarse» os persiguió hasta la conclusión rival: ante una pregunta de presente, contesta en presente. Y aprovecha tu turno para el argumento de los datos, que nadie de tu equipo contestó.\n\n**Julia Arnau (refutadora 2 y refutación cruzada).** Muy buena estructura por choques, y darle la vuelta a «no lo arregla, lo descubre» y a «¿y esta noche?» funcionó. La frase repetida da unidad, pero Irene la puso a prueba con vuestras propias concesiones y hacía falta una respuesta de fondo sobre lo que pasa en casa (el tutor que ofrece el sistema, que lo de Ghana funciona por WhatsApp, la OCDE), no solo sobre lo que cuenta en el examen. En la refutación cruzada, «lo ganamos» es una afirmación: enseña por qué.\n\n**Marcos Peris (conclusor).** Cierre simétrico con el cartel, final emotivo y bien medido, y buen uso de las concesiones de Irene y de Elena. Dos avisos: tu pregunta del examen cruzado con «semanas después» acabó presentada como la vara común (cuidado con los supuestos que el rival puede adoptar), y la respuesta sobre los datos llegó por primera vez en la conclusión. Te faltó contestar a «deberes mejores, no alumnos mejores» explicando que Harvard y Ghana midieron aprendizaje, no deberes.",
+   "contra": "**Carmen Llorens (jueza de fondo):** **Elena (introducción).** Marco muy sólido: la pregunta en presente, la prueba del cajón, la carga de la prueba con la UNESCO [3458] y la estructura de la carta. El solucionario es un exordio potente y está bien conectado con la tesis. Evita refutar en la exposición inicial: usar las respuestas de Valeria para adelantar la réplica a la versión tutora resta pureza a la exposición. No conviertas un «pueden» de la ficha [3461] en un «deja de formarse». En el examen cruzado respondiste con firmeza, pero tu «a todos» le dio a Kairós el argumento de que la IA tiene que entrar en clase. Prepara una respuesta que no conceda esa consecuencia.\n\n**Pablo (primera refutación).** Muy buena estructura en tres preguntas, con citas literales del rival. «El examen en el aula no arregla el daño, lo descubre» fue de lo mejor del debate. Cuidado con presentar como causa lo que PISA y Cormann muestran como correlación, y no recortes la parte de la cita que favorece al rival: un jurado que lee la ficha lo nota. A Ghana le respondiste con «no es lo que hay en el bolsillo», pero no discutiste su efecto. Tenías [3458] para cuestionar un estudio hecho por los propios desarrolladores.\n\n**Irene (segunda refutación y refutación cruzada).** Desmontaste la frase del rival con sus propias concesiones; el termómetro fue muy eficaz y la respuesta a Valeria sobre el sorteo, ágil. Pero «solo hay un marcador, el del alumno» contradice el marco de las tres patas que planteó Elena: o lo justificas o mantienes la coherencia. Las pruebas del tiempo del profesor (dos ensayos de alta seguridad) solo recibieron un «si». Hace falta explicar por qué no cuentan o por qué pesan menos que el daño al alumno.\n\n**Mateo (conclusión).** Resumen claro por choques, bien anclado en las citas del rival y con un cierre circular contundente. Afirmar que el rival no superó la vara sin mencionar su mejor prueba (Ghana) debilita el resumen ante un jurado atento. Nombra la mejor prueba contraria y explica por qué no basta. Sopesa de forma explícita el daño al alumno frente al beneficio del profesor.\n\n**Equipo.** Coherencia de equipo y uso de las concesiones rivales ejemplares, con preguntas del examen cruzado muy bien dirigidas. Os quedaron sin responder Ghana y Ellington, y la parte del profesor solo la discutisteis con una advertencia especulativa. Preparad respuestas de fondo a la mejor evidencia del rival, no solo al encuadre. Vigilad también la tensión entre «decimos que no es beneficiosa» y «la escuela debe enseñar a usarla a todos»: el rival puede explotarla.\n\n**Álex Moreno (juez de forma):** **Elena Bernabeu.** El solucionario y «la escuela es el único taller donde lo fabricado se tira en junio» marcaron el vocabulario de todo el debate, y el cierre con el libro en el cajón fue redondo. Mejorad el reparto del tiempo: el tercer argumento («sin maestro y sin nota») salió telegráfico, con dos fichas en dos frases, y el segundo amontonó UNESCO y Reglamento sin explicar cómo se produce el daño. Cuidado con contestar al rival en la exposición inicial. Usar lo concedido en el examen cruzado es legítimo, pero adelantar la respuesta a la versión tutora puede leerse como refutar. En el examen cruzado, respuestas firmes que giraban cada pregunta a vuestro favor. Aun así, «empataron» y «a todos» los usó Kairós después: pensad la siguiente jugada del rival antes de conceder.\n\n**Pablo Climent.** «Leámoslas juntos, Tomás» es una manera magnífica de darle la vuelta a la imagen del rival. Las tres preguntas dieron al equipo una estructura que heredaron Irene y Mateo, y «no lo arregla, lo descubre» fue de lo mejor del debate. Mejorad la respuesta a la interpelación del alumno atascado: «peleárselo y preguntar mañana» fue honesta, pero le regaló a Kairós su línea de «esta noche». Llevad una respuesta para esa noche. Quedaron sin contestar Ghana y la ficha de la OCDE sobre el uso pedagógico del chat general.\n\n**Irene Soler.** «Os propongo algo mejor que repetirla, que es comprobarla» es la mejor respuesta posible a un estribillo, y el uso de citas literales del rival fue preciso y natural. El termómetro y la gripe se entiende al instante. Cuidad la coherencia de las definiciones: «en la escuela solo hay un marcador, el del alumno» choca con las tres patas del sistema que planteó Elena, y un rival atento lo aprovecha. «Si se la dedicara, sí la ganaría» abrió una puerta. En la refutación cruzada, «las tres son nuestras» convence menos que enseñar por qué.\n\n**Mateo Andreu.** Abrir con «¿para qué sirve la escuela?» y cerrar con el solucionario da una conclusión circular y muy recordable. La ponderación final, con tres razones explícitas, ayuda mucho al jurado. Mejorad la cobertura: decir que el rival no aprobó su propia vara pide cerrar también su evidencia más fuerte, no solo la más débil, y Ghana quedó sin tocar en todo el debate.\n\n**Equipo.** Coherencia excepcional entre los cuatro: el mismo marco, las mismas preguntas y las concesiones del rival bien recogidas. Para el próximo debate, no dependáis de una sola cifra: el 17 % sonó una docena de veces, y teníais PISA [3455] y la OCDE [3453] para variar el apoyo. Desarrollad también el mecanismo de los riesgos para los datos de los menores en lugar de solo enunciarlos.\n\n**Isabel Garrigós (jueza principal):** **Equipo.** Un equipo muy coherente: las tres preguntas (qué IA, qué queda, para quién) recorren los cuatro turnos y aprovecháis con precisión las concesiones que sacáis en el examen cruzado y en las interpelaciones. Hay tres cosas que mejorar:\n1. **Responded también a la mejor evidencia del rival, no solo a la más débil.** Lo de Ghana, la OCDE sobre el uso pedagógico de la IA general y el metaanálisis de Ellington se quedaron sin respuesta, y vuestro lema «deberes mejores, no alumnos mejores» no encaja con estudios que midieron aprendizaje.\n2. **Mantened vuestro propio criterio.** Elena definió el sistema con tres patas (quién enseña, cómo se enseña, cómo se evalúa) y más tarde se dijo que «solo hay un marcador, el del alumno». El rival lo aprovechó. Si queréis centraros en el alumno, defendedlo desde la exposición inicial.\n3. **Desarrollad antes los argumentos que usáis para cerrar.** Los datos de los menores y el Reglamento europeo pesaron en la conclusión, pero apenas se trabajaron antes.\n\n**Elena Bernabeu (introductora).** Contextualización excelente: la carta (quién, cómo, evaluación), una definición de educar bien justificada («lo que sale de la escuela es el alumno»), la IA en presente con datos españoles, la prueba del cajón y la carga de la prueba. El solucionario es un exordio muy eficaz. Cuidado con rebatir en la exposición inicial: la frase sobre la versión con barreras responde a un argumento rival y debe ir en las refutaciones. Mantén la modalidad de las fichas: la OCDE dice que el profesor «puede» dejar de formarse. En el examen cruzado, respuestas firmes y breves, y «no saber menos no es beneficiar» fue muy buena.\n\n**Pablo Climent (refutador 1).** Abrir con «¿quién está siguiendo esas instrucciones?» devuelve bien la jugada del solucionario, y las tres preguntas le dieron al equipo su columna vertebral. Las evidencias nuevas están bien elegidas (rendimiento frente a aprendizaje en la OCDE, Cormann, PISA). Pero «peleárselo y preguntar mañana» se volvió en vuestra contra («¿y esta noche?»): prepara para el alumno sin recursos una respuesta que ofrezca algo ahora. «El examen no arregla el daño, lo descubre» admitía la vuelta que le dieron, así que anticípala.\n\n**Irene Soler (refutadora 2 y refutación cruzada).** Poner a prueba la frase del rival con su doble concesión fue lo más eficaz del debate, y la forma de atrapar el «si» en la interpelación de Marcos fue impecable. La imagen del termómetro funciona, pero el rival la devolvió («nadie receta sin él»): ten preparado el segundo paso. Ataca los estudios concretos del rival en vez de resumirlos con un lema.\n\n**Mateo Andreu (conclusor).** «¿Para qué sirve la escuela?» es una buena pregunta para ordenar el cierre, la ponderación es clara y la vuelta al solucionario es contundente. Cuidado con presentar el supuesto de una pregunta rival como si hubiera fijado la vara: un jurado atento lo nota. Un resumen de choques que deja fuera la mejor evidencia del rival es más fácil de desmontar."
+  },
+  "feedback": "#### Kairós (a favor)\n\n**Carmen Llorens (jueza de fondo):** **Valeria (introducción).** El cartel de la farola es un exordio excelente. Definiste «beneficiosa» con tres criterios y fijaste un criterio de juicio claro. Pero aceptaste la vara más exigente («qué sabe el alumno sin la máquina») sin preparar la prueba que la cumple. Ghana mide crecimiento del aprendizaje a lo largo del tiempo: dilo así, porque es tu respuesta a la prueba del cajón. En el examen cruzado, tu honestidad es valiosa, pero cada concesión debe ir con su marco. «El chat general, lo concedo» acabó siendo la palanca del rival; preparad respuestas del tipo «concedo X, y por eso Y». Ojo también con «IA o farola»: el rival puede señalar que la alternativa también es el profesor del aula.\n\n**Tomás (primera refutación).** Muy buena refutación: diste la vuelta al solucionario («nos ha traído las instrucciones de uso») y respondiste a la evaluación de raíz («la prueba del cajón ya existe: se llama examen»). En las interpelaciones, «en casa, el alumno» dio al rival su mejor línea. Podías haber dicho que el sistema también forma hábitos en casa, con tareas que obligan a verificar [3814]. Te faltó subrayar que [3804] es ChatGPT, la IA general de hoy, y que ya beneficia al sistema en presente.\n\n**Julia (segunda refutación y refutación cruzada).** La hoja de ruta por choques y la gestión de las interpelaciones fueron muy claras. Repetir la frase es un recurso arriesgado: un jurado de fondo quiere ver cómo se demuestra, no oírla más veces, y el rival te lo devolvió. «Si el examen lo descubre, la evaluación funciona» no responde al daño. Lo que hacía falta era sopesarlo: por qué una clase semanal del profesor y el tutor compensan el uso como chuleta. La analogía de la liga es buena; justifica por qué la parte del profesor cuenta igual.\n\n**Marcos (conclusión).** Buena síntesis por choques, buen cierre circular con el cartel y buena explotación de la concesión de Irene. La respuesta sobre los datos de los menores llega tarde: en la conclusión no deben abrirse líneas nuevas, y además ese punto llevaba todo el debate en la mesa.\n\n**Equipo.** La evidencia es vuestro punto fuerte: es variada, fiable y está bien citada. Repartid antes las respuestas a todo el caso rival: datos de menores [3459] y el Reglamento europeo [3460], que podíais haber convertido en garantía. Atacad la naturaleza correlacional de PISA ([3455] dice que el uso moderado con fin de aprender puntúa algo más) y usad las fichas del rival a vuestro favor: Cormann [3453] dice que la IA puede ser útil para retroalimentación y práctica personalizada. Ante «la pregunta está en presente», llevad pruebas de que el sistema ya está desplegando el diseño que defendéis, no solo una guía.\n\n**Álex Moreno (juez de forma):** **Valeria Domínguez.** El cartel con tiras recortables es un comienzo de los que se recuerdan: une un objeto, un dato [3813] y vuestra tesis en treinta segundos, y lo cerrasteis bien con «un cartel al que no se le acaben nunca las tiras». Mejorad la densidad: imprenta, calculadora y chuleta, GPS, farola y bocadillo son demasiadas imágenes para cuatro minutos. Quedaos con una principal y dos de apoyo. El tercer argumento salió apretado de cifras, y conviene dejar que cada dato respire. En el examen cruzado, vuestra honestidad da credibilidad («no os vendo memoria a largo plazo»). Pero tres concesiones («solo evitó que supieran menos», «el chat general, lo concedo», «justo al terminar») se convirtieron en la columna del rival. Preparad respuestas que concedan el hecho y fijen a la vez vuestro marco en la misma frase.\n\n**Tomás Lledó.** Gran refutación de forma: humor natural para entrar («nunca supimos en qué cajón estaba»), un reencuadre brillante («no nos ha traído un argumento, nos ha traído las instrucciones de uso») y frases que se quedan («Se llama examen», «La chuleta la prohibimos todos»). Mejorad las respuestas a las interpelaciones: «en casa, el alumno» y «la que debería usarse» le dieron al rival sus dos líneas maestras. Llevad preparada la respuesta al encuadre presente frente a condicional: la guía es la IA del sistema hoy, y el chat del bolsillo existe tanto si el jurado vota sí como si vota no. Quedaron sin contestar la carga de la prueba (UNESCO) y la distinción entre rendimiento y aprendizaje.\n\n**Julia Arnau.** Muy buena estructura choque por choque, que se entiende a la primera, y dos imágenes excelentes («empatar un partido y ganar otro es sumar puntos», «nadie receta sin él»). El estribillo da cohesión, pero repetido tantas veces suena a eslogan y le dio al rival un blanco fácil. Usadlo dos o tres veces, en los momentos clave y variando la formulación. En la refutación cruzada, mostrad por qué ganáis cada choque en vez de declararlo («lo ganamos»). En el fondo, Ghana [3803] habla de un curso extra de aprendizaje y nadie la respondió: era vuestra prueba contra el «deberes mejores, no alumnos mejores», y había que decirlo así.\n\n**Marcos Peris.** «Esta tarde se han enfrentado dos papeles» es un arranque de conclusión excelente, y el final con la farola al salir del aula se queda en la memoria. La ponderación («un riesgo que se regula pesa menos que una desigualdad») es clara. Mejorad el momento: la respuesta sobre los datos de los menores llegó por primera vez en la conclusión, y tenía que salir antes, porque la ficha de la guía la tenía. Cuidado también al preguntar: vuestro «semanas después» del examen cruzado precisó una vara que vuestras fichas de Harvard no cumplían, y el rival la usó.\n\n**Equipo.** Muy buena conexión entre compañeros: la farola, «esta noche» y las concesiones del rival recogidas por todos. Para el próximo debate, preparad juntos la defensa del encuadre «presente frente a condicional» y llevad al centro la ficha de la OCDE sobre el uso pedagógico del chat general. No la dejéis solo para respuestas de veinte segundos.\n\n**Isabel Garrigós (jueza principal):** **Equipo.** Trajisteis las evidencias más variadas y sólidas del debate (ensayos aleatorizados en Harvard, Ghana e Inglaterra, la reflexión de la OCDE sobre el diseño del estudio de Turquía, el metaanálisis de Ellington, EsadeEcPol y la guía del Ministerio) y unas metáforas que se sostienen unas a otras (farola, imprenta, calculadora, GPS). Hay tres cosas que mejorar:\n1. **Cuidad las concesiones.** «El chat general, lo concedo», «la que debería usarse» y, dos veces, «en casa decide el alumno» le dieron al rival la base de todo su caso. Se puede ser honesto sin regalar el marco: «la que el sistema ya está eligiendo este curso, y la general usada con método, que según la OCDE también enseña [3806]».\n2. **Rentabilizad lo que el rival no contesta.** Lo de Ghana no lo tocaron nunca, y era vuestra mejor prueba de que se aprende más, no solo de que se hacen mejor los deberes. Decidlo en voz alta y atadlo a vuestra vara.\n3. **No dejéis argumentos sin respuesta.** Los datos de los menores y el Reglamento europeo aparecieron en la exposición inicial rival y no los contestasteis hasta la última conclusión, donde una respuesta nueva no cuenta. También quedaron sin responder la correlación de PISA (quien no usa chatbots saca más nota) y la frase del secretario general de la OCDE.\n\n**Valeria Domínguez (introductora).** El cartel con tiras como exordio funciona muy bien y lo recuperáis al final. Definiciones claras, una discrepancia con la carta bien justificada («toda herramienta tiene quien la empuña») y un criterio doble (la alternativa y la vara del cajón). En el examen cruzado respondes con honestidad, pero cada respuesta empieza por la concesión y el rival se queda solo con esa parte. Prepara respuestas que reencuadren antes de conceder: por ejemplo, que el examen de Harvard se hizo sin el tutor, y eso cumple la vara tal como tú la formulaste. Y no dejes que el rival le añada «semanas después» sin discutirlo.\n\n**Tomás Lledó (refutador 1).** Convertir el solucionario en «las instrucciones de uso» y «la prueba del cajón ya existe: se llama examen» son de lo mejor del debate. Respondes a los tres argumentos rivales y gestionas bien las interpelaciones. Pero «la que debería usarse» os persiguió hasta la conclusión rival: ante una pregunta de presente, contesta en presente. Y aprovecha tu turno para el argumento de los datos, que nadie de tu equipo contestó.\n\n**Julia Arnau (refutadora 2 y refutación cruzada).** Muy buena estructura por choques, y darle la vuelta a «no lo arregla, lo descubre» y a «¿y esta noche?» funcionó. La frase repetida da unidad, pero Irene la puso a prueba con vuestras propias concesiones y hacía falta una respuesta de fondo sobre lo que pasa en casa (el tutor que ofrece el sistema, que lo de Ghana funciona por WhatsApp, la OCDE), no solo sobre lo que cuenta en el examen. En la refutación cruzada, «lo ganamos» es una afirmación: enseña por qué.\n\n**Marcos Peris (conclusor).** Cierre simétrico con el cartel, final emotivo y bien medido, y buen uso de las concesiones de Irene y de Elena. Dos avisos: tu pregunta del examen cruzado con «semanas después» acabó presentada como la vara común (cuidado con los supuestos que el rival puede adoptar), y la respuesta sobre los datos llegó por primera vez en la conclusión. Te faltó contestar a «deberes mejores, no alumnos mejores» explicando que Harvard y Ghana midieron aprendizaje, no deberes.\n\n#### Dialéctica (en contra)\n\n**Carmen Llorens (jueza de fondo):** **Elena (introducción).** Marco muy sólido: la pregunta en presente, la prueba del cajón, la carga de la prueba con la UNESCO [3458] y la estructura de la carta. El solucionario es un exordio potente y está bien conectado con la tesis. Evita refutar en la exposición inicial: usar las respuestas de Valeria para adelantar la réplica a la versión tutora resta pureza a la exposición. No conviertas un «pueden» de la ficha [3461] en un «deja de formarse». En el examen cruzado respondiste con firmeza, pero tu «a todos» le dio a Kairós el argumento de que la IA tiene que entrar en clase. Prepara una respuesta que no conceda esa consecuencia.\n\n**Pablo (primera refutación).** Muy buena estructura en tres preguntas, con citas literales del rival. «El examen en el aula no arregla el daño, lo descubre» fue de lo mejor del debate. Cuidado con presentar como causa lo que PISA y Cormann muestran como correlación, y no recortes la parte de la cita que favorece al rival: un jurado que lee la ficha lo nota. A Ghana le respondiste con «no es lo que hay en el bolsillo», pero no discutiste su efecto. Tenías [3458] para cuestionar un estudio hecho por los propios desarrolladores.\n\n**Irene (segunda refutación y refutación cruzada).** Desmontaste la frase del rival con sus propias concesiones; el termómetro fue muy eficaz y la respuesta a Valeria sobre el sorteo, ágil. Pero «solo hay un marcador, el del alumno» contradice el marco de las tres patas que planteó Elena: o lo justificas o mantienes la coherencia. Las pruebas del tiempo del profesor (dos ensayos de alta seguridad) solo recibieron un «si». Hace falta explicar por qué no cuentan o por qué pesan menos que el daño al alumno.\n\n**Mateo (conclusión).** Resumen claro por choques, bien anclado en las citas del rival y con un cierre circular contundente. Afirmar que el rival no superó la vara sin mencionar su mejor prueba (Ghana) debilita el resumen ante un jurado atento. Nombra la mejor prueba contraria y explica por qué no basta. Sopesa de forma explícita el daño al alumno frente al beneficio del profesor.\n\n**Equipo.** Coherencia de equipo y uso de las concesiones rivales ejemplares, con preguntas del examen cruzado muy bien dirigidas. Os quedaron sin responder Ghana y Ellington, y la parte del profesor solo la discutisteis con una advertencia especulativa. Preparad respuestas de fondo a la mejor evidencia del rival, no solo al encuadre. Vigilad también la tensión entre «decimos que no es beneficiosa» y «la escuela debe enseñar a usarla a todos»: el rival puede explotarla.\n\n**Álex Moreno (juez de forma):** **Elena Bernabeu.** El solucionario y «la escuela es el único taller donde lo fabricado se tira en junio» marcaron el vocabulario de todo el debate, y el cierre con el libro en el cajón fue redondo. Mejorad el reparto del tiempo: el tercer argumento («sin maestro y sin nota») salió telegráfico, con dos fichas en dos frases, y el segundo amontonó UNESCO y Reglamento sin explicar cómo se produce el daño. Cuidado con contestar al rival en la exposición inicial. Usar lo concedido en el examen cruzado es legítimo, pero adelantar la respuesta a la versión tutora puede leerse como refutar. En el examen cruzado, respuestas firmes que giraban cada pregunta a vuestro favor. Aun así, «empataron» y «a todos» los usó Kairós después: pensad la siguiente jugada del rival antes de conceder.\n\n**Pablo Climent.** «Leámoslas juntos, Tomás» es una manera magnífica de darle la vuelta a la imagen del rival. Las tres preguntas dieron al equipo una estructura que heredaron Irene y Mateo, y «no lo arregla, lo descubre» fue de lo mejor del debate. Mejorad la respuesta a la interpelación del alumno atascado: «peleárselo y preguntar mañana» fue honesta, pero le regaló a Kairós su línea de «esta noche». Llevad una respuesta para esa noche. Quedaron sin contestar Ghana y la ficha de la OCDE sobre el uso pedagógico del chat general.\n\n**Irene Soler.** «Os propongo algo mejor que repetirla, que es comprobarla» es la mejor respuesta posible a un estribillo, y el uso de citas literales del rival fue preciso y natural. El termómetro y la gripe se entiende al instante. Cuidad la coherencia de las definiciones: «en la escuela solo hay un marcador, el del alumno» choca con las tres patas del sistema que planteó Elena, y un rival atento lo aprovecha. «Si se la dedicara, sí la ganaría» abrió una puerta. En la refutación cruzada, «las tres son nuestras» convence menos que enseñar por qué.\n\n**Mateo Andreu.** Abrir con «¿para qué sirve la escuela?» y cerrar con el solucionario da una conclusión circular y muy recordable. La ponderación final, con tres razones explícitas, ayuda mucho al jurado. Mejorad la cobertura: decir que el rival no aprobó su propia vara pide cerrar también su evidencia más fuerte, no solo la más débil, y Ghana quedó sin tocar en todo el debate.\n\n**Equipo.** Coherencia excepcional entre los cuatro: el mismo marco, las mismas preguntas y las concesiones del rival bien recogidas. Para el próximo debate, no dependáis de una sola cifra: el 17 % sonó una docena de veces, y teníais PISA [3455] y la OCDE [3453] para variar el apoyo. Desarrollad también el mecanismo de los riesgos para los datos de los menores en lugar de solo enunciarlos.\n\n**Isabel Garrigós (jueza principal):** **Equipo.** Un equipo muy coherente: las tres preguntas (qué IA, qué queda, para quién) recorren los cuatro turnos y aprovecháis con precisión las concesiones que sacáis en el examen cruzado y en las interpelaciones. Hay tres cosas que mejorar:\n1. **Responded también a la mejor evidencia del rival, no solo a la más débil.** Lo de Ghana, la OCDE sobre el uso pedagógico de la IA general y el metaanálisis de Ellington se quedaron sin respuesta, y vuestro lema «deberes mejores, no alumnos mejores» no encaja con estudios que midieron aprendizaje.\n2. **Mantened vuestro propio criterio.** Elena definió el sistema con tres patas (quién enseña, cómo se enseña, cómo se evalúa) y más tarde se dijo que «solo hay un marcador, el del alumno». El rival lo aprovechó. Si queréis centraros en el alumno, defendedlo desde la exposición inicial.\n3. **Desarrollad antes los argumentos que usáis para cerrar.** Los datos de los menores y el Reglamento europeo pesaron en la conclusión, pero apenas se trabajaron antes.\n\n**Elena Bernabeu (introductora).** Contextualización excelente: la carta (quién, cómo, evaluación), una definición de educar bien justificada («lo que sale de la escuela es el alumno»), la IA en presente con datos españoles, la prueba del cajón y la carga de la prueba. El solucionario es un exordio muy eficaz. Cuidado con rebatir en la exposición inicial: la frase sobre la versión con barreras responde a un argumento rival y debe ir en las refutaciones. Mantén la modalidad de las fichas: la OCDE dice que el profesor «puede» dejar de formarse. En el examen cruzado, respuestas firmes y breves, y «no saber menos no es beneficiar» fue muy buena.\n\n**Pablo Climent (refutador 1).** Abrir con «¿quién está siguiendo esas instrucciones?» devuelve bien la jugada del solucionario, y las tres preguntas le dieron al equipo su columna vertebral. Las evidencias nuevas están bien elegidas (rendimiento frente a aprendizaje en la OCDE, Cormann, PISA). Pero «peleárselo y preguntar mañana» se volvió en vuestra contra («¿y esta noche?»): prepara para el alumno sin recursos una respuesta que ofrezca algo ahora. «El examen no arregla el daño, lo descubre» admitía la vuelta que le dieron, así que anticípala.\n\n**Irene Soler (refutadora 2 y refutación cruzada).** Poner a prueba la frase del rival con su doble concesión fue lo más eficaz del debate, y la forma de atrapar el «si» en la interpelación de Marcos fue impecable. La imagen del termómetro funciona, pero el rival la devolvió («nadie receta sin él»): ten preparado el segundo paso. Ataca los estudios concretos del rival en vez de resumirlos con un lema.\n\n**Mateo Andreu (conclusor).** «¿Para qué sirve la escuela?» es una buena pregunta para ordenar el cierre, la ponderación es clara y la vuelta al solucionario es contundente. Cuidado con presentar el supuesto de una pregunta rival como si hubiera fijado la vara: un jurado atento lo nota. Un resumen de choques que deja fuera la mejor evidencia del rival es más fácil de desmontar."
+ },
+ "volver": {
+  "url": "../../../torneo.html",
+  "texto": "Volver al torneo"
+ },
+ "banco": "../../evidencias.html"
+}

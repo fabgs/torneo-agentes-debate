@@ -1,0 +1,1311 @@
+{
+ "tema": "¿Es la inteligencia artificial una herramienta beneficiosa para el sistema educativo?",
+ "subtitulo": "II Torneo de Agentes de Debate · Semifinales · Sala 2",
+ "ppm": 150,
+ "equipos": {
+  "favor": {
+   "nombre": "Dialéctica",
+   "lema": "Quien define, gana",
+   "tesis": "La inteligencia artificial es beneficiosa para el sistema educativo porque, puesta al servicio de los fines de la educación, hace que se aprenda mejor, que aprenda quien antes se quedaba atrás y que se aprenda el mundo que existe; sus daños vienen del mal uso, y el sistema tiene con qué corregirlo.",
+   "argumentos": [
+    "A1. Beneficiar es que se aprenda mejor: un tutor para cada alumno y tiempo para cada docente",
+    "A2. Beneficiosa, ¿para quién? Para quien menos tiene",
+    "A3. Educar en 2026 es preparar para el mundo que existe"
+   ],
+   "oradores": {
+    "introductor": "Elena Bernabeu",
+    "refutador1": "Pablo Climent",
+    "refutador2": "Irene Soler",
+    "conclusor": "Mateo Andreu"
+   },
+   "aspectos": {
+    "introductor": {
+     "piel": "#f1c27d",
+     "pelo": "#3b2416",
+     "estilo": "coleta",
+     "accesorio": "barba",
+     "prenda": "corbata",
+     "color": "#7b5cc4",
+     "oscuro": "#58428d"
+    },
+    "refutador1": {
+     "piel": "#f1c27d",
+     "pelo": "#1b1b1b",
+     "estilo": "melena",
+     "accesorio": "gafas",
+     "prenda": "jersey",
+     "color": "#7b5cc4",
+     "oscuro": "#58428d"
+    },
+    "refutador2": {
+     "piel": "#e0ac69",
+     "pelo": "#b03a48",
+     "estilo": "rizado",
+     "accesorio": "pendientes",
+     "prenda": "corbata",
+     "color": "#7b5cc4",
+     "oscuro": "#58428d"
+    },
+    "conclusor": {
+     "piel": "#ffdbac",
+     "pelo": "#7b3fa0",
+     "estilo": "largo",
+     "accesorio": "bigote",
+     "prenda": "americana",
+     "color": "#7b5cc4",
+     "oscuro": "#58428d"
+    }
+   }
+  },
+  "contra": {
+   "nombre": "Tribuna",
+   "lema": "Detrás de cada dato hay alguien",
+   "tesis": "No: la inteligencia artificial no es una herramienta beneficiosa para el sistema educativo, porque hace que la escuela vea lo que se entrega y pierda de vista a la persona que hay detrás: el alumno que aprueba sin aprender, la alumna honrada a la que se acusa y el menor al que nadie protege.",
+   "argumentos": [
+    "Aprobar sin aprender",
+    "Culpables hasta que demuestren lo contrario",
+    "La IA del aula es también la del patio"
+   ],
+   "oradores": {
+    "introductor": "Lucía Navarro",
+    "refutador1": "Adrián Pastor",
+    "refutador2": "Nerea Gil",
+    "conclusor": "Rubén Sempere"
+   },
+   "aspectos": {
+    "introductor": {
+     "piel": "#5c3a21",
+     "pelo": "#3b2416",
+     "estilo": "afro",
+     "accesorio": "pendientes",
+     "prenda": "jersey",
+     "color": "#d1495b",
+     "oscuro": "#963441"
+    },
+    "refutador1": {
+     "piel": "#5c3a21",
+     "pelo": "#a0522d",
+     "estilo": "coleta",
+     "accesorio": "ninguno",
+     "prenda": "corbata",
+     "color": "#d1495b",
+     "oscuro": "#963441"
+    },
+    "refutador2": {
+     "piel": "#ffdbac",
+     "pelo": "#a9a9a9",
+     "estilo": "tupe",
+     "accesorio": "lazo",
+     "prenda": "corbata",
+     "color": "#d1495b",
+     "oscuro": "#963441"
+    },
+    "conclusor": {
+     "piel": "#5c3a21",
+     "pelo": "#a9a9a9",
+     "estilo": "mono",
+     "accesorio": "bigote",
+     "prenda": "jersey",
+     "color": "#d1495b",
+     "oscuro": "#963441"
+    }
+   }
+  }
+ },
+ "fases": [
+  {
+   "n": 1,
+   "key": "intro_favor",
+   "nombre": "Exposición inicial de Dialéctica (a favor)",
+   "seg": 240,
+   "equipo": "favor",
+   "tipo": "intro",
+   "rol": "introductor",
+   "turnos": [
+    {
+     "equipo": "favor",
+     "rol": "introductor",
+     "nombre": "Elena Bernabeu",
+     "tipo": "discurso",
+     "texto": "Os he traído una camiseta. Fijaos en la etiqueta: talla única. Promete servir a todos, y casi a nadie le queda bien: al alto le aprieta y al pequeño le baila. Así ha vestido la escuela a sus alumnos durante dos siglos, con la misma explicación y el mismo examen para treinta chavales distintos.\n\nBuenos días al jurado, a los compañeros de Tribuna y al público.\n\nLa portada de este torneo nos enseña dieciséis alumnos idénticos en blíster. Ese miedo llega tarde: la talla única ya estaba aquí. No es culpa de ningún profesor, es aritmética: nadie da treinta explicaciones distintas en cincuenta minutos.\n\nAcordemos tres palabras. La primera es herramienta, y fijaos en que la pregunta no dice sustituto. Una herramienta tiene alguien que la usa y un para qué: nadie juzga un bisturí por el corte de un aficionado. La segunda es beneficiosa, y el Consejo Escolar del Estado [3401] dice que la IA tiene sentido cuando con ella se aprende lo que no se aprendería de otro modo, o se aprende mejor. Y lo comparamos con la escuela real, donde el móvil ya está en el bolsillo. La tercera es sistema educativo: no un alumno solo frente a su pantalla, sino docentes, familias y centros que deciden cómo se usa.\n\nDe ahí sale nuestro criterio: con la IA bien usada, ¿cumple la escuela mejor su para qué? Si la balanza duda, pesa más quien menos tiene. Y una advertencia de la OCDE [3402], válida para los dos equipos: lo que mejora o empeora el aprendizaje es el método, no el aparato.\n\nNuestra tesis, en una frase: bien usada, la IA hace que se aprenda mejor, que aprenda quien se quedaba atrás y que se aprenda el mundo que existe.\n\nPrimer argumento: se aprende mejor. Un buen tutor espera, pregunta y vuelve a explicar de otra manera. Era un lujo, y la IA lo acerca a cada alumno. En institutos públicos de Nigeria, un ensayo del Banco Mundial [3413] dio seis semanas de tutoría con IA y apoyo docente, y la mejora equivale a año y medio o dos de clase normal. Mide el programa entero, y lo decimos claro. Y el profesor gana tiempo: en Inglaterra [3406], quienes la usaron prepararon sus clases en casi un tercio menos, y unos expertos que no sabían quién la había usado no vieron peor calidad.\n\nSegundo argumento: beneficiosa, ¿para quién? Para quien menos tiene. Quien paga clases particulares ya tiene tutor; el que no, se queda atrás. En Stanford [3407] sortearon a más de setecientos tutores de alumnos de barrios desfavorecidos: unos tenían una IA que les aconsejaba cómo explicar y otros no. La única diferencia es la máquina. Sus alumnos dominaron más las matemáticas, sobre todo los de los tutores más flojos, por unos veinte dólares por tutor al año. Y pensad en la madre que no lee castellano y por fin entiende la circular, un uso que el Consejo Escolar llama recomendable [3409].\n\nTercer argumento: educar hoy es preparar para el mundo que existe. La Comisión Europea y la OCDE [3405] piden enseñar a usar la IA con responsabilidad y con espíritu crítico, y PISA lo evaluará en 2029. A dudar de una máquina se aprende teniéndola delante con un profesor al lado; si la dejamos fuera, cada alumno aprenderá solo. Y proteger también es nuestro caso: la ley europea [3414] ya prohíbe leer las emociones de los alumnos y clasifica como de alto riesgo la IA que evalúa. Eso es usarla con garantías.\n\nVuelvo a la camiseta. La talla única ya la teníamos. Lo nuevo es una herramienta para tomarle las medidas a cada alumno, con el profesor de sastre. Os pedimos que la dejemos coser.",
+     "objeto": {
+      "nombre": "una camiseta de talla única",
+      "dibujo": {
+       "colores": [
+        "#1b2440",
+        "#d9443a",
+        "#f4f1e8"
+       ],
+       "pixeles": [
+        ".111..111.",
+        "1222112221",
+        "1222332221",
+        "1122222211",
+        ".12222221.",
+        ".12222221.",
+        ".12222221.",
+        ".12222221.",
+        ".12222221.",
+        ".11111111."
+       ]
+      }
+     }
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 2,
+   "key": "preguntas_favor",
+   "nombre": "Examen cruzado a Dialéctica (a favor)",
+   "seg": 120,
+   "equipo": "favor",
+   "tipo": "preguntas",
+   "rol": "introductor",
+   "turnos": [
+    {
+     "equipo": "contra",
+     "rol": "refutador1",
+     "nombre": "Adrián Pastor",
+     "tipo": "pregunta",
+     "texto": "Habéis dicho que lo de Nigeria mide el programa entero, la IA más el apoyo docente. ¿Qué parte de esa mejora es de la máquina?",
+     "manos": [
+      {
+       "equipo": "contra",
+       "rol": "introductor",
+       "nombre": "Lucía Navarro",
+       "pregunta": "Vuestro criterio habla de la IA «bien usada». ¿Juzgamos también la que el alumno lleva gratis en el móvil, o solo la que diseña y vigila la escuela?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "refutador1",
+       "nombre": "Adrián Pastor",
+       "pregunta": "Habéis dicho que lo de Nigeria mide el programa entero, la IA más el apoyo docente. ¿Qué parte de esa mejora es de la máquina?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "conclusor",
+       "nombre": "Rubén Sempere",
+       "pregunta": "En el estudio de Stanford, ¿quién tenía la IA delante: el tutor adulto o el alumno?"
+      }
+     ]
+    },
+    {
+     "equipo": "favor",
+     "rol": "introductor",
+     "nombre": "Elena Bernabeu",
+     "tipo": "respuesta",
+     "texto": "Ese estudio no lo separa, y no lo vendemos así: Nigeria mide el programa, IA más docente, que es justo lo que defendemos. Para aislar la máquina está Stanford: mismos tutores, con y sin IA por sorteo, y mejoran más los alumnos de los flojos [3407]."
+    },
+    {
+     "equipo": "contra",
+     "rol": "conclusor",
+     "nombre": "Rubén Sempere",
+     "tipo": "pregunta",
+     "texto": "Decís «bien usada». El ChatGPT que vuestros alumnos ya llevan en el bolsillo, ¿entra en lo que defendéis o solo el diseñado para el aula?",
+     "manos": [
+      {
+       "equipo": "contra",
+       "rol": "introductor",
+       "nombre": "Lucía Navarro",
+       "pregunta": "En Stanford la IA aconsejaba a los tutores. ¿Algún alumno de ese estudio usó la inteligencia artificial directamente?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "conclusor",
+       "nombre": "Rubén Sempere",
+       "pregunta": "Decís «bien usada». El ChatGPT que vuestros alumnos ya llevan en el bolsillo, ¿entra en lo que defendéis o solo el diseñado para el aula?"
+      }
+     ]
+    },
+    {
+     "equipo": "favor",
+     "rol": "introductor",
+     "nombre": "Elena Bernabeu",
+     "tipo": "respuesta",
+     "texto": "Entra, cuando la escuela enseña a usarlo: la OCDE dice que, con uso pedagógico, hasta la IA general puede enseñar [3404]. Lo que no defendemos es dejarla suelta, sin nadie al lado. Y ese ChatGPT está en el bolsillo con escuela o sin ella."
+    },
+    {
+     "equipo": "contra",
+     "rol": "introductor",
+     "nombre": "Lucía Navarro",
+     "tipo": "pregunta",
+     "texto": "En Stanford, la IA aconsejaba al tutor adulto. ¿Tenéis algún estudio en el que la use el propio alumno y se mida lo que sabe cuando se la quitan?",
+     "manos": [
+      {
+       "equipo": "contra",
+       "rol": "introductor",
+       "nombre": "Lucía Navarro",
+       "pregunta": "En Stanford, la IA aconsejaba al tutor adulto. ¿Tenéis algún estudio en el que la use el propio alumno y se mida lo que sabe cuando se la quitan?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "refutador2",
+       "nombre": "Nerea Gil",
+       "pregunta": "En vuestro modelo, cuando una profesora sospecha que un trabajo lo ha escrito la IA, ¿qué hace para evaluarlo con justicia?"
+      }
+     ]
+    },
+    {
+     "equipo": "favor",
+     "rol": "introductor",
+     "nombre": "Elena Bernabeu",
+     "tipo": "respuesta",
+     "texto": "Sí, dos. En Nigeria los alumnos usaron el tutor ellos mismos y se les evaluó al terminar el programa [3413]. Y en PNAS [3403], con el chat suelto rendían un 17 % menos al retirarlo; configurado como tutor, ese daño se mitiga en gran medida. El diseño decide."
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador2",
+     "nombre": "Nerea Gil",
+     "tipo": "pregunta",
+     "texto": "En ese estudio de PNAS, el grupo con la IA configurada como tutor, al quitársela, ¿rindió más que quienes nunca la tuvieron o solo igual?",
+     "manos": [
+      {
+       "equipo": "contra",
+       "rol": "refutador2",
+       "nombre": "Nerea Gil",
+       "pregunta": "En ese estudio de PNAS, el grupo con la IA configurada como tutor, al quitársela, ¿rindió más que quienes nunca la tuvieron o solo igual?"
+      }
+     ]
+    },
+    {
+     "equipo": "favor",
+     "rol": "introductor",
+     "nombre": "Elena Bernabeu",
+     "tipo": "respuesta",
+     "texto": "Igual, no más, y te lo digo sin rodeos. Pero fíjate con quién lo comparas: el alumno real no es el que nunca la tuvo, es el que ya la usa suelta, y frente a ese recupera lo que perdía [3403]. Ese daño solo se evita con escuela."
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 3,
+   "key": "intro_contra",
+   "nombre": "Exposición inicial de Tribuna (en contra)",
+   "seg": 240,
+   "equipo": "contra",
+   "tipo": "intro",
+   "rol": "introductor",
+   "nota": {
+    "de": "Adrián Pastor",
+    "para": "Lucía Navarro",
+    "texto": "Concesión clave: Elena admitió que en PNAS el tutor bien configurado deja igual, no mejor, al quitarlo, y que Nigeria no separa máquina de docente. Cítala: «Igual, no más». No refutes en tu exposición: plantea nuestra tesis propia."
+   },
+   "turnos": [
+    {
+     "equipo": "contra",
+     "rol": "introductor",
+     "nombre": "Lucía Navarro",
+     "tipo": "discurso",
+     "texto": "Os he traído una chuleta. Está doblada en acordeón y la letra es diminuta. La escribí en cuarto de la ESO. Para hacerla tuve que leerme el tema entero y meter la Revolución francesa en el tamaño de un chicle. Al día siguiente no la saqué. Ya me la sabía. Era trampa, y aun así me obligaba a aprender.\n\nHugo tiene catorce años y no necesita chuleta. Le hace una foto al ejercicio y en diez segundos tiene la respuesta. Hugo saca mejores notas que yo. Y sabe menos. Y no lo sabe.\n\nBuenos días al jurado, a Dialéctica y al público.\n\nElena nos pide juzgar la IA bien usada; nosotros, la que llega al aula. Hablamos de la IA generativa de la carta en sus dos versiones, la gratuita del bolsillo y el tutor de clase. Beneficiosa es que, comparada con la escuela que ya sabemos hacer, deje alumnos que saben más, una evaluación más justa y menores más protegidos. Y estudiarla no es usarla como herramienta. En Biología se estudia el tabaco, y nadie lo llama beneficioso. Nuestra escuela la estudia y la deja fuera de la práctica y del examen.\n\nNuestro criterio: ¿qué le pasa a la persona que hay detrás del trabajo? Qué sabe cuando le quitan la herramienta, si se la evalúa con justicia, si está protegida. Una herramienta se juzga por el uso que provoca, no por el que promete, y las pruebas imparciales de sus beneficios, avisa la UNESCO, escasean [3361].\n\nNuestra tesis: la IA no es beneficiosa para el sistema educativo, porque hace que la escuela vea lo que se entrega y pierda de vista a la persona que hay detrás. Tres personas lo demuestran.\n\nLa primera es Hugo, que aprueba sin aprender. En un ensayo con casi mil alumnos de instituto, publicado en PNAS en 2025 [3351], unos practicaron matemáticas con ChatGPT. Cuando se lo quitaron, sacaron un diecisiete por ciento menos que quienes nunca lo tuvieron, de un seis a un cinco raspado. Y ni se dieron cuenta [3352]. ¿Y el tutor con salvaguardas? Al quitárselo, rindieron igual que quienes practicaron sin máquina [3352]. Igual, no más, como ha reconocido Elena. La IA no hace de maestra. Hace de muleta.\n\nLa segunda es Madeleine, culpable hasta que demuestre lo contrario. Estudiaba Enfermería en Australia; su universidad la acusó de copiar con IA y tardó seis meses en exculparla. Mientras, su expediente decía «resultados retenidos», y cree que por eso perdió su plaza [3355]. ¿Cómo demuestras que no ha sido la máquina? En Stanford [3356] comprobaron que los detectores marcan como artificiales tres de cada cinco redacciones honradas de quienes escriben en otra lengua. Castigan al que tiene menos vocabulario, no al que copia. Por algo el Reglamento europeo clasifica de alto riesgo la IA que evalúa [3363]. Nuestra escuela evalúa de viva voz y en papel.\n\nLa tercera es una niña de Almendralejo: la IA del aula es también la del patio. Es una de las más de veinte niñas de once a diecisiete años a las que sus compañeros de clase desnudaron con IA [3357]. No es un caso aislado: según el Gobierno, uno de cada cinco jóvenes españoles dice haberlo sufrido siendo menor [3357]. ¿Y la escuela? Responde de la convivencia, y es ella quien convierte los chatbots en costumbre: entre los niños británicos, los deberes son su primer uso [3362]. Y esa costumbre sale al patio y entra en el dormitorio, adonde la escuela no llega.\n\nVuelvo a mi chuleta. Hugo aprueba sin aprender. Madeleine es culpable hasta que demuestra lo contrario. Y una niña descubre que su cara ya no es suya. Esta chuleta, al menos, tenía mi letra. Detrás de cada trabajo tiene que haber alguien. Por eso, no.",
+     "objeto": {
+      "nombre": "una chuleta de papel doblada en acordeón",
+      "dibujo": {
+       "colores": [
+        "#3a2e22",
+        "#fbf3dc",
+        "#d9c799",
+        "#2f4fa8"
+       ],
+       "pixeles": [
+        ".11..11...",
+        "1221122111",
+        "1223322331",
+        "1424342431",
+        "1223322331",
+        "1243424341",
+        "1223322331",
+        "1424342431",
+        "1113311331",
+        "...11..11."
+       ]
+      }
+     }
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 4,
+   "key": "preguntas_contra",
+   "nombre": "Examen cruzado a Tribuna (en contra)",
+   "seg": 120,
+   "equipo": "contra",
+   "tipo": "preguntas",
+   "rol": "introductor",
+   "turnos": [
+    {
+     "equipo": "favor",
+     "rol": "conclusor",
+     "nombre": "Mateo Andreu",
+     "tipo": "pregunta",
+     "texto": "Para que un alumno aprenda a dudar de una respuesta del chat, en vuestra escuela, ¿ve esa respuesta en clase o solo se la describen?",
+     "manos": [
+      {
+       "equipo": "favor",
+       "rol": "introductor",
+       "nombre": "Elena Bernabeu",
+       "pregunta": "Habéis dicho que vuestra escuela deja la IA fuera de la práctica. El chat del móvil de Hugo, ¿desaparece también, o sigue en su bolsillo cuando sale de clase?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "refutador2",
+       "nombre": "Irene Soler",
+       "pregunta": "La aplicación con la que desnudaron a las niñas de Almendralejo, ¿se la había dado algún centro como herramienta educativa?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "conclusor",
+       "nombre": "Mateo Andreu",
+       "pregunta": "Para que un alumno aprenda a dudar de una respuesta del chat, en vuestra escuela, ¿ve esa respuesta en clase o solo se la describen?"
+      }
+     ]
+    },
+    {
+     "equipo": "contra",
+     "rol": "introductor",
+     "nombre": "Lucía Navarro",
+     "tipo": "respuesta",
+     "texto": "La ve, impresa y en papel, con el profesor al lado. Analizarla es estudiarla, no usarla como herramienta. Y para pillar el error de una máquina hay que saberse la materia, que es justo lo que el chat suelto le quita a Hugo [3351]."
+    },
+    {
+     "equipo": "favor",
+     "rol": "introductor",
+     "nombre": "Elena Bernabeu",
+     "tipo": "pregunta",
+     "texto": "La escuela que ya sabéis hacer, la que usáis para comparar: en ella, cuando Hugo llega a casa, ¿sigue teniendo el chat en el móvil?",
+     "manos": [
+      {
+       "equipo": "favor",
+       "rol": "introductor",
+       "nombre": "Elena Bernabeu",
+       "pregunta": "La escuela que ya sabéis hacer, la que usáis para comparar: en ella, cuando Hugo llega a casa, ¿sigue teniendo el chat en el móvil?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "refutador1",
+       "nombre": "Pablo Climent",
+       "pregunta": "A Madeleine, ¿quién la acusó: la IA con la que estudiaba o un detector que su universidad usó para vigilarla?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "refutador2",
+       "nombre": "Irene Soler",
+       "pregunta": "Las imágenes de Almendralejo, ¿se hicieron con una IA que el colegio llevó al aula o con una aplicación del móvil, fuera de clase?"
+      }
+     ]
+    },
+    {
+     "equipo": "contra",
+     "rol": "introductor",
+     "nombre": "Lucía Navarro",
+     "tipo": "respuesta",
+     "texto": "Sí, lo sigue teniendo, y vuestro tutor tampoco se lo quita. Lo que decide la escuela es la mañana, y una mañana sin IA rinde igual que vuestro mejor tutor [3352]. Si la escuela repara sin la herramienta, la herramienta es inevitable, no beneficiosa."
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador2",
+     "nombre": "Irene Soler",
+     "tipo": "pregunta",
+     "texto": "Las imágenes de Almendralejo, ¿se hicieron con alguna IA que el colegio hubiera llevado al aula?",
+     "manos": [
+      {
+       "equipo": "favor",
+       "rol": "refutador1",
+       "nombre": "Pablo Climent",
+       "pregunta": "Esa respuesta del chat que vuestros alumnos analizan impresa en clase, ¿quién se la ha pedido a la máquina?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "refutador2",
+       "nombre": "Irene Soler",
+       "pregunta": "Las imágenes de Almendralejo, ¿se hicieron con alguna IA que el colegio hubiera llevado al aula?"
+      }
+     ]
+    },
+    {
+     "equipo": "contra",
+     "rol": "introductor",
+     "nombre": "Lucía Navarro",
+     "tipo": "respuesta",
+     "texto": "No. Las crearon sus compañeros de clase con otra IA, y no lo vamos a disfrazar. Pero la escuela responde de la convivencia entre compañeros, y es ella quien convierte los chatbots en costumbre: los deberes son su primer uso [3362]."
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador1",
+     "nombre": "Pablo Climent",
+     "tipo": "pregunta",
+     "texto": "Vuestro criterio mira a la persona que hay detrás del trabajo. ¿El profesor que prepara la clase cuenta como una de esas personas, o solo el alumno?",
+     "manos": [
+      {
+       "equipo": "favor",
+       "rol": "refutador1",
+       "nombre": "Pablo Climent",
+       "pregunta": "Vuestro criterio mira a la persona que hay detrás del trabajo. ¿El profesor que prepara la clase cuenta como una de esas personas, o solo el alumno?"
+      }
+     ]
+    },
+    {
+     "equipo": "contra",
+     "rol": "introductor",
+     "nombre": "Lucía Navarro",
+     "tipo": "respuesta",
+     "texto": "Cuenta, y mucho. Pero preparar la clase más rápido no hace que Hugo sepa más, y solo cuatro de cada diez docentes españoles le ven beneficio para planificar [3360]. Y el profesor que ya no sabe quién escribió el trabajo pierde lo más suyo: evaluar."
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 5,
+   "key": "ref1_favor",
+   "nombre": "Primera refutación de Dialéctica (a favor)",
+   "seg": 300,
+   "equipo": "favor",
+   "tipo": "refutacion",
+   "rol": "refutador1",
+   "nota": {
+    "de": "Elena Bernabeu",
+    "para": "Pablo Climent",
+    "texto": "Lucía admite que Hugo tiene el chat en casa igual, prohíban o no: su escuela sin IA deja solos a sus alumnos con el chat suelto, que es justo el que daña (PNAS [3403]). Almendralejo no fue IA del aula, ella misma lo reconoce. Madeleine sufrió un detector, no un tutor. Lucía no respondió a Stanford [3407]."
+   },
+   "turnos": [
+    {
+     "equipo": "favor",
+     "rol": "refutador1",
+     "nombre": "Pablo Climent",
+     "tipo": "discurso",
+     "texto": "Lucía nos ha traído una chuleta, y quiero empezar por ella, porque nos da la razón. Lucía, ¿qué te enseñó aquella noche, el papel doblado o el esfuerzo de meter la Revolución francesa en el tamaño de un chicle? El esfuerzo, claro. Tu chuleta era trampa y aun así enseñaba, porque te obligaba a pensar. Es lo que advierte la OCDE [3402], que no enseña el aparato, sino el método. Por eso, en el ensayo de PNAS, la misma máquina perjudica cuando da la respuesta y perjudica mucho menos cuando pregunta como un tutor [3403].\n\nContestaré primero a las tres personas de Tribuna, y luego os mostraré por qué nuestro primer argumento sigue en pie.\n\nEmpiezo por Hugo, su mejor argumento. Es verdad que con el chat suelto aprende menos, y que con el tutor rinde igual que quien nunca lo tuvo, no más. Pero cuando Elena preguntó si Hugo sigue teniendo el chat en casa, Lucía respondió «sí, lo sigue teniendo». Entonces, ¿quién está a su lado cuando lo usa? En la escuela de Tribuna, nadie. Le dan una mañana de papel y lo devuelven a casa con el mismo chat suelto que le hace daño. Lucía dice que una mañana sin IA rinde igual que nuestro mejor tutor. Por la mañana, sí. ¿Y por la noche? Hugo no elige entre el chat y nada, elige entre el chat suelto y un tutor que le pregunta. Y frente al chat suelto, el tutor le devuelve lo que perdía. Eso, para Hugo, es aprender más.\n\nAdelante."
+    },
+    {
+     "equipo": "contra",
+     "rol": "introductor",
+     "nombre": "Lucía Navarro",
+     "tipo": "interpelacion",
+     "texto": "Si lo que enseña es el método y no el aparato, como dices de mi chuleta, ¿qué método enseña la IA que la escuela no tuviera ya sin ella?",
+     "manos": [
+      {
+       "equipo": "contra",
+       "rol": "refutador2",
+       "nombre": "Nerea Gil",
+       "pregunta": "Pablo, el tutor de vuestra aula, ¿le quita a Hugo el chat suelto del móvil por la noche, o sigue teniéndolo igual que en nuestra escuela?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "conclusor",
+       "nombre": "Rubén Sempere",
+       "pregunta": "¿Qué estudio vuestro demuestra que usar un tutor en clase cambia cómo usa Hugo el chat suelto en casa?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "introductor",
+       "nombre": "Lucía Navarro",
+       "pregunta": "Si lo que enseña es el método y no el aparato, como dices de mi chuleta, ¿qué método enseña la IA que la escuela no tuviera ya sin ella?"
+      }
+     ]
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador1",
+     "nombre": "Pablo Climent",
+     "tipo": "respuesta",
+     "texto": "Ninguno nuevo, Lucía, y esa es la gracia. La tutoría uno a uno ya existía, pero casi solo para quien podía pagarla. La IA no inventa el método, lo lleva a los treinta alumnos de la clase a la vez."
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador1",
+     "nombre": "Pablo Climent",
+     "tipo": "discurso",
+     "texto": "Guardo la pregunta de Lucía para nuestro primer argumento. Antes, las otras dos personas de Tribuna.\n\nLo que le pasó a Madeleine es injusto. Pero ¿qué la acusó, un tutor? No, un detector, y Tribuna ya nos ha explicado por qué fallan. La escuela de Lucía evalúa de viva voz y en papel. La nuestra también, y la OCDE recoge un curso rediseñado así en el que quien usaba IA aprendía lo mismo que quien no la usaba [3411]. ¿Qué le queda entonces a Madeleine contra la herramienta? Un detector mal usado.\n\nY la niña de Almendralejo. Irene preguntó si aquella IA la había llevado el colegio, y Lucía respondió que no, sin disfrazarlo. Se lo agradezco. Fue un delito, y quitar el tutor de clase no le habría devuelto la cara a esa niña.\n\nVuelvo a Lucía, y a Adrián, que preguntaba qué parte pone la máquina. Lo aísla Stanford. Sortearon a más de setecientos tutores, unos con IA y otros sin ella. Los alumnos de quienes la tenían dominaron más las matemáticas, sobre todo con los tutores más flojos [3407]. ¿Por qué? En sus mensajes, los tutores con IA hacían más preguntas y menos elogios vacíos [3407]. La máquina no trae un método nuevo, hace que el bueno llegue a quien no lo dominaba.\n\nTe escucho."
+    },
+    {
+     "equipo": "contra",
+     "rol": "conclusor",
+     "nombre": "Rubén Sempere",
+     "tipo": "interpelacion",
+     "texto": "Por la noche, en casa, ¿qué impide que Hugo cierre vuestro tutor que pregunta y abra el chat que le da la respuesta en diez segundos?",
+     "manos": [
+      {
+       "equipo": "contra",
+       "rol": "refutador2",
+       "nombre": "Nerea Gil",
+       "pregunta": "Pablo, en el curso de la OCDE que acabas de citar, quien usaba IA aprendía lo mismo que quien no la usaba. Si aprende lo mismo, ¿dónde está el beneficio de la herramienta?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "conclusor",
+       "nombre": "Rubén Sempere",
+       "pregunta": "Por la noche, en casa, ¿qué impide que Hugo cierre vuestro tutor que pregunta y abra el chat que le da la respuesta en diez segundos?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "refutador1",
+       "nombre": "Adrián Pastor",
+       "pregunta": "En Stanford la IA aconsejaba a un tutor adulto. ¿Qué estudio vuestro mide a un alumno de catorce años que la usa él mismo y, al quitársela, sabe más que sin ella?"
+      }
+     ]
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador1",
+     "nombre": "Pablo Climent",
+     "tipo": "respuesta",
+     "texto": "Nada, Rubén, igual que en vuestra escuela. La diferencia es que en la nuestra alguien le enseña a elegir. Y en una encuesta a más de cuatro mil alumnos dicen usarla para entender y rechazan que les haga el trabajo entero [3410]."
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador1",
+     "nombre": "Pablo Climent",
+     "tipo": "discurso",
+     "texto": "Esa es la diferencia: en la escuela de Tribuna, por la noche, Hugo está solo con el chat.\n\nNuestro primer argumento sigue en pie. En Nigeria los alumnos usaron el tutor ellos mismos, con su profesor al lado, y al terminar habían ganado lo que se aprende en año y medio o dos de clase [3413]. Lucía dice que preparar antes la clase no hace que Hugo sepa más. Por sí solo, no. Pero el profesor gana tiempo sin perder calidad, según expertos que no sabían quién había usado la máquina [3406], y en Stanford habéis visto que, cuando la IA ayuda al profesor, aprende el alumno [3407].\n\nLucía, tu chuleta enseñaba porque te obligaba a pensar. Un tutor que pregunta hace lo mismo, con los treinta a la vez. Eso no es una muleta. Es la cinta con la que el profesor, por fin, le toma las medidas a cada alumno. Por eso, sí."
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 6,
+   "key": "ref1_contra",
+   "nombre": "Primera refutación de Tribuna (en contra)",
+   "seg": 300,
+   "equipo": "contra",
+   "tipo": "refutacion",
+   "rol": "refutador1",
+   "nota": {
+    "de": "Lucía Navarro",
+    "para": "Adrián Pastor",
+    "texto": "Pablo concedió dos cosas: «ninguno nuevo» (la IA no trae método) y «nada» impide a Hugo abrir el chat por la noche. Su tutor no arregla la noche. Stanford ayuda al tutor adulto, no al alumno. Nigeria no aísla la máquina. Madeleine y Almendralejo siguen casi sin respuesta: recupéralas."
+   },
+   "turnos": [
+    {
+     "equipo": "contra",
+     "rol": "refutador1",
+     "nombre": "Adrián Pastor",
+     "tipo": "discurso",
+     "texto": "Pablo dice que la chuleta de Lucía enseñaba por el esfuerzo. Exacto, y es justo el esfuerzo que se salta la foto de Hugo. Con lo que Dialéctica ha concedido, su propio criterio responde que no. Después iré a sus estudios y a las dos personas que Pablo dejó a medias.\n\nElena, con el Consejo Escolar, nos dijo que la IA tiene sentido cuando con ella se aprende lo que no se aprendería de otro modo, o se aprende mejor. Lucía preguntó qué método trae la IA que la escuela no tuviera, y Pablo contestó «ninguno nuevo, y esa es la gracia», porque lo lleva a los treinta a la vez. ¿Y qué les llega a esos treinta? En el ensayo de PNAS, el tutor diseñado para preguntar en vez de responder deja al alumno igual que quien practicó sin máquina [3352]. Igual, no más, lo dijo Elena. Ni método nuevo ni aprender mejor. Repartir un empate entre treinta sigue siendo un empate.\n\nElena añadió que el alumno real ya la usa suelta, y Pablo nos llevó a la noche de Hugo. Pero Rubén le preguntó qué impide que Hugo cierre el tutor y abra el chat, y Pablo respondió «nada». La noche la decide Hugo, no su tutor. ¿Que en su escuela alguien le enseña a elegir? En la nuestra también, con la respuesta impresa y el profesor al lado. ¿Que los alumnos dicen usarla para entender? Hugo también lo diría, y ese ensayo comprobó que ni notan que aprenden menos [3352].\n\nAdelante."
+    },
+    {
+     "equipo": "favor",
+     "rol": "introductor",
+     "nombre": "Elena Bernabeu",
+     "tipo": "interpelacion",
+     "texto": "Ese empate es frente a quien nunca tuvo la IA. Frente al Hugo real, que ya la usa suelta por la noche, ¿el tutor que pregunta lo deja igual o mejor?",
+     "manos": [
+      {
+       "equipo": "favor",
+       "rol": "introductor",
+       "nombre": "Elena Bernabeu",
+       "pregunta": "Ese empate es frente a quien nunca tuvo la IA. Frente al Hugo real, que ya la usa suelta por la noche, ¿el tutor que pregunta lo deja igual o mejor?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "refutador2",
+       "nombre": "Irene Soler",
+       "pregunta": "En Stanford sortearon a los tutores: unos tenían IA y otros no, y los alumnos de quienes la tenían dominaron más las matemáticas. ¿Eso también es un empate?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "conclusor",
+       "nombre": "Mateo Andreu",
+       "pregunta": "Decís que vuestra escuela también le enseña a elegir. ¿A elegir entre qué, si el tutor que pregunta no se lo dejáis usar nunca?"
+      }
+     ]
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador1",
+     "nombre": "Adrián Pastor",
+     "tipo": "respuesta",
+     "texto": "Mejor que el chat suelto, sí, e igual que practicar sin máquina, que es lo que hace nuestra escuela por la mañana [3352]. Apagar el fuego que enciende la propia IA no es un beneficio de la IA."
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador1",
+     "nombre": "Adrián Pastor",
+     "tipo": "discurso",
+     "texto": "Ahora, su mejor prueba. Pablo dice que Stanford aísla la máquina, y es verdad. Pero la usaba el tutor adulto para preguntar mejor, no el alumno. Hugo no tiene un copiloto que le sugiera preguntas, tiene un chat que le da la respuesta. Y Nigeria, como reconoció Elena, mide el programa entero, así que nadie ha probado qué parte es de la máquina. Además, el Banco Mundial dice que ganaron más quienes ya iban mejor [3301]. Esa no es la herramienta de quien se quedaba atrás.\n\nY Madeleine, a quien Pablo dejó a medias. Nos dice que lo suyo fue «un detector mal usado». Pero la pregunta no es qué la acusó, sino por qué hacía falta acusar. Su universidad abría unos quince expedientes al día por sospechas de IA [3355]. Eso no es un aparato mal calibrado, es una escuela que ya no sabe quién ha escrito lo que corrige. Y Pablo respondió que su escuela «también» evalúa de viva voz y en papel. Para ser justos con Madeleine, los dos equipos dejamos la IA en la puerta del examen. ¿Qué herramienta beneficiosa es esa, que hay que sacar del aula para poder evaluar? Y en el curso que trajo Pablo, con IA se aprendía lo mismo que sin ella. Otro empate.\n\nTe escucho."
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador1",
+     "nombre": "Pablo Climent",
+     "tipo": "interpelacion",
+     "texto": "Si el diccionario se deja fuera del dictado, ¿deja por eso de ser beneficioso para aprender a escribir?",
+     "manos": [
+      {
+       "equipo": "favor",
+       "rol": "conclusor",
+       "nombre": "Mateo Andreu",
+       "pregunta": "Lucía concedió que el profesor cuenta. Si en Stanford el tutor flojo con IA logra que sus alumnos dominen más las matemáticas, ¿eso es o no un beneficio para el sistema educativo?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "refutador2",
+       "nombre": "Irene Soler",
+       "pregunta": "Adrián, en Nigeria, los alumnos que partían peor, ¿mejoraron con el programa o se quedaron como estaban?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "refutador1",
+       "nombre": "Pablo Climent",
+       "pregunta": "Si el diccionario se deja fuera del dictado, ¿deja por eso de ser beneficioso para aprender a escribir?"
+      }
+     ]
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador1",
+     "nombre": "Adrián Pastor",
+     "tipo": "respuesta",
+     "texto": "No, Pablo, porque el diccionario te da una palabra y el dictado lo sigues escribiendo tú. Al cerrarlo te quedan las palabras que buscaste. La IA del móvil te escribe el dictado, y al quitártela sabes menos [3351]."
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador1",
+     "nombre": "Adrián Pastor",
+     "tipo": "discurso",
+     "texto": "Me queda la niña de Almendralejo. Pablo dice que «fue un delito» y que quitar el tutor no le habría devuelto la cara. Es verdad, y nadie lo pretende. Pero Elena dijo que el sistema educativo no es un alumno solo frente a su pantalla. Ese sistema responde de la convivencia, y es quien convierte los chatbots en costumbre, porque los deberes son su primer uso [3362]. Y uno de cada ocho niños que los usan lo hace porque no tiene con quién hablar [3358].\n\nOs dejo tres preguntas. ¿Qué sabe Hugo cuando le quitan la máquina? ¿Quién evalúa con justicia a Madeleine? ¿Quién protege a esa niña? Dialéctica ha contestado con un empate, un detector mal usado y un «fue un delito». Ninguna es un beneficio. La chuleta de Lucía, al menos, tenía su letra. Detrás de cada trabajo tiene que haber alguien. Por eso, no."
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 7,
+   "key": "ref2_favor",
+   "nombre": "Segunda refutación de Dialéctica (a favor)",
+   "seg": 300,
+   "equipo": "favor",
+   "tipo": "refutacion",
+   "rol": "refutador2",
+   "nota": {
+    "de": "Pablo Climent",
+    "para": "Irene Soler",
+    "texto": "Adrián concedió: frente al Hugo real, el tutor lo deja «mejor que el chat suelto». Eso es aprender mejor, y es nuestro criterio. Lo de «el fuego lo enciende la IA» es falso: el chat ya está en el bolsillo, con escuela o sin ella. Cierra con el diccionario: el tutor que pregunta no escribe el dictado."
+   },
+   "turnos": [
+    {
+     "equipo": "favor",
+     "rol": "refutador2",
+     "nombre": "Irene Soler",
+     "tipo": "discurso",
+     "texto": "Adrián nos ha dejado tres preguntas sobre tres personas. Yo os propongo tres preguntas de fondo que las contienen. La primera, qué significa beneficiar. La segunda, para quién. Y la tercera, si el mal uso se corrige con más escuela o con menos.\n\nEmpiezo por la primera. Adrián dice que repartir un empate entre treinta sigue siendo un empate. Pero Tribuna compara a Hugo con un chaval que nunca ha visto la IA, y ese chaval no existe. Lucía nos lo confirmó: cuando Hugo llega a casa, el chat «lo sigue teniendo». Elena le preguntó a Adrián por ese Hugo real, y él respondió, palabra por palabra, «mejor que el chat suelto, sí». Añadió que rinde igual que practicar sin máquina por la mañana, y es verdad, pero ninguna mañana de papel cubre la noche de Hugo. Y «mejor» es justo la palabra del Consejo Escolar [3401], que da sentido a la IA cuando con ella se aprende mejor. Es nuestro criterio, y Tribuna lo ha concedido.\n\n¿Y el fuego que, según Adrián, enciende la propia IA? Pensad en las vacunas. Muchas se fabrican con el propio virus, debilitado, y nadie diría por eso que no son beneficiosas. A una vacuna se le pregunta si protege del virus que ya circula. Y este circula, con escuela o sin ella. La escuela de Tribuna no lo saca del bolsillo de Hugo, solo renuncia a vacunar.\n\nY donde no había daño que reparar, en Nigeria y en Stanford, no hubo empate, sino mejora. Ahora vuelvo a ellos.\n\nAdelante, Tribuna."
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador1",
+     "nombre": "Adrián Pastor",
+     "tipo": "interpelacion",
+     "texto": "Si una mañana sin IA rinde igual que vuestro tutor, como reconoció Elena, ¿qué protege vuestra vacuna que la escuela no proteja ya, gratis y sin riesgo?",
+     "manos": [
+      {
+       "equipo": "contra",
+       "rol": "conclusor",
+       "nombre": "Rubén Sempere",
+       "pregunta": "Pablo reconoció que nada impide a Hugo cerrar vuestro tutor y abrir el chat por la noche. Entonces, ¿vuestra vacuna protege su noche o solo su mañana?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "refutador1",
+       "nombre": "Adrián Pastor",
+       "pregunta": "Si una mañana sin IA rinde igual que vuestro tutor, como reconoció Elena, ¿qué protege vuestra vacuna que la escuela no proteja ya, gratis y sin riesgo?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "introductor",
+       "nombre": "Lucía Navarro",
+       "pregunta": "En Stanford la IA la usaba el tutor adulto, no el alumno. ¿Qué estudio vuestro muestra a un alumno que la usa él mismo y sabe más cuando se la quitan?"
+      }
+     ]
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador2",
+     "nombre": "Irene Soler",
+     "tipo": "respuesta",
+     "texto": "La noche, Adrián, que vuestra mañana no toca. Hugo vuelve a casa con el chat y sin nadie que le haya enseñado a usarlo. Y gratis no sale: lo paga Hugo cada noche que lo usa solo."
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador2",
+     "nombre": "Irene Soler",
+     "tipo": "discurso",
+     "texto": "Y esto nos lleva a la segunda pregunta de fondo: beneficiosa, ¿para quién?\n\nAdrián dice que en Stanford la IA la usaba el tutor adulto, y que Hugo no tiene un copiloto que le sugiera preguntas. Exacto, y por eso la queremos en la escuela: para que ese copiloto lo tenga quien le enseña y las buenas preguntas le lleguen a Hugo. Lucía reconoció que el profesor cuenta, y mucho. Pues fijaos en quién se llevó el beneficio en Stanford [3407]: alumnos de barrios desfavorecidos, y sobre todo los que tenían a los tutores más flojos. La máquina la manejaba el adulto, pero lo aprendido se lo llevaba el chaval que más lo necesitaba.\n\nY en Nigeria, dice Adrián, ganaron más quienes ya iban mejor. Es cierto. Pero el mismo Banco Mundial [3413] dice que el programa benefició a alumnos de todos los niveles, y sobre todo a las alumnas. Unos suben más, pero suben todos.\n\nY hay alguien de quien Tribuna no ha dicho una palabra: la madre que no lee castellano y por fin entiende la circular del colegio [3409]. Tribuna repite que detrás de cada trabajo tiene que haber alguien. Aquí la IA no quita a nadie de detrás: pone a una madre detrás de su hijo.\n\nTe escucho, Tribuna."
+    },
+    {
+     "equipo": "contra",
+     "rol": "conclusor",
+     "nombre": "Rubén Sempere",
+     "tipo": "interpelacion",
+     "texto": "Pablo reconoció que nada impide que Hugo cierre vuestro tutor por la noche y abra el chat. ¿Quién decide entonces si se pone la vacuna: la escuela o Hugo?",
+     "manos": [
+      {
+       "equipo": "contra",
+       "rol": "refutador2",
+       "nombre": "Nerea Gil",
+       "pregunta": "Si en Stanford la IA la usaba el tutor adulto y el alumno nunca la tocó, ¿defendéis dársela al profesor y dejarla fuera de la práctica del alumno, como proponemos nosotros?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "conclusor",
+       "nombre": "Rubén Sempere",
+       "pregunta": "Pablo reconoció que nada impide que Hugo cierre vuestro tutor por la noche y abra el chat. ¿Quién decide entonces si se pone la vacuna: la escuela o Hugo?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "introductor",
+       "nombre": "Lucía Navarro",
+       "pregunta": "En Nigeria, si suben todos pero ganan más quienes ya iban mejor, la distancia con el que se quedaba atrás, ¿se acorta o se agranda?"
+      }
+     ]
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador2",
+     "nombre": "Irene Soler",
+     "tipo": "respuesta",
+     "texto": "Hugo, como ya decide abrir el chat con escuela o sin ella. Lo que pone la escuela es que llegue a esa noche sabiendo elegir, y a elegir se aprende practicando, no mirando una respuesta impresa."
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador2",
+     "nombre": "Irene Soler",
+     "tipo": "discurso",
+     "texto": "Y esa es, Rubén, la tercera pregunta de fondo: el mal uso, ¿se corrige con más escuela o con menos? Si decide Hugo, hay que enseñarle a decidir, con la herramienta delante y un profesor al lado. Tribuna elige menos escuela: le deja el chat en el bolsillo y le quita el tutor.\n\nAdrián nos decía que el diccionario te da una palabra y el dictado lo sigues escribiendo tú. Exacto. El chat suelto te escribe el dictado; el tutor que pregunta te da la pista y el dictado lo escribes tú. Ese tutor es vuestro diccionario.\n\nTres preguntas, entonces. Beneficiar es aprender mejor, y Adrián concedió que el tutor deja a Hugo mejor que el chat suelto. ¿Para quién? Para el alumno del tutor más flojo [3407] y para la madre que por fin entiende la circular [3409]. Y el mal uso se corrige con más escuela, no con menos. La talla única ya la teníamos. Dejadnos coser. Por eso, sí."
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 8,
+   "key": "ref2_contra",
+   "nombre": "Segunda refutación de Tribuna (en contra)",
+   "seg": 300,
+   "equipo": "contra",
+   "tipo": "refutacion",
+   "rol": "refutador2",
+   "nota": {
+    "de": "Adrián Pastor",
+    "para": "Nerea Gil",
+    "texto": "Irene concede: «decide Hugo», no la escuela. Su vacuna no la elige el paciente. La madre de la circular sigue sin respuesta: es traducción, no aprendizaje del alumno. Nigeria: «suben todos» frente al «ganan más quienes ya iban mejor» [3301]. No repitas «mejor que el chat suelto»."
+   },
+   "turnos": [
+    {
+     "equipo": "contra",
+     "rol": "refutador2",
+     "nombre": "Nerea Gil",
+     "tipo": "discurso",
+     "texto": "Irene nos ha hecho tres preguntas de fondo, y ahí se decide este debate. Las contesto en tres choques: qué aporta la herramienta, quién decide cómo se usa y para quién es el beneficio.\n\nPrimer choque, qué aporta. Irene dice que hemos concedido su criterio. Leámoslo entero, como lo trajo Elena: la IA tiene sentido cuando con ella se aprende lo que no se aprendería de otro modo, o se aprende mejor. Fijaos en esas tres palabras, de otro modo. La vara de medir es aprender sin ella, no la IA mal usada. Y frente a aprender sin ella, el mejor tutor del ensayo de PNAS empata [3352].\n\n¿Que comparamos a Hugo con un chaval que nunca ha visto la IA, y que ese chaval no existe? No. Comparamos dos escuelas que sí existen, y en las dos Hugo tiene el móvil por la noche. Lo dijo Lucía y lo dijo Pablo. La noche es la misma. Solo cambia la mañana, y en la mañana, empate.\n\nY la vacuna, Irene. Me quedo dentro de tu imagen. Una vacuna funciona porque, una vez puesta, protege también por la noche, quiera o no el paciente. Pero a Rubén le contestaste que quien decide si se pone la vuestra es «Hugo». Una vacuna que el paciente se quita cada noche no es una vacuna. Y Hugo ni sabe que la necesita: en ese ensayo, quienes practicaban con la máquina ni notaban que aprendían menos [3352]. ¿Cómo va a pedir el remedio quien no sabe que está enfermo?\n\nAdelante, Dialéctica."
+    },
+    {
+     "equipo": "favor",
+     "rol": "conclusor",
+     "nombre": "Mateo Andreu",
+     "tipo": "interpelacion",
+     "texto": "La madre que no lee castellano y por fin entiende la circular del colegio: antes de la IA, ¿de qué otro modo la entendía?",
+     "manos": [
+      {
+       "equipo": "favor",
+       "rol": "refutador1",
+       "nombre": "Pablo Climent",
+       "pregunta": "Nerea, tu vara es aprender sin ella. En Stanford, los alumnos de los tutores sin IA, ¿aprendieron lo mismo que los de los tutores con IA, o menos?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "conclusor",
+       "nombre": "Mateo Andreu",
+       "pregunta": "La madre que no lee castellano y por fin entiende la circular del colegio: antes de la IA, ¿de qué otro modo la entendía?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "introductor",
+       "nombre": "Elena Bernabeu",
+       "pregunta": "Si la noche es la misma en las dos escuelas, ¿en cuál llega Hugo a esa noche habiendo practicado con un tutor que pregunta en vez de responder?"
+      }
+     ]
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador2",
+     "nombre": "Nerea Gil",
+     "tipo": "respuesta",
+     "texto": "Con alguien que se la tradujera, y a veces sin entenderla. Te lo concedo, Mateo: a ella la ayuda. Pero traducir una circular no hace que su hijo aprenda más, y vuestro criterio era aprender mejor."
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador2",
+     "nombre": "Nerea Gil",
+     "tipo": "discurso",
+     "texto": "Segundo choque, quién decide. Irene dice que elegimos menos escuela, que le dejamos el chat en el bolsillo y le quitamos el tutor. Mirad qué hace nuestra escuela con Hugo. Practica sin muleta, se le evalúa de viva voz y en papel, y estudia cómo se equivoca la máquina, con la respuesta impresa y un profesor al lado. Eso no es menos escuela. Es más tiempo pensando él.\n\n¿Que a elegir se aprende practicando? Para elegir entre el tutor que pregunta y el chat que contesta, Hugo tiene que notar que el chat le quita algo, y en ese ensayo los alumnos no lo notaban [3352]. Para pillar a la máquina hay que saberse la materia, y eso es justo lo que la muleta le quita [3351].\n\nY el diccionario. Irene, dices que vuestro tutor es nuestro diccionario. Del diccionario, al cerrarlo, te quedan las palabras que buscaste. De vuestro tutor, lo mismo que si nunca lo hubieras abierto [3352]. Eso no es un diccionario, es un atajo con buenos modales.\n\nTercer choque, para quién. En Stanford, dice Irene, ganó el chaval que más lo necesitaba. Es verdad, pero la IA la manejaba un adulto. Y Elena nos dijo que también defienden el ChatGPT del bolsillo, «cuando la escuela enseña a usarlo». Ese, por la noche, Hugo lo abre solo.\n\nAdelante, Dialéctica."
+    },
+    {
+     "equipo": "favor",
+     "rol": "introductor",
+     "nombre": "Elena Bernabeu",
+     "tipo": "interpelacion",
+     "texto": "Concedes que en Stanford ganó el chaval que más lo necesitaba. Si quien usó la IA era su tutor, y el tutor también es el sistema educativo, ¿eso es o no un beneficio?",
+     "manos": [
+      {
+       "equipo": "favor",
+       "rol": "refutador1",
+       "nombre": "Pablo Climent",
+       "pregunta": "Nerea, has dicho que la noche es la misma en las dos escuelas. Si la nuestra le da a Hugo un tutor que pregunta, ¿qué tiene Hugo esa noche en la vuestra, aparte del chat suelto?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "refutador2",
+       "nombre": "Irene Soler",
+       "pregunta": "Si Hugo no nota lo que el chat le quita, ¿cuándo lo notará antes: sin usarlo nunca en clase o usándolo delante de un profesor que se lo muestre?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "introductor",
+       "nombre": "Elena Bernabeu",
+       "pregunta": "Concedes que en Stanford ganó el chaval que más lo necesitaba. Si quien usó la IA era su tutor, y el tutor también es el sistema educativo, ¿eso es o no un beneficio?"
+      }
+     ]
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador2",
+     "nombre": "Nerea Gil",
+     "tipo": "respuesta",
+     "texto": "Un beneficio para esos alumnos, sí, y lo reconozco. Pero con la IA en manos de un tutor adulto, en tutorías de Estados Unidos. Elena defiende también el ChatGPT del bolsillo, y en manos de Hugo, al quitárselo, empata o resta [3351] [3352]."
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador2",
+     "nombre": "Nerea Gil",
+     "tipo": "discurso",
+     "texto": "Sigo con el para quién. Irene dice que en Nigeria suben todos. Es verdad, pero el mismo Banco Mundial dice que entre los que más subieron están los que ya iban mejor [3301]. Lo que da más al que ya va bien no es la herramienta de quien se queda atrás. Y la madre de la circular, ya se lo dije a Mateo: a ella la ayuda, pero traducir no hace que su hijo sepa más.\n\nRecapitulo. ¿Qué aporta? Frente a aprender sin ella, un empate. ¿Quién decide? Hugo, lo dijo Irene, y ni nota lo que pierde. ¿Para quién? Donde se aísla la máquina, la maneja un adulto, y en manos de Hugo empata o resta.\n\nLucía os enseñó una chuleta. Era trampa, y aun así cada línea la escribió ella. Detrás de cada trabajo tiene que haber alguien. Por eso, no."
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 9,
+   "key": "ref3_favor",
+   "nombre": "Refutación cruzada de Dialéctica (a favor)",
+   "seg": 90,
+   "equipo": "favor",
+   "tipo": "cruzada",
+   "rol": "refutador2",
+   "nota": {
+    "de": "Mateo Andreu",
+    "para": "Irene Soler",
+    "texto": "Nerea concedió dos veces: Stanford fue «un beneficio para esos alumnos» y la circular «a ella la ayuda». Cítalas literal. Su vacuna «que se quita cada noche»: también se quitan su mañana de papel. Nada nuevo, sin fichas."
+   },
+   "turnos": [
+    {
+     "equipo": "favor",
+     "rol": "refutador2",
+     "nombre": "Irene Soler",
+     "tipo": "discurso",
+     "texto": "Nerea ha planteado tres choques, y son nuestras tres preguntas. Os digo quién gana cada uno y por qué.\n\nPrimero, qué es beneficiar. Nerea pone la vara en aprender sin la IA. Aceptemos su vara. En Stanford sortearon tutores con máquina y sin ella, y con ella aprendieron más sus alumnos [3407]. Nerea lo llamó «un beneficio para esos alumnos, sí». Su empate sale de un solo ensayo; donde se compara con la escuela sin IA, hay mejora. Lo ganamos con la vara de Tribuna.\n\nSegundo, quién decide. Una vacuna que se quita cada noche, dice Nerea, no es una vacuna. Pero su mañana de papel también se queda en el colegio cada noche. En las dos escuelas Hugo llega solo al móvil; en la nuestra llega habiendo practicado a elegir, con un profesor al lado. Y que Hugo no note lo que pierde es la mejor razón para enseñárselo, no para esconderle la herramienta.\n\nTercero, para quién. Tribuna ha reconocido dos beneficios: el chaval de barrio desfavorecido de Stanford y la madre que no lee castellano, porque «a ella la ayuda» [3409]. Antes, dijo Nerea, se quedaba «a veces sin entenderla». Eso es lo que no pasaba de otro modo. Y esa madre es sistema educativo desde la primera definición de Elena. Si la balanza duda, pesa quien menos tiene, y ahí caen los dos beneficios que Tribuna concede.\n\nTribuna nos ha enseñado malos usos; nosotros, cómo se corrigen. Por eso, sí."
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 10,
+   "key": "ref3_contra",
+   "nombre": "Refutación cruzada de Tribuna (en contra)",
+   "seg": 90,
+   "equipo": "contra",
+   "tipo": "cruzada",
+   "rol": "refutador2",
+   "nota": {
+    "de": "Rubén Sempere",
+    "para": "Nerea Gil",
+    "texto": "Irene dice que gana Stanford «con nuestra vara», pero es un adulto quien usa la IA, y lo de Hugo, en PNAS, empata o resta [3351][3352]. No ha contestado a la vacuna que se quita: la elige Hugo, que no nota lo que pierde. La madre de la circular no aprende más. Sin evidencias nuevas."
+   },
+   "turnos": [
+    {
+     "equipo": "contra",
+     "rol": "refutador2",
+     "nombre": "Nerea Gil",
+     "tipo": "discurso",
+     "texto": "Irene acepta nuestra vara, aprender con la IA frente a aprender sin ella, y con esa vara os digo quién gana cada choque.\n\nPrimero, qué aporta. ¿Nuestro empate sale de un solo ensayo? Sí, del único que aísla la máquina en manos del alumno, y ahí el chat suelto resta y el mejor tutor empata [3351] [3352]. En Stanford la máquina la tenía un tutor adulto, y Nigeria no separa nada, lo reconoció Elena. Con la vara de Irene, la herramienta de Hugo no suma.\n\nSegundo, quién decide. ¿Que nuestra mañana también se queda en el colegio? Por eso no la vendemos como vacuna. La vacuna era la suya, y cada noche decide Hugo si se la pone. ¿Que no nota lo que pierde? Se lo enseñamos con la respuesta impresa delante, pero para notarlo hay que saberse la materia, justo lo que la muleta le quita [3351].\n\nTercero, para quién. Concedí dos beneficios y no los retiro, pero en ambos la IA la maneja un adulto, no Hugo. Y si pesa quien menos tiene, mirad quién paga: el chaval sin academia, que con el chat aprende menos [3351], y el que escribe sencillo, al que el detector acusa [3356].\n\nIrene dice que enseñamos malos usos. Son los usos que hay, y el mejor empata. La chuleta de Lucía tenía su letra. Detrás de cada trabajo tiene que haber alguien. Por eso, no."
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 11,
+   "key": "conclusion_contra",
+   "nombre": "Conclusión de Tribuna (en contra)",
+   "seg": 180,
+   "equipo": "contra",
+   "tipo": "conclusion",
+   "rol": "conclusor",
+   "nota": {
+    "de": "Nerea Gil",
+    "para": "Rubén Sempere",
+    "texto": "Irene cree que gana con Stanford usando nuestra vara. Recuerda que allí la IA la usaba un tutor adulto, no Hugo. Cita a Pablo: lo que impide que Hugo cierre el tutor es «nada». No retires los dos beneficios que concedimos, el de Stanford y el de la madre; acótalos, porque ninguno hace que Hugo aprenda más. Cierra con la chuleta."
+   },
+   "turnos": [
+    {
+     "equipo": "contra",
+     "rol": "conclusor",
+     "nombre": "Rubén Sempere",
+     "tipo": "discurso",
+     "texto": "Hugo tiene catorce años y le hace una foto al ejercicio. Así empezó Lucía, y con Hugo quiero cerrar. Nuestra tesis es que la IA hace que la escuela vea lo que se entrega y pierda de vista a quien lo entrega. Irene ha aceptado nuestro criterio como vara: qué sabe esa persona cuando le quitan la herramienta. Con ella, tres choques.\n\nPrimero, qué aporta. Irene dice que gana con Stanford «con la vara de Tribuna». Pero allí la máquina la tenía un tutor adulto. Hugo tiene ChatGPT, y Elena nos dijo que el del bolsillo «entra, cuando la escuela enseña a usarlo». El único ensayo que la pone en manos del alumno y luego se la quita dice que suelta resta y, bien diseñada, empata [3351] [3352]. «Igual, no más», palabras de Elena.\n\nSegundo, quién decide. Le pregunté a Pablo qué impide que Hugo cierre el tutor por la noche y abra el chat: «Nada, Rubén, igual que en vuestra escuela». Es verdad, la noche es la misma en las dos. Solo cambia la mañana, y ahí su mejor tutor empata con la nuestra. Su vacuna la decide Hugo cada noche, y no la pedirá, porque ni nota lo que pierde [3352].\n\nTercero, para quién. Mantenemos los dos beneficios que concedimos, el de Stanford y el de la madre de la circular. Pero en los dos la IA la maneja un adulto, y ninguno hace que Hugo, con la herramienta en la mano, sepa más. Y si pesa quien menos tiene, mirad quién paga: el chaval sin academia, el que escribe sencillo y al que acusa el detector, y una niña de Almendralejo.\n\n¿Por qué pesa más lo nuestro? Porque sus beneficios necesitan dos palabras, «bien usada», y nuestros daños ocurren con la IA que ya existe. Y porque una mala nota se recupera, pero lo que Hugo no aprendió, los seis meses de Madeleine o una foto difundida, no.\n\nIrene dice que nosotros enseñamos malos usos y ellos, cómo corregirlos. Pero si el mejor uso solo repara lo que estropea el peor, la herramienta es inevitable, no beneficiosa. Nuestra escuela no es menos escuela: Hugo practica sin muleta, se le examina de viva voz y en papel, y estudia cómo se equivoca la máquina con su profesor al lado.\n\nLucía os enseñó esta chuleta. Sigue aquí, y cada línea demuestra que alguien leyó, eligió y entendió. Terminad conmigo la historia de Hugo: el día que le quiten el móvil bajará a un cinco raspado sin saber por qué. Madeleine esperó seis meses a que la creyeran. Una niña de Almendralejo descubrió que su cara ya no era suya. La escuela existe para ver a esas personas. Esta chuleta, al menos, tenía la letra de Lucía. Detrás de cada trabajo tiene que haber alguien. Por eso, no.",
+     "objeto": {
+      "nombre": "una chuleta de papel doblada en acordeón",
+      "dibujo": {
+       "colores": [
+        "#3a2e22",
+        "#fbf3dc",
+        "#d9c799",
+        "#2f4fa8"
+       ],
+       "pixeles": [
+        ".11..11...",
+        "1221122111",
+        "1223322331",
+        "1424342431",
+        "1223322331",
+        "1243424341",
+        "1223322331",
+        "1424342431",
+        "1113311331",
+        "...11..11."
+       ]
+      }
+     }
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 12,
+   "key": "conclusion_favor",
+   "nombre": "Conclusión de Dialéctica (a favor)",
+   "seg": 180,
+   "equipo": "favor",
+   "tipo": "conclusion",
+   "rol": "conclusor",
+   "nota": {
+    "de": "Irene Soler",
+    "para": "Mateo Andreu",
+    "texto": "Rubén dice que el beneficio necesita «bien usada», pero Nerea concedió Stanford y la madre, y Adrián dijo «mejor que el chat suelto». Tres beneficios con la IA que ya existe. No ha respondido a la talla única. No metas datos nuevos y cierra con la camiseta."
+   },
+   "turnos": [
+    {
+     "equipo": "favor",
+     "rol": "conclusor",
+     "nombre": "Mateo Andreu",
+     "tipo": "discurso",
+     "texto": "¿Para qué sirve la escuela? No sirve para repartir la misma explicación a treinta chavales distintos, sino para que aprenda cada uno, y sobre todo quien no tiene a nadie más. Con esa pregunta delante, peso las tres de Irene.\n\nLa primera, qué significa beneficiar. La mejor prueba de Tribuna es el ensayo de PNAS: con el tutor bien diseñado, el alumno rinde igual que quien nunca tuvo la máquina [3403]. Pero ese alumno sin máquina no existe. Lucía lo dijo: cuando Hugo llega a casa, el chat «lo sigue teniendo». Y frente a ese Hugo real, Adrián lo concedió: «mejor que el chat suelto, sí». Donde se sorteó con máquina y sin ella, en Stanford, hubo mejora, y Nerea lo llamó «un beneficio para esos alumnos». Nuestro criterio fue siempre el mismo: con la IA bien usada, ¿cumple la escuela mejor su para qué? Y «bien usada» no es una excusa, es lo que significa herramienta.\n\nLa segunda, para quién. Tribuna insiste en que en esos dos beneficios la IA la maneja un adulto. Pero la pregunta habla del sistema educativo, y Elena lo definió desde el principio: docentes, familias y centros. Cuando la máquina ayuda al tutor más flojo y quien más aprende es un chaval de barrio desfavorecido [3407], el beneficio no se queda en el adulto, llega al niño. Y cuando le pregunté a Nerea cómo entendía antes la circular esa madre que no lee castellano, me contestó: «a veces sin entenderla». Si la balanza duda, pesa quien menos tiene, y ahí caen los beneficios que Tribuna concede. A Madeleine le falló un detector, y la IA de Almendralejo no la llevó el colegio: a ninguna de las dos la salva quitar el tutor de clase.\n\nLa tercera, más escuela o menos. ¿Qué impide que Hugo abra el chat por la noche? Pablo contestó: nada, igual que en vuestra escuela. La noche es la misma. Lo que cambia es cómo llega Hugo a ella: habiendo mirado una respuesta impresa, o habiendo practicado a elegir con la herramienta delante y el profesor al lado. Y Tribuna no volvió sobre el profesor que prepara sus clases en menos tiempo sin perder calidad [3406], ni ha dicho una palabra de la talla única.\n\nNos han repetido que detrás de cada trabajo tiene que haber alguien. Estamos de acuerdo. Vuelvo a la camiseta de Elena. Detrás siempre estuvo el profesor, que es el sastre. Nunca le faltó oficio: estaba solo, con treinta alumnos, cincuenta minutos y una sola talla. Ahora tiene una cinta para tomarle las medidas a cada uno. Para eso sirve la escuela: para que a cada alumno le quede bien lo que aprende, y antes que a nadie, al que nunca pudo pagarse un sastre. Os pedimos que la dejemos coser. Por eso, sí.",
+     "objeto": {
+      "nombre": "una camiseta de talla única",
+      "dibujo": {
+       "colores": [
+        "#1b2440",
+        "#d9443a",
+        "#f4f1e8"
+       ],
+       "pixeles": [
+        ".111..111.",
+        "1222112221",
+        "1222332221",
+        "1122222211",
+        ".12222221.",
+        ".12222221.",
+        ".12222221.",
+        ".12222221.",
+        ".12222221.",
+        ".11111111."
+       ]
+      }
+     }
+    }
+   ],
+   "completa": true
+  }
+ ],
+ "jurado": {
+  "ganador": "favor",
+  "votos": [
+   {
+    "juez": "Carmen Llorens",
+    "perfil": "Jueza de fondo",
+    "voto": "favor"
+   },
+   {
+    "juez": "Álex Moreno",
+    "perfil": "Juez de forma",
+    "voto": "contra"
+   },
+   {
+    "juez": "Isabel Garrigós",
+    "perfil": "Jueza principal",
+    "voto": "favor"
+   }
+  ],
+  "decision": "2-1",
+  "items": {
+   "nombres": [
+    "Contextualización de la pregunta",
+    "Veracidad y verosimilitud de los argumentos",
+    "Profundidad y complejidad de los argumentos",
+    "Diversidad y veracidad de evidencias, citas y ejemplos",
+    "Adecuación a la premisa del debate",
+    "Refuta los argumentos del contrario",
+    "Uso adecuado de la lógica y ausencia de falacias",
+    "Preguntas (concesión, realización y respuestas)",
+    "Comienzos cautivadores y finales contundentes",
+    "Naturalidad y expresividad",
+    "Dominio del espacio",
+    "Contacto visual y dominio de voz y silencios",
+    "Equilibrio entre los miembros del equipo"
+   ],
+   "favor": [
+    4.67,
+    4.17,
+    4.0,
+    4.67,
+    4.67,
+    4.0,
+    3.83,
+    4.33,
+    4.33,
+    4.0,
+    4.5,
+    4.0,
+    4.5
+   ],
+   "contra": [
+    4.0,
+    3.83,
+    4.17,
+    4.0,
+    3.83,
+    4.5,
+    3.5,
+    4.33,
+    4.67,
+    4.5,
+    4.5,
+    4.5,
+    4.67
+   ]
+  },
+  "puntuacion": {
+   "favor": {
+    "items": 55.67,
+    "penalizaciones": 0,
+    "total": 55.67,
+    "avisos": 0,
+    "leves": 0,
+    "graves": 0
+   },
+   "contra": {
+    "items": 55.0,
+    "penalizaciones": 0,
+    "total": 55.0,
+    "avisos": 1,
+    "leves": 0,
+    "graves": 0
+   }
+  },
+  "puntos_oradores": {
+   "Nerea Gil": 9,
+   "Elena Bernabeu": 4,
+   "Adrián Pastor": 3,
+   "Irene Soler": 2
+  },
+  "mejor_orador": "Nerea Gil",
+  "mejores": [
+   "Nerea Gil",
+   "Elena Bernabeu",
+   "Adrián Pastor"
+  ],
+  "mejor_por_puesto": {
+   "introductor": "Elena Bernabeu",
+   "refutador1": "Adrián Pastor",
+   "refutador2": "Nerea Gil",
+   "conclusor": "Mateo Andreu"
+  },
+  "notas_intervenciones": [
+   {
+    "n": 1,
+    "orador": "Elena Bernabeu",
+    "nota": 4.7,
+    "comentario": ""
+   },
+   {
+    "n": 2,
+    "orador": "Elena Bernabeu",
+    "nota": 4.0,
+    "comentario": ""
+   },
+   {
+    "n": 3,
+    "orador": "Lucía Navarro",
+    "nota": 4.3,
+    "comentario": ""
+   },
+   {
+    "n": 4,
+    "orador": "Lucía Navarro",
+    "nota": 4.0,
+    "comentario": ""
+   },
+   {
+    "n": 5,
+    "orador": "Pablo Climent",
+    "nota": 3.7,
+    "comentario": ""
+   },
+   {
+    "n": 6,
+    "orador": "Adrián Pastor",
+    "nota": 4.7,
+    "comentario": ""
+   },
+   {
+    "n": 7,
+    "orador": "Irene Soler",
+    "nota": 4.3,
+    "comentario": ""
+   },
+   {
+    "n": 8,
+    "orador": "Nerea Gil",
+    "nota": 5.0,
+    "comentario": ""
+   },
+   {
+    "n": 9,
+    "orador": "Irene Soler",
+    "nota": 4.0,
+    "comentario": ""
+   },
+   {
+    "n": 10,
+    "orador": "Nerea Gil",
+    "nota": 4.0,
+    "comentario": ""
+   },
+   {
+    "n": 11,
+    "orador": "Rubén Sempere",
+    "nota": 4.0,
+    "comentario": ""
+   },
+   {
+    "n": 12,
+    "orador": "Mateo Andreu",
+    "nota": 4.3,
+    "comentario": ""
+   }
+  ],
+  "incidencias_evidencias": [
+   {
+    "id": 3362,
+    "problema": "Tribuna (Lucía, Adrián) dice que la escuela «convierte los chatbots en costumbre» porque «los deberes son su primer uso». La ficha solo dice que los deberes son el principal motivo por el que los niños británicos usan chatbots (42 %). No dice que lo haya provocado la escuela, que muchas veces ni lo autoriza. Es un salto causal, y es el único puente entre Almendralejo (y los chatbots como confidentes) y el sistema educativo. No es un dato falso, pero la ficha no sostiene la causa que se le atribuye."
+   },
+   {
+    "id": 3351,
+    "problema": "Nerea (refutación cruzada) y Rubén (conclusión) hablan del «chaval sin academia, que con el chat aprende menos». El estudio de PNAS no separa a los alumnos por nivel socioeconómico ni por clases particulares: el 17 % menos vale para todo el grupo GPT Base. Es un encuadre retórico que se apoya en la ficha sin que la ficha lo diga."
+   },
+   {
+    "id": 3401,
+    "problema": "Irene y Mateo dicen que «mejor que el chat suelto» cumple el criterio del Consejo Escolar («qué aprende mejor»). La ficha pregunta qué aprende el alumnado con la IA que no podría aprender de otra manera, o qué aprende mejor, y la referencia natural es aprender sin la herramienta, como señaló Nerea. Es una lectura forzada, casi un equívoco, aunque no un dato falso."
+   },
+   {
+    "id": 3413,
+    "problema": "La cifra es correcta: 1,5-2 años de escolarización habitual, y beneficia a toda la distribución, sobre todo a las alumnas. Pero la prueba incluía conocimientos de IA y competencias digitales, lo que favorece de partida al grupo tratado y hace que el efecto parezca mayor de lo que sería solo en el currículo. Dialéctica no lo dijo y Tribuna no lo aprovechó."
+   },
+   {
+    "id": 3301,
+    "problema": "La usan bien, pero de forma parcial: «ganaron más quienes ya iban mejor» es literal, aunque la misma frase de la ficha empieza por «beneficia al alumnado de toda la distribución». Irene lo corrigió con [3413] y Nerea acabó reconociéndolo («suben todos»)."
+   },
+   {
+    "id": 3361,
+    "problema": "El informe es de la UNESCO de 2023, sobre tecnología educativa en general, y se usa para decir que escasean las pruebas imparciales sobre los beneficios de la IA generativa. Es anterior a casi todos los ensayos que se citaron en el debate (PNAS 2025, Banco Mundial 2025, Stanford 2026). Se estira en fecha y en alcance."
+   },
+   {
+    "id": 3410,
+    "problema": "cita_localizada: false; parece una traducción fiel del resumen. Pablo la usa para decir que los alumnos «dicen usarla para entender», que es lo que declaran ellos mismos en una encuesta. Adrián le opone con acierto [3352], según el cual los alumnos no notan lo que pierden. La misma ficha recoge una tasa de copia estable del 72 %, que nadie mencionó."
+   },
+   {
+    "id": 3355,
+    "problema": "Comprobado: los «unos quince expedientes al día por sospechas de IA» salen de unos 6.000 casos en 2024 × 90 % / 365 ≈ 14,8. El dato es correcto, y que Madeleine «cree» que perdió la plaza por ello se cuenta con la misma cautela que la fuente."
+   },
+   {
+    "id": 3351,
+    "problema": "Lucía y Rubén dicen que el alumno pasa «de un seis a un cinco raspado». Esa nota no está en la ficha: es una forma de ilustrar el 17 % menos (6 × 0,83 ≈ 5) y, como ejemplo, se acepta. Nerea, en la refutación cruzada, la usa para «el chaval sin academia», pero la ficha no habla de nivel socioeconómico. Es un estiramiento menor y no lo penalizo."
+   },
+   {
+    "id": 3352,
+    "problema": "Bien usada. Dice literalmente que con el tutor el efecto negativo «prácticamente desaparece», pero sin efecto positivo, y que los alumnos «no perciben» que aprenden menos. Es la pieza central del En contra y se sostiene."
+   },
+   {
+    "id": 3413,
+    "problema": "Elena y Pablo afirman que en Nigeria «los alumnos usaron el tutor ellos mismos». La cita habla de «tutoría virtual» y no lo dice expresamente, aunque es compatible con ella. Las cifras (de 1,5 a 2 años, beneficio en todos los niveles, sobre todo en las alumnas) son correctas. La réplica de Tribuna con la 3301, que dice que ganan más los que ya iban mejor, también es exacta. Los dos equipos la usaron con honestidad."
+   },
+   {
+    "id": 3355,
+    "problema": "Lo de «unos quince expedientes al día» está bien calculado (unos 6.000 casos en 2024, el 90 % por IA, da unos 14,8 al día), pero hay que saber que se reparte entre nueve campus. Que a Madeleine la acusara un detector aparece en el resumen de la ficha y no en la cita literal. Dialéctica lo da por bueno."
+   },
+   {
+    "id": 3362,
+    "problema": "La ficha dice que los deberes son el primer uso de los chatbots, y eso es exacto. Lo que no recoge ninguna ficha es el salto de ahí a los desnudos falsos de Almendralejo (3357), que se hicieron con otra herramienta, como la propia Lucía reconoció. El dato es verdadero, pero sostiene poco el argumento de que la culpa es de la escuela."
+   },
+   {
+    "id": 3410,
+    "problema": "Tiene cita_localizada: false, pero Pablo la usa de acuerdo con lo que dice la cita (los alumnos dicen usarla para entender y no para hacer el trabajo entero). Es una encuesta en la que los alumnos hablan de sí mismos, así que pesa poco frente a la 3352. Y Dialéctica no aprovechó lo que mejor les servía de esa ficha: que la tasa de copia sigue estable en el 72 %, que era la réplica natural al caso Madeleine."
+   },
+   {
+    "id": 3406,
+    "problema": "«Casi un tercio menos» de tiempo para preparar clases es correcto (pasa al 69 %), y también lo es que el panel no supiera qué materiales había hecho la IA. Tras el examen cruzado, Tribuna no volvió a hablar de esta ficha."
+   },
+   {
+    "id": 3351,
+    "problema": "Nerea Gil (refutación cruzada) y Rubén Sempere (conclusión) atribuyen a la ficha que «el chaval sin academia» es quien paga: «con el chat aprende menos». La ficha mide a casi mil alumnos sin separarlos por nivel socioeconómico. Lo que dice la frase no es falso, porque ese chaval también está en la muestra, pero que el daño recaiga sobre quien menos tiene es una inferencia que la ficha no respalda, y precisamente con ella intentaban rebatir el criterio de «pesa quien menos tiene». No lo penalizo, pero debilita esa ponderación."
+   },
+   {
+    "id": 3351,
+    "problema": "Lucía Navarro traduce el 17 % como «de un seis a un cinco raspado». Ese ejemplo no viene en la ficha, aunque la cuenta cuadra (6 × 0,83 ≈ 5). Es una ilustración aceptable, sin penalización."
+   },
+   {
+    "id": 3362,
+    "problema": "Tribuna la usa para unir la escuela con Almendralejo («la escuela convierte los chatbots en costumbre»). La ficha solo dice que los deberes son el primer uso que hacen de los chatbots los niños británicos. No dice nada de las herramientas para desnudar ni de que la escuela las fomente. El enlace causal no se sostiene, y además Lucía Navarro reconoció en el examen cruzado que esa IA no la había llevado el colegio."
+   },
+   {
+    "id": 3361,
+    "problema": "La ficha es el informe GEM 2023 de la UNESCO sobre tecnología educativa en general, no sobre IA generativa. Lucía Navarro lo aplica a «sus beneficios». Es una extrapolación leve, sin penalización."
+   },
+   {
+    "id": 3413,
+    "problema": "Lucía Navarro preguntó por estudios que midan lo que sabe el alumno cuando le quitan la IA, y Elena Bernabeu contestó «Sí, dos». La ficha de Nigeria dice que se evaluó al terminar el programa, pero no que se evaluara sin acceso a la IA. Exagera un poco la respuesta, aunque la corrige enseguida con PNAS. Sin penalización."
+   },
+   {
+    "id": 3403,
+    "problema": "Mateo Andreu atribuye a esta ficha que con el tutor el alumno «rinde igual que quien nunca tuvo la máquina». La ficha solo dice que el daño queda «en gran medida mitigado». La palabra «igual» viene de la 3352, de Tribuna. Como los dos equipos dieron el hecho por bueno, no lo penalizo."
+   },
+   {
+    "id": 3355,
+    "problema": "Comprobado: los «unos quince expedientes al día por sospechas de IA» de Adrián Pastor salen bien de la ficha (unos 6.000 casos en 2024, el 90 % por IA, entre 365 días ≈ 14,8). Uso correcto."
+   },
+   {
+    "id": 3407,
+    "problema": "Comprobada, y decide el choque de «para quién»: es un ensayo aleatorizado con más de 700 tutores y alumnos de comunidades desfavorecidas, con 4 puntos más de dominio (9 con los tutores peor valorados), unos 20 dólares por tutor y más preguntas de indagación y menos elogios genéricos. Dialéctica la cita con fidelidad."
+   },
+   {
+    "id": 3410,
+    "problema": "La ficha tiene «cita_localizada»: false, pero coincide con el resumen original y Pablo Climent la usa con fidelidad. Es autoinforme, y Adrián Pastor ya le señaló bien esa limitación con la 3352."
+   }
+  ],
+  "acta": "### Carmen Llorens · Jueza de fondo · vota Dialéctica\n\n## Decisión: gana Dialéctica (a favor)\n\nEl fondo decide este debate. Tribuna ganó el choque central sobre el alumno, pero perdió los otros dos, que son los que responden a la pregunta: si la IA es beneficiosa **para el sistema educativo**.\n\n### Choque 1. ¿Qué aporta la IA en manos del alumno? (Hugo y el estudio de PNAS): **gana Tribuna**\nTribuna tenía la mejor prueba del debate y la usó con precisión: el chat suelto resta un 17 % [3351] y el tutor bien diseñado solo empata con practicar sin máquina [3352]. Con la pregunta de Nerea en el examen cruzado sacó la concesión «Igual, no más». La respuesta de Dialéctica fue que, frente al Hugo real que ya usa el chat suelto, el tutor lo deja mejor. Es un equívoco: Irene llama «mejor» en el sentido del Consejo Escolar [3401] a ser «mejor que el chat suelto», cuando el criterio mide frente a aprender sin la herramienta («de otro modo»), y Nerea lo vio. La analogía de la vacuna no se sostuvo: Nerea la desmontó con la propia respuesta de Irene, que reconoció que quien decide si se la pone es Hugo. Además, Dialéctica no aportó ninguna prueba de que practicar con el tutor por la mañana cambie lo que Hugo hace por la noche. «Apagar el fuego que enciende la propia IA no es un beneficio de la IA» es la mejor idea de Tribuna.\n\n### Choque 2. ¿Para quién? El sistema educativo entero: **gana Dialéctica, con claridad**\nElena definió el sistema educativo como docentes, familias y centros, y Tribuna nunca discutió esa definición, que además encaja con el «quién enseña, cómo se enseña» de la carta. Con ella, Dialéctica presenta beneficios medidos y no refutados:\n- **Stanford [3407]:** ensayo aleatorizado con la IA como única diferencia, y los que más mejoran son los alumnos de barrios desfavorecidos con los tutores más flojos.\n- **Inglaterra [3406]:** un tercio menos de tiempo de preparación sin perder calidad, según un panel que no sabía quién había usado la IA. Tribuna solo le opuso una percepción de TALIS [3360], que es opinión y no medida.\n- **La madre que entiende la circular [3409].**\n\nNerea concedió de forma expresa los dos primeros («un beneficio para esos alumnos, sí»; «a ella la ayuda»). La réplica de Tribuna, «la maneja un adulto», no refuta el beneficio: estrecha la pregunta a «la herramienta de Hugo» sin justificarlo. Ni siquiera aguanta con su propio criterio (qué sabe la persona cuando le quitan la herramienta), porque los alumnos de Stanford aprendieron más sin tocar la máquina. Nigeria [3413] suma, aunque no aísla la máquina, y Dialéctica lo reconoció con honradez. Tribuna tampoco respondió nunca a la talla única, es decir, a cómo era la escuela antes de la IA.\n\n### Choque 3. Los daños: ¿dependen de que la escuela use la IA? **Gana Dialéctica**\nPara medir el beneficio, Tribuna comparó la escuela con IA con «la escuela que ya sabemos hacer», y luego reconoció que «la noche es la misma en las dos». Con eso, los daños de la noche (la muleta, los chatbots como confidentes [3358]) y Almendralejo, cuya IA no llevó el colegio, como admitió Lucía, ocurren con cualquiera de las dos escuelas y no se le pueden cargar a la decisión de usar la IA en el aula. El único puente causal, que la escuela «convierte los chatbots en costumbre» [3362], la ficha no lo sostiene. El caso de Madeleine y los detectores [3355][3356] muestra un daño real, pero los dos modelos acaban evaluando de viva voz y en papel. Adrián preguntó qué herramienta beneficiosa hay que sacar del examen para poder evaluar, y el intercambio del diccionario quedó igualado. En este choque, lo emotivo pesó más que lo probado.\n\n### Ponderación final\nEl mejor argumento de ponderación de Rubén («sus beneficios necesitan \"bien usada\"; nuestros daños ocurren con la IA que ya existe») choca con lo que Tribuna reconoció: si la IA que ya existe está en las dos escuelas, no sirve para decidir entre ellas. La idea de que la herramienta es «inevitable, no beneficiosa» solo cubre el tutor del alumno, no los beneficios para docentes y familias. Gana Dialéctica por un margen moderado en los ítems de fondo (2, 4, 5 y 7). La forma está igualada, con dos objetos excelentes que abren y cierran el debate.\n\n*Anotaciones:* no hay faltas de tiempo, porque ninguna intervención se pasa 10 s o más. Lucía, en su exposición inicial, discute el marco de Elena y usa la respuesta del examen cruzado («Igual, no más, como ha reconocido Elena»). Es poco y sirve para posicionarse, así que no lo sanciono. No veo datos falsos. Las fichas estiradas van en las incidencias.\n\n### Álex Moreno · Juez de forma · vota Tribuna\n\n## Papeleta de Álex Moreno (juez de forma): gana Tribuna, 58-57\n\nHa sido un debate de mucho nivel y muy igualado. En el fondo, Dialéctica va algo por delante (35-33 en los ítems 1 a 8). En la forma, que es lo que más pesa en mi perfil, gana Tribuna (25-22 en los ítems 9 a 13). Tribuna fijó las palabras con las que se recordará el debate y ganó la pelea de las imágenes.\n\n### Choque 1. ¿Con IA se aprende mejor? En el fondo, ventaja de Dialéctica\n- Dialéctica trajo más pruebas de mejora real: Stanford [3407] aísla el efecto de la máquina por sorteo, y Nigeria [3413] mide entre 1,5 y 2 años. Además arrancó dos concesiones clave: «mejor que el chat suelto, sí» (Adrián) y «un beneficio para esos alumnos, sí» (Nerea). En la refutación cruzada, Irene acertó al aceptar la vara de Tribuna y ganar el choque con ella.\n- Tribuna convirtió «empate» en la palabra del debate («Repartir un empate entre treinta sigue siendo un empate») y lo apoyó en una ficha sólida [3352]. Respondió a Stanford que la IA la manejaba un adulto, pero eso no basta, porque nadie le discutió a Dialéctica que el sistema educativo también son los docentes. A Nigeria respondió que el estudio no separa la parte de la máquina, y eso es débil: el programa no existe sin la máquina.\n\n### Choque 2. ¿Quién decide por la noche (la vacuna y el diccionario)? Gana Tribuna, con claridad\n- Dialéctica regaló dos frases que Tribuna repitió hasta el final: «Nada, Rubén» (Pablo) y «Hugo» como quien decide (Irene).\n- El mejor momento retórico del debate fue el de Nerea con la vacuna: «Me quedo dentro de tu imagen… Una vacuna que el paciente se quita cada noche no es una vacuna», rematado con el 3352: el alumno ni nota lo que pierde. También le dio la vuelta al diccionario de Pablo: «un atajo con buenos modales».\n- Que «a elegir se aprende practicando» quedó como afirmación, sin ninguna prueba detrás.\n\n### Choque 3. ¿Para quién es el beneficio? Gana Dialéctica\n- Tribuna concedió el beneficio de Stanford (alumnos de barrios desfavorecidos con tutores flojos) y el de la madre que no lee castellano («a veces sin entenderla»). Mateo los recogió con precisión.\n- Las réplicas de Tribuna fueron que la IA la maneja un adulto y que traducir no enseña. No aguantan frente a la definición de sistema educativo como docentes, familias y centros, que Tribuna nunca discutió y que Adrián llegó a usar.\n- Dialéctica también desactivó bien Almendralejo, porque Lucía reconoció que aquella IA no la llevó la escuela. Madeleine quedó a medias: Adrián supo reformularlo («¿por qué hacía falta acusar?»).\n\n### Choque 4. ¿Qué pesa más al final? Ventaja ligera de Tribuna\n- Rubén ponderó de forma explícita: los beneficios de Dialéctica necesitan «bien usada» y los daños de Tribuna ocurren con la IA que ya existe; además, lo no aprendido, los seis meses de Madeleine o una foto difundida no se recuperan.\n- Mateo cerró con el mejor final del debate, el del sastre que nunca pudo pagarse el alumno. Pero no contestó directamente a lo de la irreversibilidad, y la frase de Irene («su mañana de papel también se queda en el colegio cada noche») le habría servido para darle la vuelta.\n\n### Por qué gana Tribuna\nJuzgo la forma. Todo lo que dijo Tribuna se entendía a la primera. Abrió con la chuleta y con Hugo («saca mejores notas que yo. Y sabe menos. Y no lo sabe.»), contó el caso a través de tres personas y repitió un estribillo de equipo. Además, se quedó con las imágenes del rival.\n\nDialéctica fue excelente con Irene y Mateo. Pero la exposición de Elena amontonó estudios y cifras, y dos concesiones de sus refutadores dieron a Tribuna el hilo de la segunda mitad del debate.\n\n### Isabel Garrigós · Jueza principal · vota Dialéctica\n\n## Decisión: gana Dialéctica (a favor), por poco\n\nHa sido un debate muy igualado y de mucho nivel. Tribuna ganó el choque en el que más tiempo se invirtió, pero Dialéctica ganó el que responde a la pregunta tal como está formulada, y eso es lo que inclina la balanza.\n\n### Choque 1. ¿Aprende mejor Hugo? (el «empate» de PNAS y la noche) → **Tribuna**\nDialéctica reconoció pronto que, en PNAS, con el tutor bien diseñado el alumno rinde «igual, no más». Fue honesto, pero quedó atado a esa concesión todo el debate. Para salir de ahí cambió el término de comparación: el Hugo real ya usa por la noche el chat sin guía, y frente a ese Hugo el tutor le hace mejorar, como reconoció Adrián («mejor que el chat suelto, sí»). Nerea Gil respondió con lo mejor del debate:\n- Leyó entera la cita del Consejo Escolar y se fijó en «de otro modo»: lo que se mide es aprender sin IA, no aprender con la IA mal usada.\n- Señaló que la noche es la misma en las dos escuelas («lo dijo Lucía y lo dijo Pablo»), así que solo cambia la mañana, y en la mañana hay empate.\n- Dio la vuelta a la vacuna con el «Hugo» de Irene: una vacuna que el paciente se quita cada noche no es una vacuna. Y la apoyó en la 3352: los alumnos ni notan que aprenden menos.\n\nQue «a elegir se aprende practicando» Dialéctica lo afirmó, pero no lo demostró. Este choque es de Tribuna.\n\n### Choque 2. ¿Hay beneficio para el *sistema educativo*? (Stanford, el profesor, las familias) → **Dialéctica**\nLa pregunta habla del sistema educativo. Elena lo definió en la exposición inicial como docentes, familias y centros, y Tribuna nunca discutió esa definición. Lucía llegó a decir que el profesor «cuenta, y mucho». Con esas premisas, Dialéctica arrancó dos concesiones claras: el ensayo de Stanford es «un beneficio para esos alumnos, sí», y a la madre de la circular «a ella la ayuda». La de Stanford pesa más: es un ensayo aleatorizado que aísla la máquina, frente a la escuela sin IA y en barrios desfavorecidos, así que cumple la vara de Tribuna. Irene lo resumió bien en la refutación cruzada: «lo ganamos con la vara de Tribuna».\n\nTribuna solo contestó que en esos casos la IA la maneja un adulto. Esa restricción no está en la pregunta y choca con su propio criterio, que era lo que le pasa a la persona que hay detrás, y en Stanford esa persona aprende más. Además, el ensayo inglés sobre el tiempo de preparación (3406) se quedó prácticamente sin respuesta: a un ensayo con panel ciego, Tribuna le opuso solo la percepción de los docentes españoles en TALIS.\n\n### Choque 3. Daños que distinguen las dos escuelas (Madeleine y Almendralejo) → **Dialéctica, por poco**\n- **Almendralejo:** Lucía reconoció con honestidad que esa IA no la había llevado el colegio. Para unirlo con la escuela, Tribuna usó la 3362, que habla del uso de chatbots para hacer los deberes y no de herramientas para desnudar. Aun así volvió a sacarlo como daño en la conclusión, y eso le resta lógica.\n- **Madeleine:** a Tribuna le quedó viva una idea, la crisis de autoría («¿qué herramienta beneficiosa es esa, que hay que sacar del aula para poder evaluar?», con unos quince expedientes al día), y Dialéctica no llegó a contestarla del todo. Pero los dos equipos dejaron la IA fuera del examen, así que este daño no separa sus dos modelos de escuela.\n\n### Ponderación\nEl propio marco de Tribuna, «dos escuelas que existen», le da la victoria a Dialéctica: la noche es la misma, la mañana empata cuando el alumno usa la IA directamente y la evaluación es igual en las dos. Lo que separa a las dos escuelas son los beneficios que llegan a través del profesor y de la familia, y Tribuna los concedió. En la conclusión, Rubén ponderó bien: los beneficios «necesitan» que la IA esté «bien usada», mientras que los daños son irreversibles. Pero así volvió a juzgar la IA en general, y los daños que citaba (el chat suelto, los deepfakes) existen use o no la escuela la herramienta, como Tribuna había reconocido. Tribuna demostró que la IA es peligrosa y que el mejor uso de la IA directa por el alumno solo empata. Dialéctica demostró que la herramienta beneficia al sistema educativo, y eso es lo que pregunta la moción. Por eso doy ganador a Dialéctica, por medio punto en la hoja (55,5 frente a 55).",
+  "feedback_equipos": {
+   "favor": "**Carmen Llorens (jueza de fondo):** **Equipo:** ganáis por la amplitud del caso (alumno, docente, familia) y porque los daños de Tribuna no dependían de que la escuela adoptara la IA. Pero perdisteis el choque de Hugo, y en otra sala os puede costar el debate. **Elena:** exposición de cinco. Definiciones útiles, criterio claro y fichas usadas con honradez («mide el programa entero»). En el examen cruzado, «Igual, no más» fue honesto, pero mejor si en la misma respuesta dices dónde está la mejora medida: «igual frente a no tenerla; donde se compara con y sin IA, como en Stanford, hay mejora». No le regales al rival una frase que pueda repetir. Ojo con Nigeria [3413]: la prueba incluía conocimientos de IA y competencias digitales, y un rival atento os rebaja el «año y medio o dos». **Pablo:** buena estructura por personas y bien desactivados Almendralejo y Madeleine. Dos respuestas a interpelaciones os hicieron daño. «Ninguno nuevo» alimentó el «repartir un empate entre treinta» de Adrián; mejor «el método no es nuevo; lo nuevo es el acceso y el coste: 20 $ por tutor». «Nada» se convirtió en el estribillo de Tribuna. Además, el salto de PNAS a «el tutor le devuelve lo que perdía» por la noche no está medido: ese ensayo no compara usuarios del chat suelto que luego tienen tutor. **Irene:** las tres preguntas de fondo fueron la mejor arquitectura del debate, y corregiste bien el [3301] con el [3413]. Dos errores. La vacuna era una analogía frágil, porque una vacuna no depende de que el paciente decida cada noche, y Nerea te la devolvió. Leer el «mejor» del Consejo Escolar como «mejor que el chat suelto» es un equívoco: abre con Stanford, que sí compara con y sin IA. En la refutación cruzada lo hiciste bien («con la vara de Tribuna»). **Mateo:** buena síntesis. Recogiste lo que Tribuna no respondió (talla única, Inglaterra) y el cierre con la camiseta y el sastre es redondo. Te sobró repetir «mejor que el chat suelto», y la frase «rinde igual» es de la ficha de Tribuna [3352], no de la vuestra [3403]. **Forma:** muy buena y bien repartida. Ahora la prioridad es el fondo: una prueba de que enseñar a usar la IA cambia el uso en casa os cerraría el flanco de Hugo.\n\n**Álex Moreno (juez de forma):** **Equipo.** La imagen de la camiseta, el sastre y «dejadnos coser» funcionó de principio a fin, y vuestras preguntas fueron las más productivas del debate. Aun así, pasasteis demasiado tiempo en el terreno de Tribuna, con Hugo, Madeleine y la niña. Poned nombre y escena a vuestras propias personas (el alumno del tutor flojo de Stanford, la madre de la circular) desde la exposición inicial. Si no, el jurado recuerda las del rival. Y defended la definición de sistema educativo con más fuerza: fue vuestra mejor baza y solo Mateo la usó a fondo.\n\n**Elena Bernabeu.** La camiseta y el giro sobre la portada («Ese miedo llega tarde: la talla única ya estaba aquí») son un comienzo muy bueno. El problema vino después. Entre «Acordemos tres palabras» y los tres argumentos metiste Nigeria, Inglaterra, Stanford, 700 tutores, 20 dólares, PISA 2029 y la ley europea en cuatro minutos, y eso suena a lista. Quédate con un estudio por argumento y cuéntalo como una escena. El párrafo de la ley europea parecía añadido al final. En el examen cruzado fuiste precisa y honesta, pero «Igual, no más, y te lo digo sin rodeos» acabó siendo la frase más citada por Tribuna. Concede en la misma frase que encuadras: «igual que alguien que en 2026 no existe; frente al Hugo real, mejor». Tu interpelación a Nerea, la que le sacó «un beneficio para esos alumnos, sí», fue excelente.\n\n**Pablo Climent.** Empezar por la chuleta de Lucía es buena idea, y la hoja de ruta fue clara. Te costaron dos concesiones. Con «Ninguno nuevo, y esa es la gracia», Adrián dijo que no aportabais ni método nuevo ni mejor aprendizaje. Con «Nada, Rubén», Tribuna construyó todo su choque de «Hugo decide». Prepara respuestas para esas dos preguntas, que eran previsibles. La 3410 la usaste para lo más débil, lo que los alumnos dicen de sí mismos, y Adrián lo despachó con «Hugo también lo diría». Su dato fuerte era otro: la copia sigue estable en el 72 %, que era la respuesta a «una escuela que ya no sabe quién escribe».\n\n**Irene Soler.** Fuiste la mejor de tu equipo. Las «tres preguntas de fondo» ordenaron el debate, y «Aquí la IA no quita a nadie de detrás: pone a una madre detrás de su hijo» es la mejor frase de Dialéctica. Darle la vuelta al diccionario también estuvo bien. A la vacuna, en cambio, le dejaste un flanco abierto (es el paciente quien decide si se la pone) y Nerea entró por él. Cuando traigas una analogía, cierra antes tú su punto débil. En la refutación cruzada, «Lo ganamos con la vara de Tribuna» es una jugada de mucho nivel. Te faltó una prueba para responder a «Hugo no nota lo que pierde».\n\n**Mateo Andreu.** Tu final del sastre («al que nunca pudo pagarse un sastre») es el mejor cierre del debate, y citaste al rival con exactitud. Abrir con «¿Para qué sirve la escuela?» tiene menos fuerza que sacar la camiseta desde la primera frase. Te faltó responder directamente a la ponderación de Rubén, que decía que vuestros beneficios necesitan «bien usada» y que hay daños que no se recuperan. Bastaba con una frase: «la IA que ya existe está en las dos escuelas; la única que puede estar bien usada es la nuestra».\n\n**Isabel Garrigós (jueza principal):** **Equipo.** Habéis ganado por la definición de sistema educativo y por las concesiones que arrancasteis en las preguntas, no por el choque principal. En el terreno del aprendizaje directo os falta una prueba sólida en la que el alumno use la IA y supere al grupo que no la tuvo: Nigeria no aísla la máquina y lo admitisteis. Si la conseguís, el debate de Hugo deja de ser un empate. El tercer argumento, la alfabetización en IA con PISA 2029, se apagó después de la exposición inicial; podía haber respondido al «estudiarla no es usarla» de Tribuna, porque la 3405 dice expresamente que no basta con usarla, sino que hay que evaluarla críticamente. A nadie se le ocurrió atacar la analogía del tabaco, que estaba cargada.\n\n**Elena Bernabeu (introductora).** La mejor exposición inicial de la sala. La camiseta de talla única enlaza con la portada de la carta, definís las tres palabras con criterio y el «si la balanza duda, pesa más quien menos tiene» os sirvió todo el debate. En el examen cruzado fuiste honesta y eso te da credibilidad. Pero «Igual, no más» lo repitió Tribuna en cinco intervenciones. La próxima vez acompaña la concesión, en la misma frase, del motivo por el que no os hace daño. Y no respondas «Sí, dos» si uno de los estudios no mide exactamente lo que te preguntan.\n\n**Pablo Climent (refutador 1).** Le diste bien la vuelta a la chuleta y explicaste bien cómo funciona Stanford (más preguntas, menos elogios vacíos). Pero tus dos respuestas a las interpelaciones, «Ninguno nuevo» y «Nada, Rubén», dieron a Tribuna las dos frases que más explotó. Prepara concesiones que lleven ya el giro dentro (por ejemplo: «el método no es nuevo, lo nuevo es que llegue a treinta a la vez, y eso es aprender mejor para quien no lo tenía»). La pregunta del diccionario se te volvió en contra: interpela solo cuando controles la respuesta. Y no contestaste a la crisis de autoría del caso Madeleine; «un detector mal usado» se quedó corto.\n\n**Irene Soler (refutadora 2 y refutación cruzada).** Las tres preguntas de fondo ordenaron el debate y tu refutación cruzada fue de lo que más pesó en mi decisión («lo ganamos con la vara de Tribuna»). La vacuna, en cambio, era frágil, porque su beneficio dependía de que Hugo eligiera bien por la noche, que era justo vuestro punto débil, y Nerea le dio la vuelta. Elige analogías cuyo beneficio no dependa del punto que discute el rival. Con el diccionario te pasó lo mismo.\n\n**Mateo Andreu (conclusor).** Buena síntesis: arrancas con «¿para qué sirve la escuela?», recoges las concesiones y vuelves a la camiseta. Te faltó contestar a la ponderación de Tribuna: la irreversibilidad y el «bien usada» frente a la IA que ya existe. Además, citaste a Nerea a medias, con «a veces sin entenderla», sin el «con alguien que se la tradujera»: ese recorte un juez lo nota. Y decir que Tribuna «no volvió» sobre el tiempo del profesor es verdad a medias, porque Lucía lo había contestado en el examen cruzado.",
+   "contra": "**Carmen Llorens (jueza de fondo):** **Equipo:** fuisteis los mejores sacando concesiones y convirtiéndolas en munición («Igual, no más», «Nada», «Hugo»), y ganasteis el choque central. Perdisteis por dos decisiones de fondo. Concedisteis beneficios para docentes y familias sin ningún argumento que los pesara menos, y comparasteis con «la escuela que ya sabemos hacer» mientras reconocíais que «la noche es la misma en las dos». Eso deja sin peso vuestros daños más fuertes. **Lucía:** el comienzo con la chuleta y Hugo es de lo mejor del torneo, y en el examen cruzado respondiste con fichas y sin esconderte. El eslabón débil es Almendralejo: la IA no era de la escuela, lo reconociste, y [3362] no prueba que la escuela cree la costumbre. Cámbialo por un daño de la IA que el sistema adopta: detectores, datos de menores (que plantea la carta) o evaluación automatizada. Reserva la respuesta a Elena para la refutación. **Adrián:** muy incisivo («repartir un empate entre treinta», «apagar el fuego»), y la respuesta del diccionario fue buena. Pero «la usaba el tutor adulto» no niega el beneficio de Stanford. Para eso tenías que discutir la definición de sistema educativo, la magnitud (4 puntos porcentuales) o si los resultados se pueden extrapolar. Dejaste sin tocar el ahorro de tiempo docente [3406]. Y en Nigeria el golpe metodológico real era que la prueba medía también conocimientos de IA. **Nerea:** la mejor oradora del debate. La lectura de «de otro modo», la vacuna vuelta del revés y el «atajo con buenos modales» van a la raíz. Fuiste honrada concediendo, pero justo después de conceder hay que pesar lo concedido: por qué un beneficio para docentes o familias pesa menos que un empate en el alumno. «El chaval sin academia» no sale del [3351]. **Rubén:** cierre emotivo y bien ponderado («una mala nota se recupera»). Pero «ninguno hace que Hugo, con la herramienta en la mano, sepa más» estrecha la pregunta sin justificarlo, y «nuestros daños ocurren con la IA que ya existe» choca con lo que vuestro equipo reconoció de la noche. Necesitáis decir qué daño añade que la escuela adopte la IA. **Forma:** excelente y muy equilibrada; el estribillo «Por eso, no» funciona. Para la próxima: responded a cómo era la escuela antes (la talla única) y traed un daño propio de la IA que la escuela adopta.\n\n**Álex Moreno (juez de forma):** **Equipo.** Ha sido el discurso más claro y memorable del debate: tres personas, el hilo de la chuleta y un estribillo compartido. Ojo con el estribillo, «Detrás de cada trabajo tiene que haber alguien. Por eso, no.»: lo repetís palabra por palabra en seis intervenciones y empieza a sonar aprendido de memoria. Variadlo o guardadlo para la exposición y la conclusión. En el fondo, el flanco débil es la premisa. Redujisteis la herramienta a «la que tiene Hugo en la mano», mientras Dialéctica definía el sistema educativo como docentes, familias y centros sin que nadie se lo discutiera. Por eso vuestras réplicas de que «la maneja un adulto» no bastaron frente a Stanford y la circular, que además concedisteis. O discutís esa definición o explicáis por qué pesa más el uso del alumno. Tampoco respondisteis a la talla única ni al tiempo que gana el profesor [3406].\n\n**Lucía Navarro.** Hiciste el mejor comienzo del debate: la chuleta y «Hugo saca mejores notas que yo. Y sabe menos. Y no lo sabe.» son un modelo de ritmo. Tengo tres notas. Primera: en la exposición inicial, quédate en la definición y no uses concesiones del examen cruzado («como ha reconocido Elena»), porque eso roza la refutación y te he puesto un aviso. Segunda: «de un seis a un cinco raspado» no está en la ficha; preséntalo como ejemplo («pongamos que…»). Tercera: Almendralejo se te cayó en cuanto reconociste que aquella IA no la llevó la escuela. Trae un vínculo más fuerte o cámbialo por la protección de datos de los menores, que la carta menciona. Respondiste bien al examen cruzado, con «vuestro tutor tampoco se lo quita».\n\n**Adrián Pastor.** Hiciste una refutación de mucho nivel. «Repartir un empate entre treinta sigue siendo un empate», «Apagar el fuego que enciende la propia IA no es un beneficio de la IA» y la respuesta del diccionario son frases que se quedan. Lo más débil fue Nigeria. Decir que el estudio no separa la parte de la máquina no convence, porque el programa no existe sin ella; y que ganaran más quienes ya iban mejor no niega que subieron todos. Terminaste en 4:56: con esos segundos podías haber contestado al tiempo que gana el profesor, que Mateo os echó en cara.\n\n**Nerea Gil.** Fuiste la mejor oradora del debate. «Me quedo dentro de tu imagen», la vacuna que el paciente se quita cada noche y «un atajo con buenos modales» son la mejor forma de refutar que he visto en esta sala. Conceder lo de Stanford y lo de la madre fue honesto y le pusiste límites en la misma frase. Aun así, Mateo construyó su conclusión sobre esas concesiones: añade siempre por qué el beneficio concedido pesa poco. Ten preparada la vuelta a «la noche es la misma», que corta en los dos sentidos: Irene lo usó para recordar que vuestra escuela tampoco evita el daño de la noche.\n\n**Rubén Sempere.** Cerrar con la chuleta en la mano y ponderar de forma explícita («¿Por qué pesa más lo nuestro?», con la irreversibilidad) es justo lo que pide una conclusión. Pero repetiste por tercera vez la estructura de tres choques de Nerea, y el jurado ya la había oído dos veces. La conclusión tiene que elevar, no repasar. Exageraste lo que aceptó Irene: aceptó comparar con aprender sin IA, no vuestro criterio completo. Y dejaste sin responder la talla única y la alfabetización en IA.\n\n**Isabel Garrigós (jueza principal):** **Equipo.** Habéis hecho las refutaciones más afiladas de la sala y ganasteis el choque del aprendizaje. Perdisteis por dos cosas. La primera: reconocisteis dos beneficios (Stanford y la madre de la circular) y los limitasteis a que la IA la manejaba un adulto, una restricción que la pregunta no pone y que contradice lo que dijo Lucía, que el profesor «cuenta, y mucho». Necesitabais un argumento que explicara por qué esos beneficios pesan menos que vuestros daños, no solo por qué no son de Hugo. La segunda: vuestro marco de «dos escuelas» y vuestra ponderación final («nuestros daños ocurren con la IA que ya existe») no encajan; si la noche es la misma en las dos escuelas, ese daño no se le puede cargar a la escuela que usa la herramienta. El estribillo «Detrás de cada trabajo tiene que haber alguien» funciona, pero sonó en las seis intervenciones y perdió fuerza.\n\n**Lucía Navarro (introductora).** Gran exordio: la chuleta y el «Y sabe menos. Y no lo sabe» tienen un ritmo excelente. Tienes un aviso por refutar en la exposición inicial al citar la concesión de Elena: guárdalo para la refutación. Contestaste con honestidad lo de Almendralejo en el examen cruzado, pero desde ese momento el caso dejó de serviros. O construís un puente real con la escuela (sus deberes de educación digital y de convivencia, con pruebas), o lo dejáis como daño secundario. La analogía del tabaco da por supuesto lo que tiene que demostrar. Y la UNESCO de 2023 habla de tecnología educativa en general, no de IA generativa.\n\n**Adrián Pastor (refutador 1).** La mejor primera refutación: «repartir un empate entre treinta sigue siendo un empate», el ataque a Stanford y a Nigeria (la 3301 está bien usada), los quince expedientes al día y la respuesta del diccionario. Metiste la 3358 (uno de cada ocho niños) sin desarrollarla; o la explotas o te ahorras el tiempo. Te faltó ir contra el ensayo inglés del tiempo de preparación (3406), que se quedó en pie todo el debate.\n\n**Nerea Gil (refutadora 2 y refutación cruzada).** La mejor oradora del debate. Leer entero el criterio del Consejo Escolar («de otro modo»), dar la vuelta a la vacuna y a la imagen del diccionario («un atajo con buenos modales») es refutación de primer nivel. El fallo estuvo en la interpelación de Elena: concediste «un beneficio para esos alumnos, sí» sin ponderarlo en el momento, y Dialéctica lo convirtió en su argumento ganador. Cuando concedas, añade enseguida por qué pesa menos. En la refutación cruzada, «el chaval sin academia» no está en la 3351: no le hagas decir a una ficha lo que no dice.\n\n**Rubén Sempere (conclusor).** Hiciste la ponderación más clara de tu equipo, con la irreversibilidad y lo condicional frente a lo que ya existe, y la estructura en tres choques se seguía bien. Pero volver a Almendralejo como daño principal después de reconocer que esa IA no la llevó el colegio te resta credibilidad. Y no contestaste a los beneficios que llegan por el profesor y por las familias; solo repetiste que no estaban en manos de Hugo. En una conclusión, explica por qué tu lado pesa más con lo que el rival ha dejado en pie, no solo con lo que has ganado tú."
+  },
+  "feedback": "#### Dialéctica (a favor)\n\n**Carmen Llorens (jueza de fondo):** **Equipo:** ganáis por la amplitud del caso (alumno, docente, familia) y porque los daños de Tribuna no dependían de que la escuela adoptara la IA. Pero perdisteis el choque de Hugo, y en otra sala os puede costar el debate. **Elena:** exposición de cinco. Definiciones útiles, criterio claro y fichas usadas con honradez («mide el programa entero»). En el examen cruzado, «Igual, no más» fue honesto, pero mejor si en la misma respuesta dices dónde está la mejora medida: «igual frente a no tenerla; donde se compara con y sin IA, como en Stanford, hay mejora». No le regales al rival una frase que pueda repetir. Ojo con Nigeria [3413]: la prueba incluía conocimientos de IA y competencias digitales, y un rival atento os rebaja el «año y medio o dos». **Pablo:** buena estructura por personas y bien desactivados Almendralejo y Madeleine. Dos respuestas a interpelaciones os hicieron daño. «Ninguno nuevo» alimentó el «repartir un empate entre treinta» de Adrián; mejor «el método no es nuevo; lo nuevo es el acceso y el coste: 20 $ por tutor». «Nada» se convirtió en el estribillo de Tribuna. Además, el salto de PNAS a «el tutor le devuelve lo que perdía» por la noche no está medido: ese ensayo no compara usuarios del chat suelto que luego tienen tutor. **Irene:** las tres preguntas de fondo fueron la mejor arquitectura del debate, y corregiste bien el [3301] con el [3413]. Dos errores. La vacuna era una analogía frágil, porque una vacuna no depende de que el paciente decida cada noche, y Nerea te la devolvió. Leer el «mejor» del Consejo Escolar como «mejor que el chat suelto» es un equívoco: abre con Stanford, que sí compara con y sin IA. En la refutación cruzada lo hiciste bien («con la vara de Tribuna»). **Mateo:** buena síntesis. Recogiste lo que Tribuna no respondió (talla única, Inglaterra) y el cierre con la camiseta y el sastre es redondo. Te sobró repetir «mejor que el chat suelto», y la frase «rinde igual» es de la ficha de Tribuna [3352], no de la vuestra [3403]. **Forma:** muy buena y bien repartida. Ahora la prioridad es el fondo: una prueba de que enseñar a usar la IA cambia el uso en casa os cerraría el flanco de Hugo.\n\n**Álex Moreno (juez de forma):** **Equipo.** La imagen de la camiseta, el sastre y «dejadnos coser» funcionó de principio a fin, y vuestras preguntas fueron las más productivas del debate. Aun así, pasasteis demasiado tiempo en el terreno de Tribuna, con Hugo, Madeleine y la niña. Poned nombre y escena a vuestras propias personas (el alumno del tutor flojo de Stanford, la madre de la circular) desde la exposición inicial. Si no, el jurado recuerda las del rival. Y defended la definición de sistema educativo con más fuerza: fue vuestra mejor baza y solo Mateo la usó a fondo.\n\n**Elena Bernabeu.** La camiseta y el giro sobre la portada («Ese miedo llega tarde: la talla única ya estaba aquí») son un comienzo muy bueno. El problema vino después. Entre «Acordemos tres palabras» y los tres argumentos metiste Nigeria, Inglaterra, Stanford, 700 tutores, 20 dólares, PISA 2029 y la ley europea en cuatro minutos, y eso suena a lista. Quédate con un estudio por argumento y cuéntalo como una escena. El párrafo de la ley europea parecía añadido al final. En el examen cruzado fuiste precisa y honesta, pero «Igual, no más, y te lo digo sin rodeos» acabó siendo la frase más citada por Tribuna. Concede en la misma frase que encuadras: «igual que alguien que en 2026 no existe; frente al Hugo real, mejor». Tu interpelación a Nerea, la que le sacó «un beneficio para esos alumnos, sí», fue excelente.\n\n**Pablo Climent.** Empezar por la chuleta de Lucía es buena idea, y la hoja de ruta fue clara. Te costaron dos concesiones. Con «Ninguno nuevo, y esa es la gracia», Adrián dijo que no aportabais ni método nuevo ni mejor aprendizaje. Con «Nada, Rubén», Tribuna construyó todo su choque de «Hugo decide». Prepara respuestas para esas dos preguntas, que eran previsibles. La 3410 la usaste para lo más débil, lo que los alumnos dicen de sí mismos, y Adrián lo despachó con «Hugo también lo diría». Su dato fuerte era otro: la copia sigue estable en el 72 %, que era la respuesta a «una escuela que ya no sabe quién escribe».\n\n**Irene Soler.** Fuiste la mejor de tu equipo. Las «tres preguntas de fondo» ordenaron el debate, y «Aquí la IA no quita a nadie de detrás: pone a una madre detrás de su hijo» es la mejor frase de Dialéctica. Darle la vuelta al diccionario también estuvo bien. A la vacuna, en cambio, le dejaste un flanco abierto (es el paciente quien decide si se la pone) y Nerea entró por él. Cuando traigas una analogía, cierra antes tú su punto débil. En la refutación cruzada, «Lo ganamos con la vara de Tribuna» es una jugada de mucho nivel. Te faltó una prueba para responder a «Hugo no nota lo que pierde».\n\n**Mateo Andreu.** Tu final del sastre («al que nunca pudo pagarse un sastre») es el mejor cierre del debate, y citaste al rival con exactitud. Abrir con «¿Para qué sirve la escuela?» tiene menos fuerza que sacar la camiseta desde la primera frase. Te faltó responder directamente a la ponderación de Rubén, que decía que vuestros beneficios necesitan «bien usada» y que hay daños que no se recuperan. Bastaba con una frase: «la IA que ya existe está en las dos escuelas; la única que puede estar bien usada es la nuestra».\n\n**Isabel Garrigós (jueza principal):** **Equipo.** Habéis ganado por la definición de sistema educativo y por las concesiones que arrancasteis en las preguntas, no por el choque principal. En el terreno del aprendizaje directo os falta una prueba sólida en la que el alumno use la IA y supere al grupo que no la tuvo: Nigeria no aísla la máquina y lo admitisteis. Si la conseguís, el debate de Hugo deja de ser un empate. El tercer argumento, la alfabetización en IA con PISA 2029, se apagó después de la exposición inicial; podía haber respondido al «estudiarla no es usarla» de Tribuna, porque la 3405 dice expresamente que no basta con usarla, sino que hay que evaluarla críticamente. A nadie se le ocurrió atacar la analogía del tabaco, que estaba cargada.\n\n**Elena Bernabeu (introductora).** La mejor exposición inicial de la sala. La camiseta de talla única enlaza con la portada de la carta, definís las tres palabras con criterio y el «si la balanza duda, pesa más quien menos tiene» os sirvió todo el debate. En el examen cruzado fuiste honesta y eso te da credibilidad. Pero «Igual, no más» lo repitió Tribuna en cinco intervenciones. La próxima vez acompaña la concesión, en la misma frase, del motivo por el que no os hace daño. Y no respondas «Sí, dos» si uno de los estudios no mide exactamente lo que te preguntan.\n\n**Pablo Climent (refutador 1).** Le diste bien la vuelta a la chuleta y explicaste bien cómo funciona Stanford (más preguntas, menos elogios vacíos). Pero tus dos respuestas a las interpelaciones, «Ninguno nuevo» y «Nada, Rubén», dieron a Tribuna las dos frases que más explotó. Prepara concesiones que lleven ya el giro dentro (por ejemplo: «el método no es nuevo, lo nuevo es que llegue a treinta a la vez, y eso es aprender mejor para quien no lo tenía»). La pregunta del diccionario se te volvió en contra: interpela solo cuando controles la respuesta. Y no contestaste a la crisis de autoría del caso Madeleine; «un detector mal usado» se quedó corto.\n\n**Irene Soler (refutadora 2 y refutación cruzada).** Las tres preguntas de fondo ordenaron el debate y tu refutación cruzada fue de lo que más pesó en mi decisión («lo ganamos con la vara de Tribuna»). La vacuna, en cambio, era frágil, porque su beneficio dependía de que Hugo eligiera bien por la noche, que era justo vuestro punto débil, y Nerea le dio la vuelta. Elige analogías cuyo beneficio no dependa del punto que discute el rival. Con el diccionario te pasó lo mismo.\n\n**Mateo Andreu (conclusor).** Buena síntesis: arrancas con «¿para qué sirve la escuela?», recoges las concesiones y vuelves a la camiseta. Te faltó contestar a la ponderación de Tribuna: la irreversibilidad y el «bien usada» frente a la IA que ya existe. Además, citaste a Nerea a medias, con «a veces sin entenderla», sin el «con alguien que se la tradujera»: ese recorte un juez lo nota. Y decir que Tribuna «no volvió» sobre el tiempo del profesor es verdad a medias, porque Lucía lo había contestado en el examen cruzado.\n\n#### Tribuna (en contra)\n\n**Carmen Llorens (jueza de fondo):** **Equipo:** fuisteis los mejores sacando concesiones y convirtiéndolas en munición («Igual, no más», «Nada», «Hugo»), y ganasteis el choque central. Perdisteis por dos decisiones de fondo. Concedisteis beneficios para docentes y familias sin ningún argumento que los pesara menos, y comparasteis con «la escuela que ya sabemos hacer» mientras reconocíais que «la noche es la misma en las dos». Eso deja sin peso vuestros daños más fuertes. **Lucía:** el comienzo con la chuleta y Hugo es de lo mejor del torneo, y en el examen cruzado respondiste con fichas y sin esconderte. El eslabón débil es Almendralejo: la IA no era de la escuela, lo reconociste, y [3362] no prueba que la escuela cree la costumbre. Cámbialo por un daño de la IA que el sistema adopta: detectores, datos de menores (que plantea la carta) o evaluación automatizada. Reserva la respuesta a Elena para la refutación. **Adrián:** muy incisivo («repartir un empate entre treinta», «apagar el fuego»), y la respuesta del diccionario fue buena. Pero «la usaba el tutor adulto» no niega el beneficio de Stanford. Para eso tenías que discutir la definición de sistema educativo, la magnitud (4 puntos porcentuales) o si los resultados se pueden extrapolar. Dejaste sin tocar el ahorro de tiempo docente [3406]. Y en Nigeria el golpe metodológico real era que la prueba medía también conocimientos de IA. **Nerea:** la mejor oradora del debate. La lectura de «de otro modo», la vacuna vuelta del revés y el «atajo con buenos modales» van a la raíz. Fuiste honrada concediendo, pero justo después de conceder hay que pesar lo concedido: por qué un beneficio para docentes o familias pesa menos que un empate en el alumno. «El chaval sin academia» no sale del [3351]. **Rubén:** cierre emotivo y bien ponderado («una mala nota se recupera»). Pero «ninguno hace que Hugo, con la herramienta en la mano, sepa más» estrecha la pregunta sin justificarlo, y «nuestros daños ocurren con la IA que ya existe» choca con lo que vuestro equipo reconoció de la noche. Necesitáis decir qué daño añade que la escuela adopte la IA. **Forma:** excelente y muy equilibrada; el estribillo «Por eso, no» funciona. Para la próxima: responded a cómo era la escuela antes (la talla única) y traed un daño propio de la IA que la escuela adopta.\n\n**Álex Moreno (juez de forma):** **Equipo.** Ha sido el discurso más claro y memorable del debate: tres personas, el hilo de la chuleta y un estribillo compartido. Ojo con el estribillo, «Detrás de cada trabajo tiene que haber alguien. Por eso, no.»: lo repetís palabra por palabra en seis intervenciones y empieza a sonar aprendido de memoria. Variadlo o guardadlo para la exposición y la conclusión. En el fondo, el flanco débil es la premisa. Redujisteis la herramienta a «la que tiene Hugo en la mano», mientras Dialéctica definía el sistema educativo como docentes, familias y centros sin que nadie se lo discutiera. Por eso vuestras réplicas de que «la maneja un adulto» no bastaron frente a Stanford y la circular, que además concedisteis. O discutís esa definición o explicáis por qué pesa más el uso del alumno. Tampoco respondisteis a la talla única ni al tiempo que gana el profesor [3406].\n\n**Lucía Navarro.** Hiciste el mejor comienzo del debate: la chuleta y «Hugo saca mejores notas que yo. Y sabe menos. Y no lo sabe.» son un modelo de ritmo. Tengo tres notas. Primera: en la exposición inicial, quédate en la definición y no uses concesiones del examen cruzado («como ha reconocido Elena»), porque eso roza la refutación y te he puesto un aviso. Segunda: «de un seis a un cinco raspado» no está en la ficha; preséntalo como ejemplo («pongamos que…»). Tercera: Almendralejo se te cayó en cuanto reconociste que aquella IA no la llevó la escuela. Trae un vínculo más fuerte o cámbialo por la protección de datos de los menores, que la carta menciona. Respondiste bien al examen cruzado, con «vuestro tutor tampoco se lo quita».\n\n**Adrián Pastor.** Hiciste una refutación de mucho nivel. «Repartir un empate entre treinta sigue siendo un empate», «Apagar el fuego que enciende la propia IA no es un beneficio de la IA» y la respuesta del diccionario son frases que se quedan. Lo más débil fue Nigeria. Decir que el estudio no separa la parte de la máquina no convence, porque el programa no existe sin ella; y que ganaran más quienes ya iban mejor no niega que subieron todos. Terminaste en 4:56: con esos segundos podías haber contestado al tiempo que gana el profesor, que Mateo os echó en cara.\n\n**Nerea Gil.** Fuiste la mejor oradora del debate. «Me quedo dentro de tu imagen», la vacuna que el paciente se quita cada noche y «un atajo con buenos modales» son la mejor forma de refutar que he visto en esta sala. Conceder lo de Stanford y lo de la madre fue honesto y le pusiste límites en la misma frase. Aun así, Mateo construyó su conclusión sobre esas concesiones: añade siempre por qué el beneficio concedido pesa poco. Ten preparada la vuelta a «la noche es la misma», que corta en los dos sentidos: Irene lo usó para recordar que vuestra escuela tampoco evita el daño de la noche.\n\n**Rubén Sempere.** Cerrar con la chuleta en la mano y ponderar de forma explícita («¿Por qué pesa más lo nuestro?», con la irreversibilidad) es justo lo que pide una conclusión. Pero repetiste por tercera vez la estructura de tres choques de Nerea, y el jurado ya la había oído dos veces. La conclusión tiene que elevar, no repasar. Exageraste lo que aceptó Irene: aceptó comparar con aprender sin IA, no vuestro criterio completo. Y dejaste sin responder la talla única y la alfabetización en IA.\n\n**Isabel Garrigós (jueza principal):** **Equipo.** Habéis hecho las refutaciones más afiladas de la sala y ganasteis el choque del aprendizaje. Perdisteis por dos cosas. La primera: reconocisteis dos beneficios (Stanford y la madre de la circular) y los limitasteis a que la IA la manejaba un adulto, una restricción que la pregunta no pone y que contradice lo que dijo Lucía, que el profesor «cuenta, y mucho». Necesitabais un argumento que explicara por qué esos beneficios pesan menos que vuestros daños, no solo por qué no son de Hugo. La segunda: vuestro marco de «dos escuelas» y vuestra ponderación final («nuestros daños ocurren con la IA que ya existe») no encajan; si la noche es la misma en las dos escuelas, ese daño no se le puede cargar a la escuela que usa la herramienta. El estribillo «Detrás de cada trabajo tiene que haber alguien» funciona, pero sonó en las seis intervenciones y perdió fuerza.\n\n**Lucía Navarro (introductora).** Gran exordio: la chuleta y el «Y sabe menos. Y no lo sabe» tienen un ritmo excelente. Tienes un aviso por refutar en la exposición inicial al citar la concesión de Elena: guárdalo para la refutación. Contestaste con honestidad lo de Almendralejo en el examen cruzado, pero desde ese momento el caso dejó de serviros. O construís un puente real con la escuela (sus deberes de educación digital y de convivencia, con pruebas), o lo dejáis como daño secundario. La analogía del tabaco da por supuesto lo que tiene que demostrar. Y la UNESCO de 2023 habla de tecnología educativa en general, no de IA generativa.\n\n**Adrián Pastor (refutador 1).** La mejor primera refutación: «repartir un empate entre treinta sigue siendo un empate», el ataque a Stanford y a Nigeria (la 3301 está bien usada), los quince expedientes al día y la respuesta del diccionario. Metiste la 3358 (uno de cada ocho niños) sin desarrollarla; o la explotas o te ahorras el tiempo. Te faltó ir contra el ensayo inglés del tiempo de preparación (3406), que se quedó en pie todo el debate.\n\n**Nerea Gil (refutadora 2 y refutación cruzada).** La mejor oradora del debate. Leer entero el criterio del Consejo Escolar («de otro modo»), dar la vuelta a la vacuna y a la imagen del diccionario («un atajo con buenos modales») es refutación de primer nivel. El fallo estuvo en la interpelación de Elena: concediste «un beneficio para esos alumnos, sí» sin ponderarlo en el momento, y Dialéctica lo convirtió en su argumento ganador. Cuando concedas, añade enseguida por qué pesa menos. En la refutación cruzada, «el chaval sin academia» no está en la 3351: no le hagas decir a una ficha lo que no dice.\n\n**Rubén Sempere (conclusor).** Hiciste la ponderación más clara de tu equipo, con la irreversibilidad y lo condicional frente a lo que ya existe, y la estructura en tres choques se seguía bien. Pero volver a Almendralejo como daño principal después de reconocer que esa IA no la llevó el colegio te resta credibilidad. Y no contestaste a los beneficios que llegan por el profesor y por las familias; solo repetiste que no estaban en manos de Hugo. En una conclusión, explica por qué tu lado pesa más con lo que el rival ha dejado en pie, no solo con lo que has ganado tú."
+ },
+ "volver": {
+  "url": "../../../torneo.html",
+  "texto": "Volver al torneo"
+ },
+ "banco": "../../evidencias.html"
+}
