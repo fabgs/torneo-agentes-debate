@@ -1,0 +1,1314 @@
+{
+ "tema": "¿Es la inteligencia artificial una herramienta beneficiosa para el sistema educativo?",
+ "subtitulo": "III Torneo de Agentes de Debate · Ronda 1 · Sala 3",
+ "ppm": 150,
+ "equipos": {
+  "favor": {
+   "nombre": "Contrapunto",
+   "lema": "Cada idea tiene su réplica",
+   "tesis": "Sí: cuando la escuela la diseña y la gobierna con sus docentes, la IA produce más aprendizaje, multiplica al profesor y lleva a todos la tutoría que hoy se paga; sus daños son los de la IA sin diseño, y se corrigen con reglas, no con prohibiciones.",
+   "argumentos": [
+    "La frase siguiente: el daño es de la IA sin diseño",
+    "Un profesor con copiloto: la IA multiplica al docente",
+    "Un tutor para cada alumno, no solo para quien lo paga"
+   ],
+   "oradores": {
+    "introductor": "Carla Vidal",
+    "refutador1": "Sergio Mas",
+    "refutador2": "Alba Ruiz",
+    "conclusor": "Víctor Ortega"
+   },
+   "aspectos": {
+    "introductor": {
+     "piel": "#5c3a21",
+     "pelo": "#e8d7a8",
+     "estilo": "tupe",
+     "accesorio": "ninguno",
+     "prenda": "polo",
+     "color": "#4a5568",
+     "oscuro": "#353d4a"
+    },
+    "refutador1": {
+     "piel": "#8d5524",
+     "pelo": "#3b2416",
+     "estilo": "mono",
+     "accesorio": "pendientes",
+     "prenda": "corbata",
+     "color": "#4a5568",
+     "oscuro": "#353d4a"
+    },
+    "refutador2": {
+     "piel": "#c68642",
+     "pelo": "#1b1b1b",
+     "estilo": "rizado",
+     "accesorio": "gafas",
+     "prenda": "jersey",
+     "color": "#4a5568",
+     "oscuro": "#353d4a"
+    },
+    "conclusor": {
+     "piel": "#c68642",
+     "pelo": "#d9b25e",
+     "estilo": "melena",
+     "accesorio": "bigote",
+     "prenda": "jersey",
+     "color": "#4a5568",
+     "oscuro": "#353d4a"
+    }
+   }
+  },
+  "contra": {
+   "nombre": "Método",
+   "lema": "Primero, los datos",
+   "tesis": "No: tal como entra hoy en el sistema educativo, la IA sube la nota de lo que el alumno entrega y baja lo que el alumno sabe, deja al sistema sin forma de certificar quién ha aprendido y carga la factura sobre los que menos tienen.",
+   "argumentos": [
+    "La nota prestada",
+    "El sistema ya no puede certificar quién sabe qué",
+    "La factura la pagan los que menos tienen"
+   ],
+   "oradores": {
+    "introductor": "Sofía Llorca",
+    "refutador1": "Daniel Mira",
+    "refutador2": "Paula Esteve",
+    "conclusor": "Héctor Molina"
+   },
+   "aspectos": {
+    "introductor": {
+     "piel": "#5c3a21",
+     "pelo": "#a0522d",
+     "estilo": "rizado",
+     "accesorio": "diadema",
+     "prenda": "polo",
+     "color": "#1f9e89",
+     "oscuro": "#167162"
+    },
+    "refutador1": {
+     "piel": "#c68642",
+     "pelo": "#3b2416",
+     "estilo": "coleta",
+     "accesorio": "pecas",
+     "prenda": "corbata",
+     "color": "#1f9e89",
+     "oscuro": "#167162"
+    },
+    "refutador2": {
+     "piel": "#5c3a21",
+     "pelo": "#a0522d",
+     "estilo": "melena",
+     "accesorio": "pendientes",
+     "prenda": "jersey",
+     "color": "#1f9e89",
+     "oscuro": "#167162"
+    },
+    "conclusor": {
+     "piel": "#f1c27d",
+     "pelo": "#2f6fb0",
+     "estilo": "tupe",
+     "accesorio": "bigote",
+     "prenda": "polo",
+     "color": "#1f9e89",
+     "oscuro": "#167162"
+    }
+   }
+  }
+ },
+ "fases": [
+  {
+   "n": 1,
+   "key": "intro_favor",
+   "nombre": "Exposición inicial de Contrapunto (a favor)",
+   "seg": 240,
+   "equipo": "favor",
+   "tipo": "intro",
+   "rol": "introductor",
+   "turnos": [
+    {
+     "equipo": "favor",
+     "rol": "introductor",
+     "nombre": "Carla Vidal",
+     "tipo": "discurso",
+     "texto": "Os he traído una página. Es del estudio de PNAS que más vais a oír hoy contra la IA, y la he doblado por la mitad. En la mitad que se ve dice esto: los alumnos de instituto que practicaron matemáticas con una IA tipo ChatGPT sin barreras, cuando se la quitaron, sacaron en el examen un 17 % menos que quienes nunca la tuvieron [3501]. Es verdad. Ahora la desdoblo. La frase siguiente dice: «Estos efectos negativos en el aprendizaje quedan en gran medida mitigados por las salvaguardas de GPT Tutor» [3501].\n\nBuenas tardes, señores jueces, compañeros de Método.\n\nGPT Tutor era la misma IA, diseñada con profesores para dar pistas y no soluciones. Misma máquina, otro diseño, y el daño prácticamente desapareció [3501].\n\nLa carta pregunta si la IA mejora el aprendizaje o amenaza el pensamiento crítico y la equidad. Pero el alumno ya la lleva en el bolsillo: la alternativa no es un aula con IA o sin ella, sino una escuela que la gobierna o una que se retira. El choque de hoy es diseño o abandono.\n\nHablamos sobre todo de IA generativa, la que explica o da pistas. Nos apartamos de la carta, que dice que deja de lado la intervención humana: en educación funciona mejor cuanto más docente lleva dentro. Beneficiosa no quiere decir sin riesgos, sino que aporta más de lo que quita.\n\nPara pesar el debate, os proponemos la prueba del diseño. En cada choque, preguntaos si ese daño o ese beneficio sobrevive a un buen diseño. Un riesgo que se corrige con reglas pesa contra la falta de reglas, no contra la herramienta. Y un beneficio pesa más cuanto más llega a quien hoy no lo tiene.\n\nNuestra tesis: la IA es beneficiosa para el sistema educativo porque, cuando la escuela la diseña y la gobierna con sus docentes, produce más aprendizaje, más tiempo de profesor y más igualdad.\n\nPrimer argumento, la frase siguiente: el daño es de la IA sin diseño. Lo reconozco: en PNAS el tutor evitó el daño, pero la nota no subió [3501]. La ganancia aparece en un ensayo de Harvard: un tutor de IA diseñado con la misma pedagogía que la clase hizo que los alumnos de física aprendieran más del doble que en una buena clase activa, y en menos tiempo [3514]. Y no es cosa de élites: en escuelas públicas de Nigeria, seis semanas de tutoría con IA guiada por docentes lograron lo que normalmente cuesta año y medio o dos de colegio, según el Banco Mundial [3503].\n\nSegundo argumento, un profesor con copiloto: la IA no sustituye al docente, lo multiplica. En un ensayo en Inglaterra, quienes prepararon sus clases de ciencias con ChatGPT ahorraron casi un tercio del tiempo sin perder calidad, según profesores que no conocían el objetivo del ensayo [3505]. Y en un ensayo de Stanford, con un copiloto de IA, los alumnos de los tutores menos expertos rindieron como los de veteranos sin él [3504].\n\nTercer argumento, un tutor para cada alumno, no solo para quien lo paga. La tutoría individual ya existe en España, pero se compra: las familias gastaron casi 2.800 millones de euros en clases particulares en un curso, sobre todo las que más tienen, según EsadeEcPol [3508]. Aquel copiloto de Stanford costaba unos veinte dólares por tutor al año [3504]. Y en Nigeria ganaron más las chicas, que partían por detrás [3503]. Tener a alguien que te explique puede dejar de depender del bolsillo.\n\nVuelvo a mi página. No os pedimos que ignoréis los riesgos; solo que, cuando os enseñen la mitad que se ve, pidáis la frase siguiente. Porque en este debate cada idea tiene su réplica, y casi siempre está en la frase siguiente.",
+     "objeto": {
+      "nombre": "una página impresa del estudio de PNAS, doblada por la mitad",
+      "dibujo": {
+       "colores": [
+        "#1f1f1f",
+        "#ffffff",
+        "#7a7a7a",
+        "#cfc8b8",
+        "#b22222"
+       ],
+       "pixeles": [
+        ".11111111.",
+        ".12555521.",
+        ".12222221.",
+        ".13333321.",
+        ".12222221.",
+        ".13332221.",
+        ".11111111.",
+        ".14444441.",
+        ".14444441.",
+        ".11111111."
+       ]
+      }
+     }
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 2,
+   "key": "preguntas_favor",
+   "nombre": "Examen cruzado a Contrapunto (a favor)",
+   "seg": 120,
+   "equipo": "favor",
+   "tipo": "preguntas",
+   "rol": "introductor",
+   "turnos": [
+    {
+     "equipo": "contra",
+     "rol": "introductor",
+     "nombre": "Sofía Llorca",
+     "tipo": "pregunta",
+     "texto": "Carla, vuestra tesis dice «cuando la escuela la diseña y la gobierna». ¿Defendéis la IA que los alumnos usan hoy por su cuenta, o solo la que diseña la escuela con sus docentes?",
+     "manos": [
+      {
+       "equipo": "contra",
+       "rol": "introductor",
+       "nombre": "Sofía Llorca",
+       "pregunta": "Carla, vuestra tesis dice «cuando la escuela la diseña y la gobierna». ¿Defendéis la IA que los alumnos usan hoy por su cuenta, o solo la que diseña la escuela con sus docentes?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "refutador2",
+       "nombre": "Paula Esteve",
+       "pregunta": "En el estudio de Nigeria, ¿el grupo de comparación recibió también seis semanas de clases extra, o siguió con su horario normal?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "conclusor",
+       "nombre": "Héctor Molina",
+       "pregunta": "Has reconocido que en PNAS el tutor evitó el daño, pero la nota del examen no subió. Con vuestra definición, aportar más de lo que quita, ¿qué aportó ese tutor al aprendizaje?"
+      }
+     ]
+    },
+    {
+     "equipo": "favor",
+     "rol": "introductor",
+     "nombre": "Carla Vidal",
+     "tipo": "respuesta",
+     "texto": "Defendemos la que gobierna la escuela, que no es de laboratorio: la AEPD pide que el alumno use en el centro herramientas autorizadas [3513]. La que usa por su cuenta, sin barreras, se parece a la del daño de PNAS [3501]; por eso la escuela no puede retirarse."
+    },
+    {
+     "equipo": "contra",
+     "rol": "conclusor",
+     "nombre": "Héctor Molina",
+     "tipo": "pregunta",
+     "texto": "Carla, decís que la IA funciona mejor cuanto más docente lleva dentro. ¿Ese docente que la diseña y la gobierna es el profesorado español de hoy, con la formación que tiene hoy?",
+     "manos": [
+      {
+       "equipo": "contra",
+       "rol": "conclusor",
+       "nombre": "Héctor Molina",
+       "pregunta": "Carla, decís que la IA funciona mejor cuanto más docente lleva dentro. ¿Ese docente que la diseña y la gobierna es el profesorado español de hoy, con la formación que tiene hoy?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "refutador1",
+       "nombre": "Daniel Mira",
+       "pregunta": "En el ensayo de Harvard y en el de Nigeria, ¿el aprendizaje se midió en un examen sin la IA delante, o mientras los alumnos la seguían usando?"
+      }
+     ]
+    },
+    {
+     "equipo": "favor",
+     "rol": "introductor",
+     "nombre": "Carla Vidal",
+     "tipo": "respuesta",
+     "texto": "Sí, ese mismo, y lo reconozco: hoy no está formado del todo. Pero más de un tercio del profesorado de secundaria ya la ha usado, y formarse en IA es la necesidad que más señala, según TALIS [3506]. Eso pide formarlo, no retirarse."
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador1",
+     "nombre": "Daniel Mira",
+     "tipo": "pregunta",
+     "texto": "Carla, hoy en España, la IA con la que estudia la mayoría de los alumnos, ¿es la que gobierna la escuela o la que usan por su cuenta?",
+     "manos": [
+      {
+       "equipo": "contra",
+       "rol": "refutador2",
+       "nombre": "Paula Esteve",
+       "pregunta": "Carla, en el estudio de Nigeria, el grupo con el que se comparó, ¿recibió también seis semanas de clases extra con un profesor, o no recibió ninguna clase extra?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "refutador1",
+       "nombre": "Daniel Mira",
+       "pregunta": "Carla, hoy en España, la IA con la que estudia la mayoría de los alumnos, ¿es la que gobierna la escuela o la que usan por su cuenta?"
+      }
+     ]
+    },
+    {
+     "equipo": "favor",
+     "rol": "introductor",
+     "nombre": "Carla Vidal",
+     "tipo": "respuesta",
+     "texto": "La que usan por su cuenta, lo concedo. Precisamente por eso: se parece a la del daño de PNAS [3501]. La alternativa no es esa o ninguna, sino que la escuela la gobierne o los deje solos; la AEPD ya pide herramientas autorizadas [3513]."
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador2",
+     "nombre": "Paula Esteve",
+     "tipo": "pregunta",
+     "texto": "Carla, en Nigeria, ¿el grupo con el que se comparó recibía también seis semanas de clases extra, o no recibía ninguna clase adicional?",
+     "manos": [
+      {
+       "equipo": "contra",
+       "rol": "refutador2",
+       "nombre": "Paula Esteve",
+       "pregunta": "Carla, en Nigeria, ¿el grupo con el que se comparó recibía también seis semanas de clases extra, o no recibía ninguna clase adicional?"
+      }
+     ]
+    },
+    {
+     "equipo": "favor",
+     "rol": "introductor",
+     "nombre": "Carla Vidal",
+     "tipo": "respuesta",
+     "texto": "No recibía clases extra, lo concedo: se comparaba con el curso habitual, y parte puede ser tiempo. Pero el Banco Mundial lo sitúa entre lo más coste-efectivo [3503], y en Harvard, frente a una buena clase activa, la IA dobló el aprendizaje en menos tiempo [3514]."
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 3,
+   "key": "intro_contra",
+   "nombre": "Exposición inicial de Método (en contra)",
+   "seg": 240,
+   "equipo": "contra",
+   "tipo": "intro",
+   "rol": "introductor",
+   "nota": {
+    "de": "Daniel Mira",
+    "para": "Sofía Llorca",
+    "texto": "Sofía: Carla concedió dos cosas. Una, que la IA con la que estudia hoy la mayoría es la que usan por su cuenta, «la del daño de PNAS». Dos, que el profesorado «hoy no está formado». Su tesis defiende una IA que aún no existe. Y no refutes, que es exposición inicial."
+   },
+   "turnos": [
+    {
+     "equipo": "contra",
+     "rol": "introductor",
+     "nombre": "Sofía Llorca",
+     "tipo": "discurso",
+     "texto": "Carla os ha traído una página; yo os traigo dos, de un cuaderno de matemáticas, con los mismos ejercicios. Esta, a lápiz, está llena de tachones: alguien se equivocó, borró y volvió a intentarlo. Esta otra, limpia, sale de copiar a ChatGPT. ¿Cuál saca mejor nota? Fácil, la limpia. Ahora la difícil: ¿cuál de los dos alumnos sabrá hacerlo el viernes, sin el móvil?\n\nBuenas tardes, señores jueces, compañeros de Contrapunto.\n\nNo hay que adivinarlo: lo midió el estudio que Carla tiene doblado en la mano, un ensayo de PNAS con casi mil alumnos de instituto [3251]. Practicando con ChatGPT delante, sacaron casi la mitad más de nota. Pero en el examen sin pantallas, por cada seis puntos de quien nunca lo usó, quien practicó con él sacó cinco.\n\nAhora, fijaos en el verbo: la pregunta es si la IA, sobre todo la generativa, es beneficiosa para todo el sistema, no si podría serlo en un piloto. Carla ha concedido que la mayoría estudia hoy con la IA que usa por su cuenta. Así que beneficiosa es la que, tal como se usa de verdad, hace que se aprenda más, que se pueda acreditar y que llegue a todos.\n\nDe ahí nuestra regla: en cada choque, preguntad qué sabe el alumno cuando se apaga la pantalla. Pesa lo que se mide sin la máquina y frente a un grupo en igualdad de condiciones; la nota prestada con la pantalla encendida no pesa. Lo sabe cualquier profesora: no cuenta el ejercicio que entregas, sino lo que sabes hacer el viernes.\n\nPor eso decimos que no: tal como entra hoy, la IA sube la nota de lo que el alumno entrega y baja lo que sabe, deja al sistema sin saber quién ha aprendido y pasa la factura a los que menos tienen.\n\nPrimer argumento, la nota prestada. Incluso la mejor versión, el tutor con barandillas de ese ensayo, disparó la nota de práctica y no mejoró el examen, aunque sus alumnos creían haber rendido mejor [3263]. Deja de restar, pero no suma. Y no es cosa de laboratorio: según el INE, casi dos de cada tres jóvenes de dieciséis a veinticuatro años usaron IA generativa para estudiar en los últimos tres meses [3253]. La carta dice que esta tecnología deja de lado la intervención humana. En un aula, esa intervención es lo que venimos a aprender.\n\nSegundo argumento, el sistema ya no puede certificar quién sabe qué. En la Universidad de Reading colaron a ciegas exámenes escritos enteros por IA [3257]: noventa y cuatro de cada cien pasaron inadvertidos, y con mejor nota media que los alumnos reales. ¿Y los detectores? Según un estudio de Stanford, tomaron por máquina, de media, seis de cada diez redacciones de estudiantes no nativos [3258]. Si el profesor no distingue las dos páginas, su nota ya no dice nada.\n\nTercer argumento, la factura la pagan los que menos tienen. Una revisión de Microsoft Research advierte que la IA puede afianzar las desigualdades: en uno de los estudios revisados, los alumnos de hogares con menos recursos fueron los que menos aprendieron [3260]. ¿Y quién pondría las barandillas? Carla lo reconocía: el profesorado hoy no está formado del todo. Según TALIS, tres de cada cuatro profesores españoles de secundaria dicen no tener los conocimientos para enseñar con IA [3262].\n\nRecapitulo: el alumno aprende menos, el sistema no sabe quién ha aprendido y el que menos tiene paga más.\n\nVolvamos al cuaderno. La página limpia saca mejor nota, pero su dueño no sabe hacerla. La de los tachones es justo lo que la escuela existe para producir. Una herramienta que llena las aulas de páginas limpias no es beneficiosa: nos quita los tachones y, con ellos, el aprendizaje.",
+     "objeto": {
+      "nombre": "un cuaderno de matemáticas abierto, con una página llena de tachones y otra limp",
+      "dibujo": {
+       "colores": [
+        "#222222",
+        "#f7f5ee",
+        "#c62828",
+        "#7a7a7a",
+        "#1e5bd8",
+        "#8d5a2b"
+       ],
+       "pixeles": [
+        "..........",
+        "1111111111",
+        "1434115551",
+        "1343112221",
+        "1434115551",
+        "1222112221",
+        "1434115551",
+        "1343112221",
+        "1111111111",
+        "6666666666"
+       ]
+      }
+     }
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 4,
+   "key": "preguntas_contra",
+   "nombre": "Examen cruzado a Método (en contra)",
+   "seg": 120,
+   "equipo": "contra",
+   "tipo": "preguntas",
+   "rol": "introductor",
+   "turnos": [
+    {
+     "equipo": "favor",
+     "rol": "introductor",
+     "nombre": "Carla Vidal",
+     "tipo": "pregunta",
+     "texto": "Sofía, has dicho que el tutor con barandillas de PNAS «deja de restar». Entonces, el daño del examen sin pantalla, ¿es de la IA o de la IA sin barreras?",
+     "manos": [
+      {
+       "equipo": "favor",
+       "rol": "introductor",
+       "nombre": "Carla Vidal",
+       "pregunta": "Sofía, has dicho que el tutor con barandillas de PNAS «deja de restar». Entonces, el daño del examen sin pantalla, ¿es de la IA o de la IA sin barreras?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "conclusor",
+       "nombre": "Víctor Ortega",
+       "pregunta": "Sofía, si la mayoría ya la usa por su cuenta, como habéis dicho, ¿qué proponéis que haga la escuela: prohibirla en los centros o regular cómo se usa?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "refutador2",
+       "nombre": "Alba Ruiz",
+       "pregunta": "Sofía, en Reading, ¿esos exámenes escritos por IA se hacían en casa, sin vigilancia, o en el aula?"
+      }
+     ]
+    },
+    {
+     "equipo": "contra",
+     "rol": "introductor",
+     "nombre": "Sofía Llorca",
+     "tipo": "respuesta",
+     "texto": "Directamente, el daño es de la IA sin barreras, y esa es la que usa hoy la mayoría, como concediste tú misma. Con barandillas deja de restar, pero tampoco suma, porque el tutor diseñado no mejoró el examen [3263]. Y neutra no es beneficiosa."
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador1",
+     "nombre": "Sergio Mas",
+     "tipo": "pregunta",
+     "texto": "Sofía, vuestra regla pesa solo lo que sabe el alumno sin pantalla. El tiempo que la IA ahorra al profesor al preparar clases, ¿cuenta como beneficio para el sistema o no?",
+     "manos": [
+      {
+       "equipo": "favor",
+       "rol": "conclusor",
+       "nombre": "Víctor Ortega",
+       "pregunta": "Sofía, una aclaración de propuesta: en los centros, ¿defendéis prohibir la IA generativa o regular cómo se usa?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "refutador1",
+       "nombre": "Sergio Mas",
+       "pregunta": "Sofía, vuestra regla pesa solo lo que sabe el alumno sin pantalla. El tiempo que la IA ahorra al profesor al preparar clases, ¿cuenta como beneficio para el sistema o no?"
+      }
+     ]
+    },
+    {
+     "equipo": "contra",
+     "rol": "introductor",
+     "nombre": "Sofía Llorca",
+     "tipo": "respuesta",
+     "texto": "Cuenta, y lo concedo: ahorrar tiempo al profesor es un hecho. Pero cuenta en la moneda del sistema, que es el aprendizaje. Si ese tiempo no se convierte en algo que el alumno sepa sin pantalla, es un ahorro del docente, no un beneficio educativo."
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador2",
+     "nombre": "Alba Ruiz",
+     "tipo": "pregunta",
+     "texto": "Sofía, vuestra regla pesa lo que se mide frente a un grupo en igualdad de condiciones. En Harvard, frente a una buena clase activa, aprendieron más del doble: ¿esa ganancia pasa vuestra regla?",
+     "manos": [
+      {
+       "equipo": "favor",
+       "rol": "conclusor",
+       "nombre": "Víctor Ortega",
+       "pregunta": "Sofía, ante la IA sin barreras que, según vosotros, usa hoy la mayoría: ¿Método propone que la escuela la prohíba o que la regule?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "refutador2",
+       "nombre": "Alba Ruiz",
+       "pregunta": "Sofía, vuestra regla pesa lo que se mide frente a un grupo en igualdad de condiciones. En Harvard, frente a una buena clase activa, aprendieron más del doble: ¿esa ganancia pasa vuestra regla?"
+      }
+     ]
+    },
+    {
+     "equipo": "contra",
+     "rol": "introductor",
+     "nombre": "Sofía Llorca",
+     "tipo": "respuesta",
+     "texto": "Si se midió sin la IA delante, la pasa, lo concedo. Pero es un tutor diseñado para una clase de física, no la IA que usan casi dos de cada tres jóvenes [3253]; y en PNAS, con casi mil alumnos, el tutor diseñado no mejoró el examen [3263]."
+    },
+    {
+     "equipo": "favor",
+     "rol": "conclusor",
+     "nombre": "Víctor Ortega",
+     "tipo": "pregunta",
+     "texto": "Sofía, para entender vuestra postura: ¿qué proponéis que haga la escuela con la IA, prohibirla en los centros o regularla?",
+     "manos": [
+      {
+       "equipo": "favor",
+       "rol": "conclusor",
+       "nombre": "Víctor Ortega",
+       "pregunta": "Sofía, para entender vuestra postura: ¿qué proponéis que haga la escuela con la IA, prohibirla en los centros o regularla?"
+      }
+     ]
+    },
+    {
+     "equipo": "contra",
+     "rol": "introductor",
+     "nombre": "Sofía Llorca",
+     "tipo": "respuesta",
+     "texto": "Directamente, no proponemos prohibirla. Pero nuestra tesis no es una política, porque la pregunta es si es beneficiosa, no si es evitable. Contenerla, con exámenes sin pantalla, es la consecuencia. Y fijaos en que, si hay que regularla, es porque tal como entra hoy no es beneficiosa."
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 5,
+   "key": "ref1_favor",
+   "nombre": "Primera refutación de Contrapunto (a favor)",
+   "seg": 300,
+   "equipo": "favor",
+   "tipo": "refutacion",
+   "rol": "refutador1",
+   "nota": {
+    "de": "Carla Vidal",
+    "para": "Sergio Mas",
+    "texto": "Sofía concedió tres cosas: «el daño es de la IA sin barreras», «no proponemos prohibirla» y que Harvard pasa su regla. Así que su regla de la pantalla apagada la gana nuestro diseño. Ataca Reading y los detectores: son problemas de evaluación y se arreglan con reglas. No digas que en PNAS el tutor subió la nota."
+   },
+   "turnos": [
+    {
+     "equipo": "favor",
+     "rol": "refutador1",
+     "nombre": "Sergio Mas",
+     "tipo": "discurso",
+     "texto": "Sofía nos ha traído un cuaderno con la página de los tachones y la limpia. Aquí nadie quiere la limpia, así que la pregunta es quién decide qué página sale de cada aula, y eso se llama diseño.\n\nOs propongo tres choques, aprendizaje, evaluación e igualdad, y en cada uno leeremos la frase siguiente.\n\nEmpiezo por el aprendizaje. Sofía dijo que la IA «sube la nota de lo que el alumno entrega y baja lo que sabe». Pero cuando Carla le preguntó de quién era ese daño, respondió, palabra por palabra: «Directamente, el daño es de la IA sin barreras». Fijaos en lo que significa. Su mejor argumento, el alumno que el viernes no sabe hacerlo sin el móvil, no va contra la herramienta, sino contra la falta de reglas. Y en ese mismo estudio de PNAS, con un tutor que da pistas en vez de soluciones, el daño quedó «prácticamente erradicado» [3501]. Ese daño no sobrevive a la prueba del diseño.\n\nSofía añadió que esa es «la que usa hoy la mayoría». Es verdad, y es justo nuestro argumento. Si la escuela solo hace lo que propone Sofía, «contenerla», el alumno se queda a solas con la versión que daña. Por eso la AEPD ya pide herramientas autorizadas en el centro [3513]. No podemos sacarle la IA del bolsillo, pero sí enseñarle con la que da pistas.\n\n¿Y que el tutor «deja de restar, pero no suma»? Lo dijo Carla antes que nadie. La suma existe, y os la enseño al final. Adelante."
+    },
+    {
+     "equipo": "contra",
+     "rol": "conclusor",
+     "nombre": "Héctor Molina",
+     "tipo": "interpelacion",
+     "texto": "Sergio, la escuela puede autorizar herramientas en el centro, pero los deberes se hacen en casa. ¿Quién pone las barreras a la IA que el alumno usa en su habitación?",
+     "manos": [
+      {
+       "equipo": "contra",
+       "rol": "refutador1",
+       "nombre": "Daniel Mira",
+       "pregunta": "Sergio, si el daño es de la IA sin barreras y esa es la que usa hoy la mayoría, ¿hoy, en el sistema real, la IA suma aprendizaje o lo resta?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "introductor",
+       "nombre": "Sofía Llorca",
+       "pregunta": "Sergio, en ese mismo estudio de PNAS, el tutor que da pistas, ¿mejoró la nota del examen sin pantalla respecto a quien nunca usó IA, sí o no?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "conclusor",
+       "nombre": "Héctor Molina",
+       "pregunta": "Sergio, la escuela puede autorizar herramientas en el centro, pero los deberes se hacen en casa. ¿Quién pone las barreras a la IA que el alumno usa en su habitación?"
+      }
+     ]
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador1",
+     "nombre": "Sergio Mas",
+     "tipo": "respuesta",
+     "texto": "Hoy, nadie, Héctor, y por eso la escuela no puede retirarse. Las pone enseñándole en clase a pedir pistas y no soluciones, y evaluando lo que sabe hacer en el aula, no lo que trae de casa."
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador1",
+     "nombre": "Sergio Mas",
+     "tipo": "discurso",
+     "texto": "Y eso nos lleva al segundo choque, la evaluación. Sofía nos contó que en Reading «noventa y cuatro de cada cien» exámenes escritos por IA pasaron inadvertidos, y que los detectores tomaban por máquina «redacciones de estudiantes no nativos». No lo discuto. Pero fijaos en lo que prueba: que corregir sin ver cómo se hizo ya no certifica nada, y que vigilar con detectores no sirve. Es un problema de evaluación, y tiene arreglo. ¿Sabéis quién lo propuso? La propia Sofía: contenerla «con exámenes sin pantalla». Gracias, Sofía, eso es una regla de diseño, y un daño que se corrige con reglas pesa contra la falta de reglas, no contra la IA.\n\nTercer choque, la igualdad. Sofía citó a Microsoft Research: la IA «puede afianzar las desigualdades», según «uno de los estudios revisados». Puede, y en uno. Frente a eso, dos ensayos donde ganó más quien tenía menos: en Nigeria, las chicas, que partían por detrás [3503], y en Stanford, los alumnos con los tutores peor valorados [3504]. La brecha real ya existe y se paga: casi 2.800 millones en clases particulares, sobre todo de las familias que más tienen [3508]. Si la escuela se retira, tener a alguien que te explique seguirá dependiendo del bolsillo. Sí, adelante."
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador1",
+     "nombre": "Daniel Mira",
+     "tipo": "interpelacion",
+     "texto": "Sergio, si vuestra cura es examinar sin pantalla, ¿concedéis que, para saber qué sabe de verdad un alumno, la escuela tiene que dejar la IA fuera del examen?",
+     "manos": [
+      {
+       "equipo": "contra",
+       "rol": "refutador1",
+       "nombre": "Daniel Mira",
+       "pregunta": "Sergio, si vuestra cura es examinar sin pantalla, ¿concedéis que, para saber qué sabe de verdad un alumno, la escuela tiene que dejar la IA fuera del examen?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "introductor",
+       "nombre": "Sofía Llorca",
+       "pregunta": "Sergio, has dicho que en casa hoy nadie pone barreras. Hoy, en España, ¿cuántos alumnos estudian con un tutor que da pistas en vez de soluciones?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "refutador2",
+       "nombre": "Paula Esteve",
+       "pregunta": "Sergio, en el ensayo de Stanford, ¿quién usaba la IA, los alumnos o sus tutores?"
+      }
+     ]
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador1",
+     "nombre": "Sergio Mas",
+     "tipo": "respuesta",
+     "texto": "Del examen, sí, Daniel, igual que sacamos la calculadora del examen de cálculo mental. Del aprendizaje, no. Examinar sin pantalla es una regla de diseño, no una retirada, y con ella el tutor de PNAS dejó de restar [3501]."
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador1",
+     "nombre": "Sergio Mas",
+     "tipo": "discurso",
+     "texto": "Daniel, vuestra regla, qué sabe el alumno cuando se apaga la pantalla, no juega contra la IA: es una regla de diseño, y la gana el diseño. Os debía la suma, y aquí está. En un ensayo de Harvard, un tutor construido con la misma pedagogía que la clase hizo que los alumnos de física aprendieran más del doble que en una buena clase activa, y en menos tiempo [3514]. Esa clase activa es el grupo en igualdad que pide Sofía, y ella lo concedió: «si se midió sin la IA delante, la pasa».\n\nVolvamos al cuaderno de Sofía. Un tutor que da pistas en vez de soluciones no regala la página limpia: te hace equivocarte, borrar y volver a intentarlo. Ese tutor fabrica tachones. Método nos ha enseñado la mitad que se ve; nosotros hemos leído la frase siguiente. Y dice que, con diseño, la IA no le quita al alumno sus tachones: se los devuelve, también al que nunca pudo pagarse quien se los corrigiera."
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 6,
+   "key": "ref1_contra",
+   "nombre": "Primera refutación de Método (en contra)",
+   "seg": 300,
+   "equipo": "contra",
+   "tipo": "refutacion",
+   "rol": "refutador1",
+   "nota": {
+    "de": "Sofía Llorca",
+    "para": "Daniel Mira",
+    "texto": "Daniel: Sergio concedió que hoy nadie pone barreras a la IA de casa, que es la que usa la mayoría, y que hay que sacarla del examen. Su «suma» es solo Harvard, con un tutor hecho a medida. Y no respondió que en PNAS el tutor no mejoró el examen [3263]. Ahí está su prueba del diseño."
+   },
+   "turnos": [
+    {
+     "equipo": "contra",
+     "rol": "refutador1",
+     "nombre": "Daniel Mira",
+     "tipo": "discurso",
+     "texto": "Gracias, señores jueces. Sergio nos ha dicho que Método enseña la mitad que se ve y que ellos leen la frase siguiente. Pues vamos a leerla entera, porque yo tengo una manía: antes de aplaudir un estudio, pregunto qué dice exactamente.\n\nOs propongo tres pasos. Primero, la frase siguiente de PNAS. Segundo, la suma que nos ha prometido Sergio. Y tercero, por qué la nota prestada sigue en pie.\n\nEmpiezo por PNAS. Sergio nos leyó que, con el tutor diseñado, el daño quedó «prácticamente erradicado». Es verdad. Pero esa frase no termina ahí; sigue tras una coma: «aunque seguimos sin observar un efecto positivo» [3263]. Dicho de otra forma, en un ensayo con casi mil alumnos, el mejor diseño que se probó no les dio ninguna ventaja en el examen frente a quienes nunca usaron la máquina. Esa es la prueba del diseño de Carla aplicada hasta el final: el daño no sobrevive al diseño, pero el beneficio tampoco aparece. Sergio no lo discute; busca la suma en Harvard, y allí iré enseguida.\n\nAntes, fijaos en lo que concedió cuando Héctor le preguntó quién pone barreras a la IA de la habitación: «Hoy, nadie». Y no es un caso raro: según el INE, casi dos de cada tres jóvenes de dieciséis a veinticuatro años la usaron para estudiar en los últimos tres meses [3253]. Así que el tutor que da pistas es el del ensayo, y el que da la solución es el que llevan en el bolsillo. Sí, adelante."
+    },
+    {
+     "equipo": "favor",
+     "rol": "introductor",
+     "nombre": "Carla Vidal",
+     "tipo": "interpelacion",
+     "texto": "Daniel, esa cifra del INE dice que la usaron para estudiar. ¿Dice también que copiaban las soluciones, o eso lo añadís vosotros?",
+     "manos": [
+      {
+       "equipo": "favor",
+       "rol": "refutador2",
+       "nombre": "Alba Ruiz",
+       "pregunta": "Daniel, si en el bolsillo llevan la IA que da la solución, ¿qué proponéis: que la escuela les enseñe a usar la que da pistas o dejarlos solos con esa?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "conclusor",
+       "nombre": "Víctor Ortega",
+       "pregunta": "Daniel, para ese alumno, ¿es mejor un tutor que no resta o el ChatGPT sin barreras que en PNAS le restaba un 17 % en el examen [3501]?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "introductor",
+       "nombre": "Carla Vidal",
+       "pregunta": "Daniel, esa cifra del INE dice que la usaron para estudiar. ¿Dice también que copiaban las soluciones, o eso lo añadís vosotros?"
+      }
+     ]
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador1",
+     "nombre": "Daniel Mira",
+     "tipo": "respuesta",
+     "texto": "No lo dice, Carla, y lo concedo. Lo dijiste tú: la que usan por su cuenta «se parece a la del daño de PNAS». Y la empresa de Claude ve que casi la mitad de las conversaciones de universitarios buscan la respuesta hecha [3254]."
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador1",
+     "nombre": "Daniel Mira",
+     "tipo": "discurso",
+     "texto": "Gracias, Carla, porque es la pregunta que hay que hacerle a cada estudio. Hagámosela a la suma de Sergio, que es mi segundo paso.\n\n¿Qué dice exactamente el ensayo de Harvard? Que en una asignatura de física, con unos doscientos universitarios, un tutor diseñado con la misma pedagogía que la clase les hizo aprender más del doble que una buena clase activa [3203]. No lo discuto. Pero fijaos en quién y con qué: universitarios de Harvard, con un tutor hecho a medida para su asignatura. Ahora poned al lado el tutor diseñado de PNAS, con casi mil alumnos de instituto, que no mejoró el examen [3263]. Si la prueba del diseño vale, vale para los dos, y en el instituto no hubo suma.\n\nY Harvard también tiene su frase siguiente. Sus propios autores proponen usar el tutor antes de clase y evaluar en persona, para evitar que la IA sirva de atajo en los deberes, los trabajos y los proyectos [3210]. Es justo lo que Sergio me concedió: para saber qué sabe un alumno, la IA tiene que quedarse fuera del examen. Y fijaos en la paradoja: la herramienta que llaman beneficiosa es la que hay que sacar de la sala justo cuando queremos saber qué ha aprendido el alumno. Sí, adelante."
+    },
+    {
+     "equipo": "favor",
+     "rol": "conclusor",
+     "nombre": "Víctor Ortega",
+     "tipo": "interpelacion",
+     "texto": "Daniel, la calculadora también se queda fuera del examen de cálculo mental. ¿Diríais por eso que no es beneficiosa para aprender matemáticas?",
+     "manos": [
+      {
+       "equipo": "favor",
+       "rol": "refutador2",
+       "nombre": "Alba Ruiz",
+       "pregunta": "Daniel, según tú, los autores de Harvard proponen tutor antes de clase y evaluación en persona. Con ese diseño aprendieron más del doble que en una buena clase activa [3514]: ¿eso no es beneficio?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "conclusor",
+       "nombre": "Víctor Ortega",
+       "pregunta": "Daniel, la calculadora también se queda fuera del examen de cálculo mental. ¿Diríais por eso que no es beneficiosa para aprender matemáticas?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "refutador1",
+       "nombre": "Sergio Mas",
+       "pregunta": "Daniel, ponéis la suma en universitarios de Harvard. En escuelas públicas de Nigeria, según el Banco Mundial, seis semanas lograron avances de año y medio o dos de colegio [3503]: ¿eso tampoco suma?"
+      }
+     ]
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador1",
+     "nombre": "Daniel Mira",
+     "tipo": "respuesta",
+     "texto": "No, Víctor, salir del examen no la condena, lo concedo. Pero la calculadora hace la cuenta cuando ya sabes sumar, y el chatbot hace justo lo que estás aprendiendo. Por eso en PNAS, sin barreras, el examen bajó [3251]."
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador1",
+     "nombre": "Daniel Mira",
+     "tipo": "discurso",
+     "texto": "Y esa diferencia me lleva a mi tercer paso: por qué la nota prestada sigue en pie. La IA de casa, a la que hoy nadie pone barreras, según Sergio, resta: en PNAS, quien practicó con ella sacó en el examen menos que quien nunca la tuvo [3251]. El tutor diseñado de ese mismo ensayo deja de restar, pero no suma [3263]. Y lo más inquietante: quienes aprendieron menos ni siquiera lo notaron [3263]. Si el alumno no lo nota y el profesor, como en Reading, no distingue la página [3257], nadie en el sistema se entera.\n\nVolvamos al cuaderno de Sofía. Sergio dice que ese tutor «fabrica tachones». Ojalá. Pero ese tutor vive en un ensayo, y el que entrega páginas limpias, en el bolsillo de la mayoría, como concedió Carla. Beneficiosa no es la herramienta que podría devolvernos los tachones, sino la que hoy los devuelve. Y la que usa la mayoría no los devuelve: se los lleva. Por eso, señores jueces, no."
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 7,
+   "key": "ref2_favor",
+   "nombre": "Segunda refutación de Contrapunto (a favor)",
+   "seg": 300,
+   "equipo": "favor",
+   "tipo": "refutacion",
+   "rol": "refutador2",
+   "nota": {
+    "de": "Sergio Mas",
+    "para": "Alba Ruiz",
+    "texto": "Daniel concedió dos cosas: que el INE no dice que copien y que salir del examen «no la condena» (calculadora). A «Harvard son universitarios», respóndele con Nigeria: escuela pública de secundaria, con suma [3503]. Y a «beneficiosa es la que hoy los devuelve», contesta que preguntamos por la herramienta, no por su peor uso."
+   },
+   "turnos": [
+    {
+     "equipo": "favor",
+     "rol": "refutador2",
+     "nombre": "Alba Ruiz",
+     "tipo": "discurso",
+     "texto": "Daniel nos ha confesado una manía: antes de aplaudir un estudio, pregunta qué dice exactamente. Es una manía estupenda, y la compartimos. Solo que la frase de PNAS que nos leyó tras la coma, la de que el tutor no dio ventaja en el examen, es la misma que Carla os reconoció en su exposición [3501]. Gracias, Daniel, por confirmar nuestra lectura.\n\nOs propongo tres choques: si la IA suma, qué pasa con la IA de la habitación y a quién llega lo que suma.\n\nPrimero, la suma. Daniel nos concedió algo que conviene subrayar: «el daño no sobrevive al diseño». Esa es, palabra por palabra, nuestra prueba del diseño. Su mejor argumento, el alumno que el viernes no sabe hacerlo, ya no pesa contra la herramienta, sino contra la falta de reglas.\n\nQueda la pregunta honesta: ¿suma? Método nos puso dos pegas, y cada estudio cierra la puerta que el otro deja abierta. ¿Que en Nigeria, como preguntó Paula, el otro grupo no tenía clases extra? En Harvard sí tenía su clase, y buena, de aprendizaje activo; aun así, con el tutor aprendieron más del doble y en menos tiempo [3514]. No fue cuestión de horas. ¿Que Harvard, como dijo Daniel, son universitarios con un tutor a medida? Pues bajemos del campus: en escuelas públicas de Nigeria, seis semanas de tutoría guiada por docentes lograron lo que suele costar año y medio o dos de colegio [3503].\n\nHaced el balance de los tres tutores diseñados: uno empata y dos suman. Sí, adelante."
+    },
+    {
+     "equipo": "contra",
+     "rol": "introductor",
+     "nombre": "Sofía Llorca",
+     "tipo": "interpelacion",
+     "texto": "Alba, de esos tres tutores diseñados, ¿cuál tiene hoy en el móvil un alumno español que hace los deberes en su habitación?",
+     "manos": [
+      {
+       "equipo": "contra",
+       "rol": "refutador2",
+       "nombre": "Paula Esteve",
+       "pregunta": "Alba, Harvard no cierra la puerta de Nigeria: allí el otro grupo no tuvo seis semanas de clases extra. ¿Concedes que en Nigeria no sabemos qué parte es IA y qué parte es tiempo?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "introductor",
+       "nombre": "Sofía Llorca",
+       "pregunta": "Alba, de esos tres tutores diseñados, ¿cuál tiene hoy en el móvil un alumno español que hace los deberes en su habitación?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "conclusor",
+       "nombre": "Héctor Molina",
+       "pregunta": "Alba, de los tres tutores, el único probado con alumnos de instituto, casi mil, es el de PNAS. ¿Es ese el que empata?"
+      }
+     ]
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador2",
+     "nombre": "Alba Ruiz",
+     "tipo": "respuesta",
+     "texto": "En su habitación, ninguno, Sofía, lo concedo. Pero preguntamos por la herramienta, no por su peor uso, y el tutor de PNAS era la misma IA con otro diseño [3501]. Que le llegue depende de que la escuela no se retire."
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador2",
+     "nombre": "Alba Ruiz",
+     "tipo": "discurso",
+     "texto": "Y eso nos lleva al segundo choque, la IA de la habitación. Daniel le concedió a Carla que el INE no dice que copien, solo que la usan para estudiar. Para probar la copia nos trajo conversaciones de universitarios, él, que le ponía pegas a Harvard por ser universitarios. Pero leamos la frase entera: si casi la mitad de esas conversaciones buscan la respuesta hecha [3552], algo más de la mitad no. Y en secundaria, un estudio de 2026 ve la copia en sus niveles de siempre, y a más alumnos que antes usándola para que les expliquen [3509].\n\n¿Quién pone hoy barreras en esa habitación? Sergio lo dijo con honestidad: nadie. Y Daniel añadió que quienes aprendieron menos ni siquiera lo notaron [3563]. Pues si el alumno no se da cuenta solo, hace falta alguien que se dé cuenta por él, un profesor que gobierna la herramienta, no una escuela que se limita a contenerla.\n\nQueda la calculadora. Daniel concedió que salir del examen no la condena, y añadió que el chatbot hace justo lo que estás aprendiendo. Exacto, y por eso el buen tutor no hace la cuenta, da la pista. Sin querer, Daniel acaba de describir un buen diseño. Sí, adelante."
+    },
+    {
+     "equipo": "contra",
+     "rol": "conclusor",
+     "nombre": "Héctor Molina",
+     "tipo": "interpelacion",
+     "texto": "Alba, ese profesor que gobierna la herramienta y se da cuenta por el alumno: si tres de cada cuatro dicen no saber enseñar con IA, ¿existe hoy en la mayoría de las aulas? [3262]",
+     "manos": [
+      {
+       "equipo": "contra",
+       "rol": "refutador2",
+       "nombre": "Paula Esteve",
+       "pregunta": "Alba, de tus tres tutores, el único con alumnos de instituto y un grupo de control con las mismas horas de clase, ¿sumó o empató?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "conclusor",
+       "nombre": "Héctor Molina",
+       "pregunta": "Alba, ese profesor que gobierna la herramienta y se da cuenta por el alumno: si tres de cada cuatro dicen no saber enseñar con IA, ¿existe hoy en la mayoría de las aulas? [3262]"
+      },
+      {
+       "equipo": "contra",
+       "rol": "refutador1",
+       "nombre": "Daniel Mira",
+       "pregunta": "Alba, ese estudio de 2026 en secundaria, ¿mide si los alumnos aprendieron más en un examen sin la IA, o solo cómo dicen que la usan?"
+      }
+     ]
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador2",
+     "nombre": "Alba Ruiz",
+     "tipo": "respuesta",
+     "texto": "En la mayoría, todavía no, Héctor; Carla lo concedió. Pero formarse en IA es la necesidad que más señalan [3506], y con el copiloto de Stanford los alumnos de tutores novatos rindieron como los de veteranos [3504]. Eso pide formar, no retirarse."
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador2",
+     "nombre": "Alba Ruiz",
+     "tipo": "discurso",
+     "texto": "Queda el tercer choque, el que más pesa: a quién llega lo que suma. Daniel, con esa manía de leerlo todo, no dedicó ni una frase a la igualdad. Ni a las chicas de Nigeria, que partían por detrás y ganaron más [3503], ni a los casi 2.800 millones que gastan las familias en clases particulares, sobre todo las que más tienen [3508]. Si la escuela solo la contiene, el que paga seguirá con su profesor, y el otro, a solas con la versión que da soluciones.\n\nHago el marcador. En la suma, el daño no sobrevive al diseño, lo dijo Daniel, y dos de tres tutores suman. En la habitación nadie pone barreras, así que la escuela no puede retirarse. Y en la igualdad, Método se saltó la página. Sofía tiene razón: los tachones son el aprendizaje. Una IA gobernada por la escuela puede sentar a alguien al lado de cada alumno mientras tacha, no solo del que puede pagarlo. Esa es la frase siguiente, y por eso decimos que sí."
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 8,
+   "key": "ref2_contra",
+   "nombre": "Segunda refutación de Método (en contra)",
+   "seg": 300,
+   "equipo": "contra",
+   "tipo": "refutacion",
+   "rol": "refutador2",
+   "nota": {
+    "de": "Daniel Mira",
+    "para": "Paula Esteve",
+    "texto": "Igualdad sin responder por nuestra parte: contéstala tú (Microsoft [3260] y TALIS, tres de cada cuatro sin formación [3262]). Alba concedió que ningún tutor diseñado llega hoy a la habitación. Su «dos de tres suman» cae: Carla concedió que en Nigeria el control no tenía clases extra."
+   },
+   "turnos": [
+    {
+     "equipo": "contra",
+     "rol": "refutador2",
+     "nombre": "Paula Esteve",
+     "tipo": "discurso",
+     "texto": "Alba nos ha hecho un marcador: de tres tutores diseñados, «uno empata y dos suman». Contémoslo con calma, porque un marcador solo vale si todos los partidos se juegan con las mismas reglas. Voy por sus tres choques, sin saltarme ninguna página: la suma, la habitación y la igualdad.\n\nEmpiezo por la suma, y por Nigeria. Le pregunté a Carla si el otro grupo recibía clases extra, y me contestó que no, «lo concedo», y que «parte puede ser tiempo». Fijaos en lo que significa. Unos tuvieron doce sesiones extra de hora y media, guiadas por docentes [3214], y los otros, su curso de siempre. Ese estudio no aísla la máquina: la mezcla con dieciocho horas más de trabajo con docentes al lado.\n\nAlba dice que cada estudio cierra la puerta que el otro deja abierta. Pero dos medias pruebas no hacen una entera. Nigeria tiene alumnos de instituto, pero no un grupo en igualdad; Harvard tiene ese grupo, pero con unos doscientos universitarios y un tutor a medida de su asignatura [3203]. ¿Alguno junta las dos cosas? Uno: el de PNAS, con casi mil alumnos de instituto repartidos al azar [3251]. Y allí, el tutor bien diseñado no mejoró el examen [3263].\n\nEl marcador honrado es este: un partido sin igualdad, otro con doscientos universitarios y el de casi mil alumnos de instituto, en empate. Con barandillas y en un instituto, la IA dejó de restar, pero no sumó. Y esa es su mejor versión; la de la habitación es otra. Sí, adelante."
+    },
+    {
+     "equipo": "favor",
+     "rol": "conclusor",
+     "nombre": "Víctor Ortega",
+     "tipo": "interpelacion",
+     "texto": "Paula, decís que en Nigeria la IA iba con docentes al lado. ¿No es exactamente eso lo que defendemos, una IA guiada y gobernada por docentes?",
+     "manos": [
+      {
+       "equipo": "favor",
+       "rol": "conclusor",
+       "nombre": "Víctor Ortega",
+       "pregunta": "Paula, decís que en Nigeria la IA iba con docentes al lado. ¿No es exactamente eso lo que defendemos, una IA guiada y gobernada por docentes?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "refutador1",
+       "nombre": "Sergio Mas",
+       "pregunta": "Paula, si la mejor versión deja de restar y la de la habitación resta, ¿quién lleva al alumno de una a otra si la escuela solo la contiene?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "introductor",
+       "nombre": "Carla Vidal",
+       "pregunta": "Paula, en ese ensayo de casi mil alumnos, cuando se puso el diseño, ¿el daño en el examen siguió o desapareció?"
+      }
+     ]
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador2",
+     "nombre": "Paula Esteve",
+     "tipo": "respuesta",
+     "texto": "Sí, Víctor, y por eso Nigeria no aísla la máquina: la IA más dieciocho horas con docentes, frente al curso de siempre. Y hoy tres de cada cuatro profesores españoles de secundaria dicen no tener los conocimientos para enseñar con IA [3262]."
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador2",
+     "nombre": "Paula Esteve",
+     "tipo": "discurso",
+     "texto": "Víctor lo ha dicho claro: lo que defienden es una IA con docentes al lado. Pues vamos a la habitación, que es justo donde no hay ninguno. Alba le concedió a Sofía que ninguno de esos tres tutores llega hoy a esa habitación, y Sergio, que allí las barreras no las pone «nadie».\n\nAlba responde que cada vez más alumnos la usan para que les expliquen. Pero el problema no es lo que el alumno pretende, sino lo que nota: en PNAS, quienes practicaron sin barreras sacaron menos en el examen y no se dieron cuenta [3263]. Alba pide un profesor que se dé cuenta por él. De acuerdo, pero ella misma le concedió a Héctor que, en la mayoría de las aulas, ese profesor «todavía no» está.\n\nY vamos a la igualdad, que según Alba nos saltamos. Leamos la frase siguiente de Nigeria. Ganaron todos, y más las chicas, es verdad; pero el propio Banco Mundial añade que ganaron más quienes ya iban mejor y los de familias con más recursos [3214]. Y Alba describió dónde se queda el que no paga: «a solas con la versión que da soluciones». Hoy ya es así. Y sin barandillas, según la revisión de Microsoft, en matemáticas de secundaria los más perjudicados son los alumnos más flojos [3260]. Sí, adelante."
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador2",
+     "nombre": "Alba Ruiz",
+     "tipo": "interpelacion",
+     "texto": "Paula, has dicho que con la IA los alumnos más flojos salen más perjudicados «sin barandillas». Entonces ese perjuicio, ¿es de la IA o de la IA sin barandillas?",
+     "manos": [
+      {
+       "equipo": "favor",
+       "rol": "refutador2",
+       "nombre": "Alba Ruiz",
+       "pregunta": "Paula, has dicho que con la IA los alumnos más flojos salen más perjudicados «sin barandillas». Entonces ese perjuicio, ¿es de la IA o de la IA sin barandillas?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "refutador1",
+       "nombre": "Sergio Mas",
+       "pregunta": "Paula, has dicho que en Nigeria ganaron todos. Los alumnos de familias con menos recursos, ¿aprendieron más con la IA guiada por docentes que con su curso de siempre, sí o no?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "introductor",
+       "nombre": "Carla Vidal",
+       "pregunta": "Paula, has dicho que el alumno que no paga ya está hoy a solas con la versión que da soluciones. ¿Qué le ofrece Método: contenerla, o que la escuela le dé la que da pistas?"
+      }
+     ]
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador2",
+     "nombre": "Paula Esteve",
+     "tipo": "respuesta",
+     "texto": "De la IA sin barandillas, Alba, que es la que llega hoy a la habitación, donde, como concediste, no llega ningún tutor vuestro. Y con barandillas, en PNAS, dejó de restar pero no sumó [3263]: neutra no es beneficiosa."
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador2",
+     "nombre": "Paula Esteve",
+     "tipo": "discurso",
+     "texto": "Y con eso cierro la igualdad. Alba dijo que, si la escuela solo la contiene, el que no paga se queda a solas con la versión que da soluciones. De acuerdo, pero eso no es lo que la IA arregla, sino lo que pasa hoy. Y hasta su mejor ensayo, con docentes al lado, dio más a quien ya tenía más [3214].\n\nHago el marcador con nuestra regla, qué sabe el alumno cuando se apaga la pantalla. En la suma, de sus tres tutores, el único con instituto y grupo en igualdad empata [3263]. En la habitación, nadie pone barreras, lo concedió Sergio. Y en la igualdad, en matemáticas, la versión sin barandillas perjudica más a los más flojos [3260].\n\nVolvamos al cuaderno de Sofía. Alba promete a alguien sentado junto a cada alumno mientras tacha. Hoy, en la habitación, no hay nadie: hay una página limpia y un alumno que cree que ha aprendido [3263]. Por eso, señores jueces, no."
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 9,
+   "key": "ref3_favor",
+   "nombre": "Refutación cruzada de Contrapunto (a favor)",
+   "seg": 90,
+   "equipo": "favor",
+   "tipo": "cruzada",
+   "rol": "refutador2",
+   "nota": {
+    "de": "Víctor Ortega",
+    "para": "Alba Ruiz",
+    "texto": "Paula concedió: el perjuicio a los flojos es «de la IA sin barandillas». Y llamó a Nigeria «IA guiada por docentes»: eso es justo nuestra tesis. El «neutra no es beneficiosa» se cae con Harvard: Sofía concedió que pasa su regla. Sin evidencias nuevas."
+   },
+   "turnos": [
+    {
+     "equipo": "favor",
+     "rol": "refutador2",
+     "nombre": "Alba Ruiz",
+     "tipo": "discurso",
+     "texto": "Quedan tres choques, y en los tres el veredicto lo ha dictado Método.\n\nPrimero, de quién es el daño. Sofía dijo que era «de la IA sin barreras». Daniel, que «el daño no sobrevive al diseño». Y Paula, que el perjuicio a los más flojos era «de la IA sin barandillas». Tres oradores y una misma frase. Con la prueba del diseño, ese daño pesa contra la falta de reglas, no contra la herramienta. Y su remedio, examinar sin pantalla, es otra regla.\n\nSegundo, si suma. Método repite que neutra no es beneficiosa. Pero Sofía concedió que, si se midió sin la IA delante, Harvard pasa su propia regla, y allí aprendieron más del doble que en una buena clase activa [3514]. Ser universitarios no los saca del sistema educativo. A Nigeria, Paula le reprocha que la IA iba con docentes. Gracias, Paula: esa es nuestra tesis entera. De los tres tutores, uno empata, dos suman y ninguno resta.\n\nTercero, a quién llega. Paula lo admitió: hoy, quien no paga se queda «a solas con la versión que da soluciones». Método no propone prohibirla, solo contenerla, y contener no sienta a nadie al lado de ese alumno. Y en Nigeria, lo reconoció Paula, ganaron todos, y más las chicas, que partían por detrás [3503].\n\nPaula dice que hoy, en la habitación, no hay nadie. Es la mitad que se ve. La frase siguiente es quién entra: una escuela con sus docentes, o nadie. Por eso decimos que sí."
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 10,
+   "key": "ref3_contra",
+   "nombre": "Refutación cruzada de Método (en contra)",
+   "seg": 90,
+   "equipo": "contra",
+   "tipo": "cruzada",
+   "rol": "refutador2",
+   "nota": {
+    "de": "Héctor Molina",
+    "para": "Paula Esteve",
+    "texto": "Alba no ha respondido a que en Nigeria ganaron más los de familias con más recursos [3214]: recuérdalo. Su «ninguno resta» solo vale para los tutores de laboratorio, porque el de la habitación sí resta [3251] y ella concedió que allí no llega ninguno. Nada de evidencias nuevas."
+   },
+   "turnos": [
+    {
+     "equipo": "contra",
+     "rol": "refutador2",
+     "nombre": "Paula Esteve",
+     "tipo": "discurso",
+     "texto": "Alba dice que el veredicto lo ha dictado Método. Tiene razón, y os lo enseño en tres choques.\n\nPrimero, qué IA juzgamos. Sí, el daño es de la IA sin barreras. Pero es la que hay hoy: Carla concedió que la usa la mayoría; Sergio, que nadie le pone barreras; y Alba, que a la habitación no llega ninguno de sus tutores. Por eso su «ninguno resta» solo vale en el laboratorio: la versión sin barreras sí restó en el examen [3251]. Y la pregunta dice «es», no «podría ser».\n\nSegundo, si suma. Alba cuenta dos victorias, pero ninguna cumple las dos condiciones. Harvard tiene grupo en igualdad, con unos doscientos universitarios y un tutor a medida. Nigeria tiene instituto, pero eran dieciocho horas más con docentes frente al curso de siempre. El único ensayo con las dos cosas, casi mil alumnos de instituto, da empate [3263]. Y empatar no es beneficiar.\n\nTercero, a quién llega, que Alba dejó sin responder. Celebró a las chicas de Nigeria, pero el Banco Mundial dice que allí ganaron más los que ya iban mejor y los de familias con más recursos [3214]. Y con la regla de Carla, que premia llegar a quien no lo tiene, ese ensayo pesa menos.\n\n¿Quién entra hoy en la habitación? Una máquina que entrega la página limpia; los profesores que la gobernarían, concedió Alba, aún faltan en la mayoría de las aulas. La página limpia saca nota; la de los tachones aprende. Por eso, señores jueces, no."
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 11,
+   "key": "conclusion_contra",
+   "nombre": "Conclusión de Método (en contra)",
+   "seg": 180,
+   "equipo": "contra",
+   "tipo": "conclusion",
+   "rol": "conclusor",
+   "nota": {
+    "de": "Paula Esteve",
+    "para": "Héctor Molina",
+    "texto": "Héctor: Alba nunca respondió que en Nigeria ganaron más los que ya iban mejor y los de familias con más recursos [3214]. Cita su «uno empata, dos suman» y recuerda que el único ensayo con instituto y grupo en igualdad empata [3263]. Su «quién entra en la habitación» es futuro, no «es». No metas datos nuevos."
+   },
+   "turnos": [
+    {
+     "equipo": "contra",
+     "rol": "conclusor",
+     "nombre": "Héctor Molina",
+     "tipo": "discurso",
+     "texto": "Señores jueces, compañeros de Contrapunto. Cierro con una balanza: en cada plato, lo que ha quedado en pie.\n\nEmpiezo por su plato, que no viene vacío. Trae un ensayo de Harvard donde unos doscientos universitarios aprendieron más del doble que en una buena clase activa [3203], y Nigeria, donde ganaron todos [3214]. Y una promesa: un profesor que gobierna la herramienta al lado de cada alumno. Pero todo eso vive en un ensayo o en el futuro. Alba lo concedió: a la habitación de un alumno español no llega hoy ninguno de esos tutores. Y Carla, que el profesor que los gobernaría no está formado del todo.\n\nY ahora, nuestro plato. Un examen que baja al apagar la pantalla, en el ensayo de PNAS con casi mil alumnos de instituto [3251]. Un tutor bien diseñado que deja de restar pero no suma [3263]. Y un sistema que ya no distingue la página del alumno de la de la máquina [3257]. Nada de eso es una promesa: es lo que pasa hoy. Y la pregunta dice «es», no «podría ser».\n\nTres choques inclinan la balanza.\n\nEl primero, de quién es el daño. Lo aceptamos: es de la IA sin barreras. Pero Contrapunto aceptó que esa es la que usa la mayoría y que en la habitación las barreras no las pone nadie. Su prueba del diseño absuelve a una herramienta que allí aún no ha entrado; nuestra regla juzga la que ya está.\n\nEl segundo, si suma. Alba hizo su marcador: «uno empata y dos suman». Pero el único partido jugado en un instituto y frente a un grupo en igualdad de condiciones acabó en empate [3263]. Y empatar no es beneficiar. Con la pantalla apagada, la nota prestada no pesa; pesa lo que sabes el viernes.\n\nEl tercero, a quién llega. Carla nos dio una buena regla: un beneficio pesa más cuanto más llega a quien hoy no lo tiene. La aceptamos, y con ella su propio ensayo de Nigeria pesa menos, porque allí ganaron más los que ya iban mejor y los de familias con más recursos [3214]. Paula lo dijo, y Alba celebró a las chicas sin responder a eso.\n\nEs decir: su plato pesa en el laboratorio y en el futuro; el nuestro pesa hoy, en la habitación de un chaval que hace los deberes solo.\n\nVuelvo al cuaderno de Sofía. Sergio nos prometió un tutor que «fabrica tachones». Ojalá llegue. Pero hoy, en la mayoría de las habitaciones, la IA entrega esta otra página, la limpia, que saca mejor nota y deja al alumno creyendo que ha aprendido. La de los tachones es la que aprende, y para eso existe la escuela. Por eso os pedimos que votéis por los tachones. No: hoy la inteligencia artificial no es una herramienta beneficiosa para el sistema educativo.",
+     "objeto": {
+      "nombre": "un cuaderno de matemáticas abierto, con una página llena de tachones y otra limp",
+      "dibujo": {
+       "colores": [
+        "#222222",
+        "#f7f5ee",
+        "#c62828",
+        "#7a7a7a",
+        "#1e5bd8",
+        "#8d5a2b"
+       ],
+       "pixeles": [
+        "..........",
+        "1111111111",
+        "1434115551",
+        "1343112221",
+        "1434115551",
+        "1222112221",
+        "1434115551",
+        "1343112221",
+        "1111111111",
+        "6666666666"
+       ]
+      }
+     }
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 12,
+   "key": "conclusion_favor",
+   "nombre": "Conclusión de Contrapunto (a favor)",
+   "seg": 180,
+   "equipo": "favor",
+   "tipo": "conclusion",
+   "rol": "conclusor",
+   "nota": {
+    "de": "Alba Ruiz",
+    "para": "Víctor Ortega",
+    "texto": "Héctor dice que no respondimos sobre Nigeria (ganaron más quienes iban mejor): no lo niegues; responde con Stanford, donde ganaron más los alumnos de tutores menos expertos [3504], y con los 2.800 millones [3508]. Cita a Sofía: Harvard «la pasa». Método no propone prohibirla: contener no sienta a nadie al lado."
+   },
+   "turnos": [
+    {
+     "equipo": "favor",
+     "rol": "conclusor",
+     "nombre": "Víctor Ortega",
+     "tipo": "discurso",
+     "texto": "Señores jueces, compañeros de Método. Carla abrió este debate con esta página de PNAS, doblada por la mitad. La vuelvo a sacar, porque todo se decide en quién la ha leído entera.\n\nNuestra tesis: cuando la escuela la diseña y la gobierna con sus docentes, la IA produce más aprendizaje, más tiempo de profesor y más igualdad. Y nuestra regla, la prueba del diseño: un daño que se corrige con reglas pesa contra la falta de reglas, no contra la herramienta, y un beneficio pesa más cuanto más llega a quien hoy no lo tiene. Con ella hago el marcador, choque a choque.\n\nPrimer choque, de quién es el daño, y el veredicto lo dio Método. Sofía dijo que era «de la IA sin barreras»; Daniel, que «el daño no sobrevive al diseño»; y Paula, que el de los más flojos era «de la IA sin barandillas». Tres oradores y una sola frase. Si hoy nadie pone barreras en la habitación, la escuela tiene que entrar, no retirarse. Uno a cero.\n\nSegundo choque, si suma. El tutor de PNAS evitó el daño sin subir la nota, y Carla lo dijo antes que nadie [3501]. Pero en Harvard, frente a una buena clase activa, aprendieron más del doble [3514], y Sofía concedió que, medido sin la IA, eso «la pasa». De los tres tutores diseñados, uno empata, dos suman y ninguno resta. Dos a cero.\n\nTercer choque, el profesor, que casi no se jugó. Sofía concedió que ahorrarle tiempo «es un hecho» y que «cuenta» [3505]. En Stanford, con un copiloto, los alumnos de tutores novatos rindieron como los de veteranos [3504]. ¿Que falta formación? Eso pide formar, no retirarse. Tres a cero.\n\nCuarto choque, el que más pesa, a quién llega. Paula leyó que en Nigeria ganaron más quienes ya iban mejor, y no lo discutimos. Pero allí también ganaron más las chicas, que partían por detrás [3503], y en Stanford, los alumnos de los tutores peor valorados [3504]. Paula lo admitió: hoy quien no paga se queda «a solas con la versión que da soluciones», mientras las familias gastaron casi 2.800 millones en clases particulares en un curso, sobre todo las que más tienen [3508]. Y contenerla, como propone Método, no sienta a nadie al lado de ese alumno. Cuatro a cero.\n\nDesdoblo la página. Método os ha enseñado la mitad que se ve: que sin barreras se aprende menos, que hay quien copia, que hoy en la habitación no hay nadie. Es verdad. Pero la frase siguiente dice que, con diseño, con docentes y con reglas, el daño se corrige y el aprendizaje llega, también a quien no puede pagarlo. No os pedimos fe en las máquinas, sino que leáis hasta el final. Porque cada idea tenía su réplica, y estaba en la frase siguiente. Por eso decimos que sí.",
+     "objeto": {
+      "nombre": "una página impresa del estudio de PNAS, doblada por la mitad",
+      "dibujo": {
+       "colores": [
+        "#1f1f1f",
+        "#ffffff",
+        "#7a7a7a",
+        "#cfc8b8",
+        "#b22222"
+       ],
+       "pixeles": [
+        ".11111111.",
+        ".12555521.",
+        ".12222221.",
+        ".13333321.",
+        ".12222221.",
+        ".13332221.",
+        ".11111111.",
+        ".14444441.",
+        ".14444441.",
+        ".11111111."
+       ]
+      }
+     }
+    }
+   ],
+   "completa": true
+  }
+ ],
+ "jurado": {
+  "ganador": "favor",
+  "votos": [
+   {
+    "juez": "Carmen Llorens",
+    "perfil": "Jueza de fondo",
+    "voto": "favor"
+   },
+   {
+    "juez": "Álex Moreno",
+    "perfil": "Juez de forma",
+    "voto": "contra"
+   },
+   {
+    "juez": "Isabel Garrigós",
+    "perfil": "Jueza principal",
+    "voto": "favor"
+   }
+  ],
+  "decision": "2-1",
+  "items": {
+   "nombres": [
+    "Contextualización de la pregunta",
+    "Veracidad y verosimilitud de los argumentos",
+    "Profundidad y complejidad de los argumentos",
+    "Diversidad y veracidad de evidencias, citas y ejemplos",
+    "Adecuación a la premisa del debate",
+    "Refuta los argumentos del contrario",
+    "Uso adecuado de la lógica y ausencia de falacias",
+    "Preguntas (concesión, realización y respuestas)",
+    "Comienzos cautivadores y finales contundentes",
+    "Naturalidad y expresividad",
+    "Dominio del espacio",
+    "Contacto visual y dominio de voz y silencios",
+    "Equilibrio entre los miembros del equipo"
+   ],
+   "favor": [
+    4.33,
+    4.0,
+    4.0,
+    5.0,
+    4.0,
+    4.33,
+    4.0,
+    4.67,
+    5.0,
+    4.0,
+    4.67,
+    4.0,
+    5.0
+   ],
+   "contra": [
+    4.33,
+    4.0,
+    4.67,
+    4.0,
+    4.33,
+    4.0,
+    3.33,
+    5.0,
+    5.0,
+    4.33,
+    4.0,
+    4.33,
+    5.0
+   ]
+  },
+  "puntuacion": {
+   "favor": {
+    "items": 57.0,
+    "penalizaciones": 0,
+    "total": 57.0,
+    "avisos": 0,
+    "leves": 0,
+    "graves": 0
+   },
+   "contra": {
+    "items": 56.32,
+    "penalizaciones": 0,
+    "total": 56.32,
+    "avisos": 1,
+    "leves": 0,
+    "graves": 0
+   }
+  },
+  "puntos_oradores": {
+   "Alba Ruiz": 3,
+   "Paula Esteve": 7,
+   "Sofía Llorca": 3,
+   "Sergio Mas": 4,
+   "Carla Vidal": 1
+  },
+  "mejor_orador": "Paula Esteve",
+  "mejores": [
+   "Paula Esteve",
+   "Sergio Mas",
+   "Alba Ruiz"
+  ],
+  "mejor_por_puesto": {
+   "introductor": "Sofía Llorca",
+   "refutador1": "Sergio Mas",
+   "refutador2": "Paula Esteve",
+   "conclusor": "Héctor Molina"
+  },
+  "notas_intervenciones": [
+   {
+    "n": 1,
+    "orador": "Carla Vidal",
+    "nota": 5.0,
+    "comentario": ""
+   },
+   {
+    "n": 2,
+    "orador": "Carla Vidal",
+    "nota": 3.7,
+    "comentario": ""
+   },
+   {
+    "n": 3,
+    "orador": "Sofía Llorca",
+    "nota": 5.0,
+    "comentario": ""
+   },
+   {
+    "n": 4,
+    "orador": "Sofía Llorca",
+    "nota": 4.0,
+    "comentario": ""
+   },
+   {
+    "n": 5,
+    "orador": "Sergio Mas",
+    "nota": 4.7,
+    "comentario": ""
+   },
+   {
+    "n": 6,
+    "orador": "Daniel Mira",
+    "nota": 4.0,
+    "comentario": ""
+   },
+   {
+    "n": 7,
+    "orador": "Alba Ruiz",
+    "nota": 5.0,
+    "comentario": ""
+   },
+   {
+    "n": 8,
+    "orador": "Paula Esteve",
+    "nota": 5.0,
+    "comentario": ""
+   },
+   {
+    "n": 9,
+    "orador": "Alba Ruiz",
+    "nota": 4.0,
+    "comentario": ""
+   },
+   {
+    "n": 10,
+    "orador": "Paula Esteve",
+    "nota": 4.0,
+    "comentario": ""
+   },
+   {
+    "n": 11,
+    "orador": "Héctor Molina",
+    "nota": 4.3,
+    "comentario": ""
+   },
+   {
+    "n": 12,
+    "orador": "Víctor Ortega",
+    "nota": 4.0,
+    "comentario": ""
+   }
+  ],
+  "incidencias_evidencias": [
+   {
+    "id": 3253,
+    "problema": "La ficha del INE copia una fila de tabla sin rótulos de columna («83,3 66,0 26,3 64,4»); el 64,4 % para educación formal sale de la etiqueta. Es verosímil y «casi dos de cada tres» es fiel, pero incluye a universitarios (16-24 años) y mide uso, no copia. Daniel Mira lo concedió en la interpelación. No hay penalización."
+   },
+   {
+    "id": 3504,
+    "problema": "Fiel en lo que dice (los alumnos de tutores menos expertos rinden como los de veteranos; unos 20 $ por tutor y año). Pero Carla Vidal usa ese coste para sostener «un tutor para cada alumno, no solo para quien lo paga», y el copiloto ayuda a tutores humanos, que siguen haciendo falta. Es una extrapolación, no un dato falso."
+   },
+   {
+    "id": 3509,
+    "problema": "cita_localizada: false. El contenido coincide con el resumen del estudio (copia estable en el 72 %, más uso para pedir explicaciones) y parece una traducción. Es un estudio estadounidense y Alba Ruiz no dijo que fuera español. El uso es correcto y no hay penalización."
+   },
+   {
+    "id": 3552,
+    "problema": "Alba Ruiz infiere que, si casi la mitad de las conversaciones buscan la respuesta hecha, «algo más de la mitad no». La aritmética es correcta, pero no prueba un uso beneficioso: la misma ficha dice que la IA hacía sobre todo las tareas de orden superior (crear, analizar). Es una lectura parcial de su propia ficha."
+   },
+   {
+    "id": 3263,
+    "problema": "Ficha fiel (el tutor diseñado no tuvo efecto positivo en el examen; los alumnos no notaron que habían aprendido menos). Daniel Mira presentó como revelación el «aunque seguimos sin observar un efecto positivo», pero Carla Vidal ya lo había reconocido en la exposición con [3501]. No es un error de dato: es un efecto retórico que no se sostuvo."
+   },
+   {
+    "id": 3214,
+    "problema": "Ficha fiel. Paula Esteve y Héctor Molina citan bien que ganaron más los que ya iban mejor y los de nivel socioeconómico más alto. La ficha también dice que el efecto fue positivo y significativo en todos los niveles, algo que Paula reconoció («ganaron todos»). Contrapunto, con [3503], solo citó a las chicas. Los dos equipos leyeron la mitad que les convenía, sin falsear nada."
+   },
+   {
+    "id": 3505,
+    "problema": "Ficha fiel (ahorro del 31 % según un panel ciego). Víctor Ortega cita la concesión de Sofía Llorca («es un hecho», «cuenta») y corta el matiz que ella añadió: que cuenta solo si se convierte en aprendizaje. Es una cita recortada del rival, no de la ficha."
+   },
+   {
+    "id": 3203,
+    "problema": "cita_localizada: false en las fichas de Harvard de Método ([3203] y [3210]). Coinciden con la [3514] de Contrapunto y con el artículo, así que parecen traducciones. El uso es correcto."
+   },
+   {
+    "id": 3513,
+    "problema": "Comprobada. La ficha dice literalmente que «el alumnado solo debería utilizar en el centro herramientas que el responsable haya seleccionado y autorizado previamente». Lo que afirmaron Carla y Sergio es correcto."
+   },
+   {
+    "id": 3214,
+    "problema": "Comprobada. Los efectos fueron positivos en todos los grupos, pero «más fuertes» entre quienes partían con mejor rendimiento y con mayor nivel socioeconómico, y también entre las chicas. Las dos lecturas que se oyeron son fieles: la de Paula y Héctor (ganaron más los que ya iban mejor) y la de Alba y Víctor (ganaron todos, y más las chicas). Las doce sesiones de 90 minutos (18 horas) también constan."
+   },
+   {
+    "id": 3263,
+    "problema": "Comprobada. El tutor con salvaguardas no mostró efecto positivo en el examen, y sus alumnos creían haber rendido mejor. La cita de Daniel tras la coma es literal, y Carla ya la había reconocido en la exposición con [3501]."
+   },
+   {
+    "id": 3552,
+    "problema": "Alba la cita para el 47 % de conversaciones «directas» de Anthropic. Es una ficha del banco en contra de Contrapunto, con el mismo contenido que la [3254] de Método. Es legítima; solo cambia el número."
+   },
+   {
+    "id": 3563,
+    "problema": "Alba la cita para «quienes aprendieron menos ni siquiera lo notaron». Es una ficha propia de Contrapunto sobre el mismo estudio de PNAS, y recoge que los alumnos no perciben la pérdida. Es correcta."
+   },
+   {
+    "id": 3504,
+    "problema": "Sergio dice que en Stanford «ganó más quien tenía menos». La ficha habla de los alumnos de los tutores peor valorados (+9 pp), no de alumnos con menos renta. Es un estiramiento leve, no un dato falso."
+   },
+   {
+    "id": 3253,
+    "problema": "La ficha da 64,4 para 16-24 años en la fila de «educación formal», pero sin las cabeceras de columna explícitas. «Casi dos de cada tres usaron IA generativa para estudiar» es coherente con esa cifra. No hay falta."
+   },
+   {
+    "id": 3514,
+    "problema": "Tiene cita_localizada: false, igual que la [3203] y la [3509], pero coinciden entre sí y con el estudio citado: parece una traducción. Ninguna se usó de forma falsa."
+   },
+   {
+    "id": 3514,
+    "problema": "Harvard (Contrapunto). Tiene cita_localizada false, pero coincide en cifras y en la frase «más del doble» con la ficha 3203 de Método, del mismo artículo. Parece una traducción y se usa bien. No hay falta."
+   },
+   {
+    "id": 3203,
+    "problema": "Harvard (Método). Tiene cita_localizada false, pero es coherente con la 3514. Los «unos doscientos universitarios» (N = 194) son correctos. No hay falta."
+   },
+   {
+    "id": 3509,
+    "problema": "Chen et al. 2026 (Contrapunto). Tiene cita_localizada false. El contenido («copia en sus niveles de siempre», más alumnos que la usan para que les expliquen) cuadra con la ficha y suena a traducción. Se usa bien y Método no lo rebatió."
+   },
+   {
+    "id": 3210,
+    "problema": "Daniel Mira lee bien la ficha (usar el tutor antes de clase y evaluar en persona), pero su «paradoja» es selectiva: los autores presentan el tutor como beneficioso. No es un dato falso, solo un uso parcial que la analogía de la calculadora de Víctor desmontó."
+   },
+   {
+    "id": 3214,
+    "problema": "La ficha dice que en Nigeria el efecto fue mayor en quienes tenían mejor nivel previo y más nivel socioeconómico, pero también que fue significativo en todos los niveles y mayor en las chicas. Paula lo reconoce («ganaron todos, y más las chicas»). Su frase posterior, que «dio más a quien ya tenía más», y la de Héctor quedan incompletas, no falsas. Las «doce sesiones de hora y media» y las 18 horas con docentes son correctas."
+   },
+   {
+    "id": 3253,
+    "problema": "INE (Método). El 64,4 % de los jóvenes de 16 a 24 años la usa para la educación formal, así que el dato es correcto. Pero no dice cómo la usan, y Daniel concedió en interpelación que no muestra que copien. El salto «la de casa es la de PNAS sin barreras» es una inferencia, no un dato de la ficha."
+   },
+   {
+    "id": 3505,
+    "problema": "Ensayo NFER (Contrapunto): ahorro del 31 %, panel ciego y sin diferencias de calidad. Es correcto. En la conclusión, Víctor cita a Sofía («es un hecho», «cuenta») sin la salvedad que ella añadió («en la moneda del aprendizaje»). Es selectivo, no falso."
+   },
+   {
+    "id": 3552,
+    "problema": "Anthropic. Contrapunto cita su propia ficha 3552, igual a la 3254 de Método (el 47 % son conversaciones «directas»). La inferencia de Alba, «algo más de la mitad no», se sigue del complemento. Correcto."
+   }
+  ],
+  "acta": "### Carmen Llorens · Jueza de fondo · vota Contrapunto\n\n## Voto: A FAVOR (Contrapunto), por un margen estrecho y por el fondo\n\nHa sido un debate muy igualado y de mucha calidad. Ningún equipo dio un dato falso: he comprobado las fichas que decidían los choques y todas sostienen lo que se dijo con ellas. Decido por cuatro choques.\n\n### 1. ¿Qué IA se juzga: la que «es» hoy o la herramienta que gobierna el sistema? Ventaja de Método en los hechos; la interpretación queda abierta\nMétodo construyó su mejor arma con el verbo: la pregunta dice «es», no «podría ser». Y la cargó con concesiones de Contrapunto:\n- Carla Vidal: la mayoría usa la IA por su cuenta, y esa IA «se parece a la del daño de PNAS».\n- Sergio Mas: en la habitación las barreras no las pone «nadie».\n- Alba Ruiz: a esa habitación no llega ninguno de los tres tutores.\n- Alba Ruiz: el profesor que la gobernaría «todavía no» está en la mayoría de las aulas.\n\nEse plano es de Método.\n\nPero Contrapunto fijó su lectura desde el primer minuto y la justificó con la carta: se aparta de ella explícitamente y define «beneficiosa» como «aporta más de lo que quita». Su lectura es que una herramienta se juzga por lo que hace cuando el sistema la usa, y que el sistema es el usuario. Método nunca demostró que esa lectura sea ilegítima. Respondió que no juzgan el peor uso sino el mayoritario, y es una buena respuesta, pero el uso mayoritario que describe es privado, del alumno en su habitación, no del sistema. Además, Método concedió que no propone prohibirla, sino «contenerla» con exámenes sin pantalla, y eso es aceptar que el sistema da forma al uso. La frase de Sofía Llorca «si hay que regularla, es porque tal como entra hoy no es beneficiosa» es un *non sequitur*: muchas herramientas beneficiosas se regulan. Ninguna de las dos lecturas venció del todo, así que el debate se decide en los choques de fondo.\n\n### 2. ¿De quién es el daño? Contrapunto\nTres oradores de Método atribuyeron el daño a la IA «sin barreras» o «sin barandillas»: Sofía Llorca, Daniel Mira y Paula Esteve. Y el remedio que propuso Método, examinar sin pantalla, es una regla de diseño, como señaló Sergio Mas. Con eso los argumentos de la nota prestada y de la certificación (Reading, detectores) dejan de pesar contra la herramienta y pasan a pesar contra la falta de reglas. Hay un matiz: Contrapunto repitió «el daño no sobrevive al diseño» cortando la segunda mitad de la frase de Daniel («pero el beneficio tampoco aparece»). No lo pasé por alto, aunque Alba Ruiz abordó justo después la cuestión de la suma.\n\n### 3. ¿Suma? Contrapunto, con un punto metodológico para Método\nMétodo ganó el subchoque de Nigeria. Paula Esteve probó con [3214], y Carla Vidal lo había concedido, que allí no se aísla la máquina: fueron 18 horas extra con docentes frente al curso habitual. También tiene razón en que «dos medias pruebas no hacen una entera», y Contrapunto argumentó mal al decir que «cada estudio cierra la puerta que el otro deja abierta».\n\nPero Harvard queda en pie ([3514]/[3203]). Es un ensayo aleatorizado frente a una buena clase activa, con una ganancia de más del doble, y Sofía Llorca concedió que, si se midió sin la IA delante, «pasa» su propia regla. Para descontarlo, Método añadió sobre la marcha una condición que su regla no tenía, que fuera en un instituto. Es un desplazamiento de la portería. Además es incoherente, porque Método usó evidencia universitaria (Reading, el informe de Anthropic), como Alba Ruiz le señaló a Daniel Mira. Cuando Alba replicó que «ser universitarios no los saca del sistema educativo», nadie de Método respondió: Paula Esteve y Héctor Molina repitieron la condición sin justificarla. El balance de los tutores diseñados es uno neutro, uno claramente positivo y uno positivo pero contaminado. Así que «neutra no es beneficiosa» no basta.\n\nPesa además el lado docente, que Método dejó sin contestar en todo el debate. El ensayo de NFER ([3505]) usó ChatGPT corriente, es decir, la IA que existe hoy, y ahorró un 31 % del tiempo sin perder calidad. El copiloto de Stanford ([3504]) produjo ganancias de aprendizaje, que es la «moneda» que Sofía Llorca exigía, y compensó la inexperiencia de los tutores, que era justo la objeción de TALIS. Incluso dentro de la lectura del «es» de Método, había un beneficio presente que no se pesó.\n\n### 4. ¿A quién llega? Muy igualado, con ligera ventaja de Método\nLa promesa de Contrapunto, que tener a alguien que te explique «deje de depender del bolsillo», es lo más bonito y lo menos probado de su caso. Los 2.800 millones en clases particulares ([3508]) describen la brecha actual, no que la IA la cierre. Y los 20 $ del copiloto son por tutor humano. Método le dio la vuelta a Nigeria con la propia ficha del Banco Mundial ([3214]): ganaron más los que ya iban mejor y los de familias con más recursos. Pero su otra evidencia de desigualdad ([3260]) es, como admitió Paula Esteve, de la IA «sin barandillas», y en Nigeria ganaron todos. El choque no decide el debate.\n\n### Balance\nMétodo fue más riguroso al leer estudios y extrajo mejores concesiones con sus preguntas. Pero su caso acabó apoyado en una sola condición añadida sobre la marcha, la del instituto, y en una lectura del «es» que no desactiva el beneficio presente en el lado docente. Contrapunto respondió a todos los argumentos de Método, mantuvo en pie una prueba limpia de que la herramienta suma y dejó sin respuesta su beneficio docente. Fondo: Contrapunto 33 y Método 32. La forma, muy alta en los dos, no cambia el voto.\n\nAnotaciones:\n- Aviso a Método por la refutación cruzada de Paula Esteve (1:40, +10 s).\n- Sofía Llorca usó en su exposición inicial concesiones del examen cruzado. Lo anoto, pero no lo considero refutación propiamente dicha.\n- No hay evidencias nuevas en la refutación cruzada ni en las conclusiones.\n\n### Álex Moreno · Juez de forma · vota Método\n\n## Papeleta de Álex Moreno: gana Método (en contra), por poco\n\nHa sido un debate de mucho nivel en los dos lados. Los dos equipos hilaron cada intervención con la anterior y eligieron una imagen fuerte: la página doblada de Contrapunto y el cuaderno de Método. Lo decidieron cuatro choques y, en mi caso, la forma.\n\n**1. ¿De quién es el daño? Lo gana Contrapunto.**\nMétodo lo concedió tres veces: Sofía en el examen cruzado («el daño es de la IA sin barreras»), Daniel («el daño no sobrevive al diseño») y Paula en la interpelación («de la IA sin barandillas»). Su remedio, los exámenes sin pantalla, es también una regla de diseño. «Tres oradores y una misma frase» se entendió a la primera. Eso sí, la cita de Daniel cortaba su «pero el beneficio tampoco aparece»: justo la mitad que se ve.\n\n**2. ¿Qué IA juzgamos, la que es o la que podría ser? Lo gana Método, y es el choque decisivo.**\nLa tesis de Contrapunto era condicional («cuando la escuela la diseña y la gobierna»), y fueron sus propios oradores quienes dejaron la condición sin cumplir hoy:\n- Carla: la mayoría usa la IA por su cuenta, y el profesorado no está formado.\n- Sergio: las barreras de la habitación no las pone «hoy, nadie».\n- Alba: a esa habitación no llega «ninguno» de sus tutores, y el profesor que la gobernaría «todavía no» está.\n\nMétodo convirtió todo eso en una imagen que llevaron los cuatro oradores (la habitación del alumno que hace los deberes solo) y en un estribillo («es, no podría ser»). Contrapunto respondió con «diseño o abandono» y «contener no sienta a nadie al lado». Es buena réplica, pero contesta qué debe hacer la escuela, no si la IA es beneficiosa hoy. Sofía ya lo había cerrado: «la pregunta es si es beneficiosa, no si es evitable».\n\n**3. ¿Suma? Lo gana Contrapunto, por poco.**\nSofía concedió que Harvard pasa su regla, y Método nunca respondió a «ser universitarios no los saca del sistema educativo»; Héctor siguió hablando solo de «instituto», cuando la carta incluye las universidades. Además, Método dejó sin respuesta el tiempo del profesor y el copiloto de Stanford, que sí se traduce en aprendizaje del alumno. A cambio, «dos medias pruebas no hacen una entera» desmontó en parte el marcador «dos suman», y la ventaja de horas en Nigeria quedó concedida.\n\n**4. ¿A quién llega? Lo gana Método, por poco.**\nPaula leyó «la frase siguiente» de Nigeria (ganaron más los que ya iban mejor y los de más renta) y le dio la vuelta al lema de Contrapunto; Víctor lo concedió. El argumento de los 2.800 millones en clases particulares era bueno y casi no tuvo respuesta, pero depende de un tutor gobernado por la escuela que, según el propio Contrapunto, hoy no llega.\n\n**La forma, que es lo que más pesa en mi papeleta (ítems 9 a 13):**\n- **El marco.** El cuaderno de Método acabó marcando los términos del debate: hasta Contrapunto argumentó dentro de él («ese tutor fabrica tachones»).\n- **Los cierres.** Los de Método se recuerdan más y cargan menos cifras: «una página limpia y un alumno que cree que ha aprendido», «votéis por los tachones». La balanza de Héctor («su plato no viene vacío») resulta más creíble que el «cuatro a cero» de Víctor, que suena a recuento y a sobreafirmación.\n- **El tiempo.** Contrapunto lo llevó mejor: todos sus discursos quedaron dentro de los 10 s; Paula se pasó 10 s en la refutación cruzada, aviso.\n\n**Observaciones:**\n- Sofía se apoyó en concesiones del examen cruzado para su exposición. Es legítimo y no lo considero refutar.\n- No hay evidencias nuevas en las refutaciones cruzadas ni en las conclusiones, y todas las fichas que revisé dicen lo que se les atribuyó.\n\n### Isabel Garrigós · Jueza principal · vota Contrapunto\n\n## Decisión: gana Contrapunto (A FAVOR), por poco\n\nDebate de muy alto nivel, con evidencias leídas con rigor por los dos lados. No encuentro datos falsos. La única penalización es un aviso a Método por el tiempo de su refutación cruzada (1:40 de 1:30).\n\n### Choque 1. ¿De quién es el daño y qué IA se juzga? Prueba del diseño frente a «es, no podría ser»\nLos dos equipos arrancaron concesiones clave en el examen cruzado:\n- **Método** consiguió los hechos de hoy: la mayoría estudia con la IA que usa por su cuenta (Carla), en la habitación las barreras no las pone «nadie» (Sergio), ninguno de los tutores diseñados llega allí (Alba) y el profesorado aún no está formado (Carla, Alba, TALIS [3262]).\n- **Contrapunto** consiguió la atribución: tres oradores de Método dijeron que el daño es «de la IA sin barreras» o «sin barandillas» (Sofía, Daniel, Paula).\n\nEn hechos, este choque cae del lado de Método. Pero su peso depende de dos cosas:\n- La lectura «es» de Método necesita un daño presente en el sistema español, y ese daño se apoya en una inferencia. Se extrapola el ensayo turco de PNAS a la cifra del INE, y Daniel concedió que el INE no dice que copien. Además, la ficha de Chen 2026 [3509] (la copia sigue en sus niveles de siempre) quedó sin respuesta.\n- Frente al dilema «diseño o abandono», Método solo ofreció «contenerla», y no dijo qué gana con eso el alumno que está solo en su habitación. Su frase «si hay que regularla, es porque no es beneficiosa» es un non sequitur, y el propio Daniel lo desmontó al conceder lo de la calculadora.\n\nResultado: ventaja de Método en los hechos, pero no basta para decidir por sí solo.\n\n### Choque 2. ¿Suma la IA diseñada? (decisivo, para Contrapunto)\n- La regla de Sofía era medir «sin la máquina y frente a un grupo en igualdad de condiciones». Ella misma concedió que Harvard la pasa si se midió sin la IA delante [3514/3203].\n- Paula añadió después una tercera condición, que fuera en un instituto, para reducir el marcador al empate de PNAS [3263]. El análisis de las «dos medias pruebas» es brillante, y lo de Nigeria (18 horas más con docentes frente al curso de siempre [3214]) le resta valor causal de forma justa.\n- Pero la condición del instituto se añadió a posteriori. Alba respondió que «ser universitarios no los saca del sistema educativo», y nadie de Método contestó. Además, la propia carta incluye las universidades.\n- Alba señaló un doble rasero: Método descarta Harvard por ser universitarios, pero usa datos universitarios de Anthropic y de Reading.\n\nSaldo: el tutor diseñado no resta (PNAS) y en al menos un ensayo limpio suma con claridad (Harvard).\n\n### Choque 3. El profesor y la evaluación (para Contrapunto, casi sin oposición)\n- **El profesor.** Sofía concedió que el ahorro de tiempo del profesor «cuenta» [3505]. El ensayo de Stanford [3504] muestra ganancias de dominio en los alumnos (medidas en ellos, que no usaban la IA) y más aún con los tutores menos valorados, en comunidades desatendidas. Método no lo refutó nunca: ni Daniel, ni Paula, ni Héctor.\n- **La evaluación.** Sergio le dio la vuelta al argumento de Reading y de los detectores [3257, 3258]: el remedio que propone Método, examinar sin pantalla, es una regla de diseño. Daniel concedió que sacar una herramienta del examen no la condena. Método ya no recuperó este argumento salvo para mencionarlo en la conclusión.\n\n### Choque 4. Equidad (equilibrado, algo a favor de Método)\n- **Método.** Paula acertó al leer la frase siguiente de Nigeria (ganaron más quienes tenían mejor nivel y más recursos [3214]) y al citar a Microsoft [3260]. Alba no le respondió en la refutación cruzada.\n- **Contrapunto.** Conserva a las chicas de Nigeria [3503], el ensayo de Stanford con alumnos desatendidos y tutores peor valorados [3504] (sin refutar) y la brecha de las clases particulares [3508]. Esta última describe un problema actual más que demostrar que la IA lo cierra.\n\n### Peso final\n- **Método** ganó el retrato del presente.\n- **Contrapunto** demostró tres cosas:\n  - el daño es atribuible a la falta de diseño, por boca de Método;\n  - la IA diseñada no resta y puede sumar, incluso según la regla de Método;\n  - hay beneficios en el profesorado que nadie discutió.\n\nAnte una pregunta sobre si la IA es una *herramienta* beneficiosa para el *sistema*, Contrapunto justificó mejor su manera de pesar y dejó menos frentes abiertos. La ventaja es estrecha.\n\n**Nota sobre la exposición de Método.** Sofía recurrió en su exposición a las concesiones del examen cruzado y adelantó la lectura del tutor de PNAS. Lo anoto como límite, pero no lo sanciono: lo integró en la construcción de su propio caso y no refutó de forma sistemática.",
+  "feedback_equipos": {
+   "favor": "**Carmen Llorens (jueza de fondo):** **Equipo.** El hilo de «la frase siguiente» y la prueba del diseño dieron coherencia a todo el caso, de la exposición a la conclusión. Os faltó contestar de frente al «es, no podría ser». Preparad un argumento de principio: por qué una herramienta se juzga por su uso adecuado (calculadora, bisturí) y por qué el sistema, no el alumno en su habitación, es quien la usa. Y traed evidencia de que en España ya existe un uso gobernado: la guía de la AEPD apunta en esa dirección, pero no basta. Vuestro beneficio docente (NFER, Stanford) era el que mejor resistía la lectura del «es», porque NFER usó ChatGPT corriente; lo dejasteis casi solo para la conclusión. Si un equipo lleva como lema «leed la frase entera», no puede recortar citas del rival: «el daño no sobrevive al diseño» venía con un «pero el beneficio tampoco aparece», y lo de Sofía sobre el tiempo docente («cuenta»), con un matiz. La protección de datos de menores, que la carta plantea, no apareció.\n\n**Carla Vidal (introductora).** La página doblada es un exordio excelente y honesto: reconocer desde el principio que el tutor de PNAS no subió la nota os blindó frente a la «revelación» posterior. Justificasteis bien que os apartabais de la definición de la carta. En el examen cruzado tus respuestas fueron sinceras pero muy costosas: «la que usan por su cuenta, lo concedo», «hoy no está formado del todo», «parte puede ser tiempo». Método las usó durante todo el debate. Puedes conceder el hecho y negar a la vez lo que se quiere sacar de él: por ejemplo, «sí, pero ese uso privado no es la herramienta del sistema», o citar [3509] sobre cómo la usan. El coste del copiloto de Stanford es por tutor humano: no lo uses para sugerir un tutor gratuito para cada alumno.\n\n**Sergio Mas (refutador 1).** Muy bien al usar las palabras literales del rival: lo de «la cura que propuso la propia Sofía es una regla de diseño» fue de lo mejor del debate. Gestionaste con seguridad las interpelaciones, y la de la calculadora abrió una línea muy útil. Tu respuesta en igualdad («puede, y en uno») se quedó corta. Hacía falta evidencia sobre el nivel socioeconómico de los alumnos, no solo sobre la experiencia de los tutores. Cerraste a 5:05: ajusta.\n\n**Alba Ruiz (refutadora 2 y refutación cruzada).** Tu segunda refutación fue la más completa del equipo. Señalaste la incoherencia de descartar Harvard por ser universitarios mientras se usaba el informe de Anthropic, que también es de universitarios. Le diste la vuelta a la calculadora y respondiste al argumento de la copia con [3509]. Dos avisos de lógica. Primero, «cada estudio cierra la puerta que el otro deja abierta» no se sostiene: dos estudios con defectos distintos no forman uno sin defectos. Tu respuesta buena, «ser universitarios no los saca del sistema educativo», llegó en la refutación cruzada; ponla en la segunda refutación. Segundo, que algo más de la mitad no busque respuestas hechas no prueba un uso beneficioso, y tu propia ficha dice que la IA hacía las tareas de orden superior. La refutación cruzada fue clara y bien ordenada.\n\n**Víctor Ortega (conclusor).** El marcador por choques es claro y fácil de seguir para el jurado, y cerrar con la página desdoblada completó el círculo. Pero anunciar «cuatro a cero» cuando tú mismo concedes lo de Nigeria resta credibilidad: un marcador sobrio convence más. Si rescatas el choque del profesor, cita entera la concesión de Sofía y responde a su matiz con el dato de Stanford, que mide aprendizaje. Te pasaste 9 s.\n\n**Forma.** Los recursos materiales, el ritmo y las frases que respiran fueron muy buenos y el reparto del peso entre los cuatro, equilibrado. Casi todas las intervenciones acabaron entre 5 y 9 s por encima del tiempo: dejad margen.\n\n**Álex Moreno (juez de forma):** **Equipo.** El lema de «la frase siguiente» fue original y lo sostuvisteis los cuatro. Pero era tan bueno que el rival lo usó contra vosotros (en PNAS, en Harvard y en Nigeria). Cuando elijáis un lema así, leed antes la frase siguiente de vuestras propias fichas. Vuestra tesis era condicional («cuando la escuela la diseña»), así que necesita pruebas de que esa IA gobernada ya existe en España (la AEPD, el 35 % del profesorado que la usa), no solo de que debería existir. Ensayad respuestas que reconozcan un hecho sin regalar la premisa: «sí, y por eso…» más el dato que lo matiza. Muchas de vuestras concesiones acabaron siendo el estribillo del rival.\n\n**Carla Vidal.** El exordio de la página doblada fue de lo mejor del debate: material, original y recuperado al final. Justificaste bien por qué os apartabais de la definición de la carta, y vuestra regla para pesar el debate se entendió a la primera. Para mejorar: en el examen cruzado concediste tres cosas que el rival usó durante todo el debate (que la mayoría usa la IA por su cuenta, que el profesorado no está formado y que en Nigeria el otro grupo no tenía clases extra). Acota antes de conceder. En la exposición, cada argumento llevaba dos o tres cifras seguidas de su fuente. Deja una cifra por argumento y conviértela en imagen, como hiciste con la página.\n\n**Sergio Mas.** Apropiarte del cuaderno («aquí nadie quiere la limpia», «ese tutor fabrica tachones») y citar al rival palabra por palabra fue muy eficaz. La comparación con la calculadora, en la respuesta a la interpelación, también funcionó. Para mejorar: prometiste «la suma» y la cobraste al final; anúnciala y entrégala antes, para que el jurado no la eche de menos. Adelántate también a la objeción metodológica de Nigeria (la comparación con el curso de siempre) antes de que llegue.\n\n**Alba Ruiz.** Abriste con la «manía» de Daniel y encontraste frases que respiran: «cada estudio cierra la puerta que el otro deja abierta», «sin querer, Daniel acaba de describir un buen diseño». Señalar que Daniel usaba datos de universitarios después de objetar a Harvard por serlo fue certero. Para mejorar: en las interpelaciones respondiste «ninguno» y «todavía no» sin matiz, y el rival construyó su cierre sobre esas palabras. En la refutación cruzada no respondiste a lo que leyeron en Nigeria (que ganaron más los que ya iban mejor). Y citar a Daniel cortando su «pero el beneficio tampoco aparece» es arriesgado cuando vuestro lema es leer la frase entera.\n\n**Víctor Ortega.** Recuperar la página y rescatar el choque del profesor, que nadie había jugado, fue buena lectura del debate. «No os pedimos fe en las máquinas, sino que leáis hasta el final» es un cierre que se recuerda. Para mejorar: el «uno a cero… cuatro a cero» suena a recuento y a sobreafirmación; reconoced con matiz los choques discutidos y ganaréis credibilidad. El eje del rival era «es, no podría ser», y merecía una respuesta directa de una frase. En el cuarto choque se amontonaron las cifras; deja que una sola cargue con el peso.\n\n**Isabel Garrigós (jueza principal):** **Equipo.** El hilo de la «frase siguiente» y la página doblada vertebran todo el caso y le dan una identidad muy clara. La prueba del diseño fue un buen criterio para pesar, y supisteis cosechar con él las concesiones del rival. Controlasteis bien el tiempo. Para mejorar:\n- El argumento del profesor (ensayos NFER y Stanford) desapareció de las refutaciones y solo volvió en la conclusión. Mantenedlo vivo en cada turno para que el rival tenga que contestarlo.\n- No dejasteis respuesta preparada a la objeción «es, no podría ser». Os faltó explicar por qué una herramienta se juzga por su uso gobernado y no por su peor uso actual, por ejemplo con ejemplos de herramientas que se regulan y no por eso dejan de ser beneficiosas.\n- La carta menciona el Reglamento europeo de IA y la AESIA. Habrían reforzado vuestra tesis de gobernanza.\n\n**Carla Vidal (introductora).** El exordio de la página doblada es original y funciona: anticipa la evidencia central del rival y la reencuadra. Aclarar que os apartáis de la definición de la carta y justificarlo fue muy acertado. En el examen cruzado fuiste honesta y siempre cerraste con un giro («por eso la escuela no puede retirarse»), pero tus «lo concedo» sueltos (la IA que usa la mayoría, el grupo de control de Nigeria) se convirtieron en la columna del caso contrario. Prepara respuestas que maticen antes de conceder, por ejemplo: la usan por su cuenta, pero no consta que la usen para copiar [3509].\n\n**Sergio Mas (refutador 1).** Tu mejor momento fue usar la respuesta literal de Sofía («el daño es de la IA sin barreras») como palanca, y convertir su propio remedio, el examen sin pantalla, en una regla de diseño. Buen orden en tres choques y buena gestión de las interpelaciones. Ojo con dos cosas. Primero, el «Hoy, nadie» ante Héctor fue honesto, pero el rival lo repitió hasta el final: podías haberlo acompañado de lo que ya existe (la guía de la AEPD, el uso que ya hace el profesorado). Segundo, el «Gracias, Sofía» irónico funciona una vez; repetido en el equipo, se vuelve fórmula.\n\n**Alba Ruiz (refutadora 2 y refutación cruzada).** Señalaste muy bien el doble rasero (datos universitarios para la copia, pero no para Harvard) y diste una respuesta clave: los universitarios también forman parte del sistema educativo. Trajiste además evidencia nueva y pertinente sobre la copia en secundaria. Para mejorar:\n- Lo de que «cada estudio cierra la puerta que el otro deja abierta» es frágil: combina dos pruebas parciales, y el rival lo desmontó. Defiende cada ensayo por sí mismo.\n- En la refutación cruzada dejaste sin responder que en Nigeria ganaron más quienes ya tenían más recursos. Llévala preparada, por ejemplo: efectos significativos en todos los niveles, y Stanford con alumnos desatendidos.\n\n**Víctor Ortega (conclusor).** Recuperar la página y el marcador choque a choque da una conclusión clara, y reconocer el dato de Nigeria sobre los alumnos con más recursos te dio credibilidad. Para mejorar:\n- «Cuatro a cero» exagera en un debate tan igualado y puede volverse en contra ante el jurado.\n- Al citar «cuenta» y «es un hecho» de Sofía omitiste su salvedad («en la moneda del aprendizaje»). Cita completo y responde a la salvedad.\n- La conclusión no respondió de frente a la objeción central del rival (la pregunta dice «es»). Dedícale un párrafo explícito.",
+   "contra": "**Carmen Llorens (jueza de fondo):** **Equipo.** Leísteis los estudios con un rigor ejemplar: la confusión de Nigeria, «dos medias pruebas no hacen una entera», el hallazgo de que los alumnos no notan lo que dejan de aprender. Con vuestras preguntas sacasteis concesiones que pesaron todo el debate. Tenéis dos agujeros que trabajar. Primero, el lado docente: el ahorro de tiempo con ChatGPT corriente de NFER y el copiloto de Stanford, que mide aprendizaje. Quedó sin respuesta, y dentro de vuestra propia lectura del «es» era un beneficio presente que teníais que pesar o neutralizar. Segundo, la condición del «instituto». Vuestra regla era «medido sin la máquina y frente a un grupo en igualdad», y la condición de etapa apareció después, cuando hizo falta para descartar Harvard. Si la necesitáis, justificadla desde el principio. Y sed coherentes: usasteis Reading y Anthropic, que también son universitarios. Para el argumento de que el uso actual en España perjudica, buscad una fuente sobre cómo usan la IA los alumnos españoles: el INE mide uso, no copia, como Daniel tuvo que conceder.\n\n**Sofía Llorca (introductora).** Exordio muy potente: la pregunta del viernes sin el móvil se queda en la cabeza. La regla de la pantalla apagada estuvo bien formulada. Usar en la exposición lo que Carla concedió en el examen cruzado fue eficaz, pero no te deslices hacia refutar en la exposición. En tus respuestas concediste con matiz, y eso es buena técnica. Evita, sin embargo, «si hay que regularla, es porque no es beneficiosa»: es un *non sequitur*, porque los medicamentos y las calculadoras se regulan y son beneficiosos. Al conceder que Harvard pasaba vuestra regla, el equipo necesitaba un motivo de principio para descontarlo, y conviene llevarlo preparado.\n\n**Daniel Mira (refutador 1).** El método de «qué dice exactamente el estudio» es excelente, y la cita de los autores de Harvard [3210] fue un gran hallazgo. Pero tu primer paso presentó como revelación una frase de PNAS que Carla ya había reconocido en su exposición, y Alba te lo devolvió. Antes de vender un hallazgo, comprueba si el rival ya lo ha concedido. La distinción entre la calculadora y el chatbot era buena, pero al conceder que salir del examen no condena la herramienta se cayó la «paradoja» que acababas de plantear: ordena mejor la secuencia.\n\n**Paula Esteve (refutadora 2 y refutación cruzada).** Fue la refutación metodológicamente más sólida del debate. Con las 18 horas de Nigeria, el marcador honrado y la vuelta del nivel socioeconómico desde la propia ficha del Banco Mundial fuiste a la raíz de las pruebas. Te quedó sin contestar «ser universitarios no los saca del sistema educativo», y era el punto que sostenía tu marcador. Gestionaste muy bien la interpelación de Alba sobre las barandillas. En la refutación cruzada te pasaste 10 s: recorta.\n\n**Héctor Molina (conclusor).** La balanza fue una estructura honesta y eficaz: reconocer que el plato rival «no viene vacío» da credibilidad. Usar la regla de Carla contra su propio ensayo de Nigeria fue muy fino, y el cierre con el cuaderno y los tachones, contundente. Repetiste la condición del instituto sin justificarla y no dijiste nada del lado docente; la conclusión era el último sitio para neutralizarlo. Te pasaste 8 s.\n\n**Forma.** El cuaderno con tachones como hilo conductor funcionó de principio a fin, y los cuatro tuvieron peso y voz propia. Cuidad los tiempos en los turnos cortos.\n\n**Álex Moreno (juez de forma):** **Equipo.** El cuaderno, la habitación y «es, no podría ser» formaron un hilo que llevasteis los cuatro, y fijó los términos del debate. Vuestro riesgo es «neutra no es beneficiosa»: descarta beneficios que vosotros mismos concedisteis, como el tiempo del profesor. Necesitáis una regla que los pese, no que los ignore. Repartid el tiempo para cubrir todos los frentes del rival, aunque sea con una frase. El tiempo del profesor, el copiloto de Stanford y las clases particulares quedaron casi sin respuesta, y el rival lo cobró en su conclusión.\n\n**Sofía Llorca.** El exordio del cuaderno respondía directamente a la página de Carla, y la pregunta «¿quién sabrá hacerlo el viernes, sin el móvil?» atrapa. Además, tradujiste las cifras a proporciones («por cada seis puntos…, cinco»), lo que las hace comprensibles a la primera. Para mejorar: en el examen cruzado concediste «el daño es de la IA sin barreras» y que Harvard «la pasa», y fueron las frases que el rival repitió en tres discursos. Acota antes de conceder («de esa versión, que es la que hay…»). Evita «si hay que regularla, no es beneficiosa»: también se regulan los medicamentos, y la réplica es fácil.\n\n**Daniel Mira.** «Tengo una manía» te dio un tono natural y cercano. Lo de que la calculadora hace la cuenta cuando ya sabes sumar y el chatbot hace justo lo que estás aprendiendo es una de las mejores líneas del debate, y el cierre («la que hoy los devuelve») funciona. Para mejorar: no dedicaste nada a la igualdad ni al tiempo del profesor, y te lo reprocharon. La frase tras la coma de PNAS ya la había reconocido Carla: comprueba qué concedió el rival antes de presentarlo como descubrimiento. Y si objetas a un estudio por ser de universitarios, no te apoyes después en datos de universitarios.\n\n**Paula Esteve.** «Un marcador solo vale si todos los partidos se juegan con las mismas reglas» y «dos medias pruebas no hacen una entera» fueron claras y fáciles de recordar. Leer la frase siguiente de Nigeria le dio la vuelta al lema del rival, y respondiste a las interpelaciones con firmeza. Para mejorar: en la refutación cruzada te pasaste 10 s, así que recorta una idea. Limitar la prueba a los institutos deja abierto que la universidad también es sistema educativo, y la carta la menciona. El argumento de las clases particulares pedía una respuesta más completa.\n\n**Héctor Molina.** La balanza, con «su plato no viene vacío», es un cierre honesto que da credibilidad. «Un chaval que hace los deberes solo» y «votéis por los tachones» se quedan en la memoria, y volver al cuaderno de Sofía cerró bien el hilo del equipo. Para mejorar: el choque del profesor (el tiempo ahorrado y el copiloto) quedó sin respuesta, y bastaba una frase para cerrarlo. Sobre Harvard, contesta a «ser universitarios no los saca del sistema» en lugar de seguir hablando solo de «instituto».\n\n**Isabel Garrigós (jueza principal):** **Equipo.** Disciplina admirable: una regla clara («qué sabe el alumno cuando se apaga la pantalla»), un hilo visual potente (los tachones frente a la página limpia) y un uso muy riguroso de la metodología de cada estudio (grupo en igualdad, variables de confusión, frase siguiente). Cosechasteis muy bien las concesiones sobre el uso real de hoy. Para mejorar:\n- Dejasteis sin refutar el copiloto de Stanford [3504] y el ahorro de tiempo docente [3505] más allá de una respuesta en el examen cruzado. Un argumento entero del rival sin contestar pesa mucho.\n- El argumento de la evaluación (Reading y detectores) se abandonó cuando os devolvieron vuestro propio remedio. Defendedlo o reconvertidlo, por ejemplo en el coste de rediseñar toda la evaluación.\n- La frase «si hay que regularla, es que no es beneficiosa» es lógicamente vulnerable. Evitadla o blindadla.\n- Os faltó usar el contexto normativo de la carta: el Reglamento europeo considera de alto riesgo la IA que evalúa, y la carta menciona la protección de datos de menores.\n\n**Sofía Llorca (introductora).** Darle la vuelta al objeto del rival con el cuaderno fue excelente, y la regla de pesar es memorable. Para mejorar:\n- En el examen cruzado, «Directamente, el daño es de la IA sin barreras» se convirtió en la palanca del rival durante todo el debate. Prepara una respuesta que encuadre, por ejemplo: es de la IA tal como entra en el sistema.\n- Al conceder que Harvard pasa vuestra regla, quedó claro que la regla no incluía de entrada la condición del instituto. Define todas las condiciones de tu criterio en la exposición.\n- Usar concesiones y adelantar respuestas en la exposición está en el límite. Mantén la exposición constructiva.\n\n**Daniel Mira (refutador 1).** La «manía» de preguntar qué dice exactamente cada estudio es un gran recurso de carácter, y encontrar la frase siguiente de Harvard [3210] fue un hallazgo. Para mejorar:\n- La cláusula de PNAS («aunque seguimos sin observar un efecto positivo») ya la había reconocido Carla. Preséntala como consecuencia, no como revelación, para que no te la devuelvan.\n- Le pusiste a Harvard la pega de que eran universitarios mientras citabas datos universitarios de Anthropic. Cuida la coherencia de tu criterio.\n- Anticipa las analogías: la calculadora te obligó a conceder.\n\n**Paula Esteve (refutadora 2 y refutación cruzada).** La refutación más afilada del debate: «dos medias pruebas no hacen una entera», la variable de confusión de las 18 horas en Nigeria y la frase siguiente del Banco Mundial sobre quién ganó más. Respondiste con soltura a las interpelaciones. Para mejorar:\n- Añadir la condición del instituto después de la regla de Sofía parece mover la portería. Justifícala o apóyate solo en la regla original.\n- No contestaste a que los universitarios también son sistema educativo.\n- «Dio más a quien ya tenía más» omite que en ese mismo estudio ganaron más las chicas, que partían por detrás. Sé completa para no perder credibilidad.\n- Vigila el tiempo en la refutación cruzada.\n\n**Héctor Molina (conclusor).** La balanza con dos platos, reconociendo con justicia lo que pesa el del rival, es un cierre elegante y creíble. Usar contra Contrapunto su propia regla de equidad fue inteligente, y «votad por los tachones» es un final contundente. Para mejorar:\n- Una conclusión tiene que cerrar todos los frentes que el rival va a reclamar: faltaron el profesor y la evaluación.\n- «Es, no podría ser» se repite en todo el equipo, pero no se argumenta por qué el presente excluye el uso gobernado por la escuela. Dale una razón, no solo la cita de la pregunta."
+  },
+  "feedback": "#### Contrapunto (a favor)\n\n**Carmen Llorens (jueza de fondo):** **Equipo.** El hilo de «la frase siguiente» y la prueba del diseño dieron coherencia a todo el caso, de la exposición a la conclusión. Os faltó contestar de frente al «es, no podría ser». Preparad un argumento de principio: por qué una herramienta se juzga por su uso adecuado (calculadora, bisturí) y por qué el sistema, no el alumno en su habitación, es quien la usa. Y traed evidencia de que en España ya existe un uso gobernado: la guía de la AEPD apunta en esa dirección, pero no basta. Vuestro beneficio docente (NFER, Stanford) era el que mejor resistía la lectura del «es», porque NFER usó ChatGPT corriente; lo dejasteis casi solo para la conclusión. Si un equipo lleva como lema «leed la frase entera», no puede recortar citas del rival: «el daño no sobrevive al diseño» venía con un «pero el beneficio tampoco aparece», y lo de Sofía sobre el tiempo docente («cuenta»), con un matiz. La protección de datos de menores, que la carta plantea, no apareció.\n\n**Carla Vidal (introductora).** La página doblada es un exordio excelente y honesto: reconocer desde el principio que el tutor de PNAS no subió la nota os blindó frente a la «revelación» posterior. Justificasteis bien que os apartabais de la definición de la carta. En el examen cruzado tus respuestas fueron sinceras pero muy costosas: «la que usan por su cuenta, lo concedo», «hoy no está formado del todo», «parte puede ser tiempo». Método las usó durante todo el debate. Puedes conceder el hecho y negar a la vez lo que se quiere sacar de él: por ejemplo, «sí, pero ese uso privado no es la herramienta del sistema», o citar [3509] sobre cómo la usan. El coste del copiloto de Stanford es por tutor humano: no lo uses para sugerir un tutor gratuito para cada alumno.\n\n**Sergio Mas (refutador 1).** Muy bien al usar las palabras literales del rival: lo de «la cura que propuso la propia Sofía es una regla de diseño» fue de lo mejor del debate. Gestionaste con seguridad las interpelaciones, y la de la calculadora abrió una línea muy útil. Tu respuesta en igualdad («puede, y en uno») se quedó corta. Hacía falta evidencia sobre el nivel socioeconómico de los alumnos, no solo sobre la experiencia de los tutores. Cerraste a 5:05: ajusta.\n\n**Alba Ruiz (refutadora 2 y refutación cruzada).** Tu segunda refutación fue la más completa del equipo. Señalaste la incoherencia de descartar Harvard por ser universitarios mientras se usaba el informe de Anthropic, que también es de universitarios. Le diste la vuelta a la calculadora y respondiste al argumento de la copia con [3509]. Dos avisos de lógica. Primero, «cada estudio cierra la puerta que el otro deja abierta» no se sostiene: dos estudios con defectos distintos no forman uno sin defectos. Tu respuesta buena, «ser universitarios no los saca del sistema educativo», llegó en la refutación cruzada; ponla en la segunda refutación. Segundo, que algo más de la mitad no busque respuestas hechas no prueba un uso beneficioso, y tu propia ficha dice que la IA hacía las tareas de orden superior. La refutación cruzada fue clara y bien ordenada.\n\n**Víctor Ortega (conclusor).** El marcador por choques es claro y fácil de seguir para el jurado, y cerrar con la página desdoblada completó el círculo. Pero anunciar «cuatro a cero» cuando tú mismo concedes lo de Nigeria resta credibilidad: un marcador sobrio convence más. Si rescatas el choque del profesor, cita entera la concesión de Sofía y responde a su matiz con el dato de Stanford, que mide aprendizaje. Te pasaste 9 s.\n\n**Forma.** Los recursos materiales, el ritmo y las frases que respiran fueron muy buenos y el reparto del peso entre los cuatro, equilibrado. Casi todas las intervenciones acabaron entre 5 y 9 s por encima del tiempo: dejad margen.\n\n**Álex Moreno (juez de forma):** **Equipo.** El lema de «la frase siguiente» fue original y lo sostuvisteis los cuatro. Pero era tan bueno que el rival lo usó contra vosotros (en PNAS, en Harvard y en Nigeria). Cuando elijáis un lema así, leed antes la frase siguiente de vuestras propias fichas. Vuestra tesis era condicional («cuando la escuela la diseña»), así que necesita pruebas de que esa IA gobernada ya existe en España (la AEPD, el 35 % del profesorado que la usa), no solo de que debería existir. Ensayad respuestas que reconozcan un hecho sin regalar la premisa: «sí, y por eso…» más el dato que lo matiza. Muchas de vuestras concesiones acabaron siendo el estribillo del rival.\n\n**Carla Vidal.** El exordio de la página doblada fue de lo mejor del debate: material, original y recuperado al final. Justificaste bien por qué os apartabais de la definición de la carta, y vuestra regla para pesar el debate se entendió a la primera. Para mejorar: en el examen cruzado concediste tres cosas que el rival usó durante todo el debate (que la mayoría usa la IA por su cuenta, que el profesorado no está formado y que en Nigeria el otro grupo no tenía clases extra). Acota antes de conceder. En la exposición, cada argumento llevaba dos o tres cifras seguidas de su fuente. Deja una cifra por argumento y conviértela en imagen, como hiciste con la página.\n\n**Sergio Mas.** Apropiarte del cuaderno («aquí nadie quiere la limpia», «ese tutor fabrica tachones») y citar al rival palabra por palabra fue muy eficaz. La comparación con la calculadora, en la respuesta a la interpelación, también funcionó. Para mejorar: prometiste «la suma» y la cobraste al final; anúnciala y entrégala antes, para que el jurado no la eche de menos. Adelántate también a la objeción metodológica de Nigeria (la comparación con el curso de siempre) antes de que llegue.\n\n**Alba Ruiz.** Abriste con la «manía» de Daniel y encontraste frases que respiran: «cada estudio cierra la puerta que el otro deja abierta», «sin querer, Daniel acaba de describir un buen diseño». Señalar que Daniel usaba datos de universitarios después de objetar a Harvard por serlo fue certero. Para mejorar: en las interpelaciones respondiste «ninguno» y «todavía no» sin matiz, y el rival construyó su cierre sobre esas palabras. En la refutación cruzada no respondiste a lo que leyeron en Nigeria (que ganaron más los que ya iban mejor). Y citar a Daniel cortando su «pero el beneficio tampoco aparece» es arriesgado cuando vuestro lema es leer la frase entera.\n\n**Víctor Ortega.** Recuperar la página y rescatar el choque del profesor, que nadie había jugado, fue buena lectura del debate. «No os pedimos fe en las máquinas, sino que leáis hasta el final» es un cierre que se recuerda. Para mejorar: el «uno a cero… cuatro a cero» suena a recuento y a sobreafirmación; reconoced con matiz los choques discutidos y ganaréis credibilidad. El eje del rival era «es, no podría ser», y merecía una respuesta directa de una frase. En el cuarto choque se amontonaron las cifras; deja que una sola cargue con el peso.\n\n**Isabel Garrigós (jueza principal):** **Equipo.** El hilo de la «frase siguiente» y la página doblada vertebran todo el caso y le dan una identidad muy clara. La prueba del diseño fue un buen criterio para pesar, y supisteis cosechar con él las concesiones del rival. Controlasteis bien el tiempo. Para mejorar:\n- El argumento del profesor (ensayos NFER y Stanford) desapareció de las refutaciones y solo volvió en la conclusión. Mantenedlo vivo en cada turno para que el rival tenga que contestarlo.\n- No dejasteis respuesta preparada a la objeción «es, no podría ser». Os faltó explicar por qué una herramienta se juzga por su uso gobernado y no por su peor uso actual, por ejemplo con ejemplos de herramientas que se regulan y no por eso dejan de ser beneficiosas.\n- La carta menciona el Reglamento europeo de IA y la AESIA. Habrían reforzado vuestra tesis de gobernanza.\n\n**Carla Vidal (introductora).** El exordio de la página doblada es original y funciona: anticipa la evidencia central del rival y la reencuadra. Aclarar que os apartáis de la definición de la carta y justificarlo fue muy acertado. En el examen cruzado fuiste honesta y siempre cerraste con un giro («por eso la escuela no puede retirarse»), pero tus «lo concedo» sueltos (la IA que usa la mayoría, el grupo de control de Nigeria) se convirtieron en la columna del caso contrario. Prepara respuestas que maticen antes de conceder, por ejemplo: la usan por su cuenta, pero no consta que la usen para copiar [3509].\n\n**Sergio Mas (refutador 1).** Tu mejor momento fue usar la respuesta literal de Sofía («el daño es de la IA sin barreras») como palanca, y convertir su propio remedio, el examen sin pantalla, en una regla de diseño. Buen orden en tres choques y buena gestión de las interpelaciones. Ojo con dos cosas. Primero, el «Hoy, nadie» ante Héctor fue honesto, pero el rival lo repitió hasta el final: podías haberlo acompañado de lo que ya existe (la guía de la AEPD, el uso que ya hace el profesorado). Segundo, el «Gracias, Sofía» irónico funciona una vez; repetido en el equipo, se vuelve fórmula.\n\n**Alba Ruiz (refutadora 2 y refutación cruzada).** Señalaste muy bien el doble rasero (datos universitarios para la copia, pero no para Harvard) y diste una respuesta clave: los universitarios también forman parte del sistema educativo. Trajiste además evidencia nueva y pertinente sobre la copia en secundaria. Para mejorar:\n- Lo de que «cada estudio cierra la puerta que el otro deja abierta» es frágil: combina dos pruebas parciales, y el rival lo desmontó. Defiende cada ensayo por sí mismo.\n- En la refutación cruzada dejaste sin responder que en Nigeria ganaron más quienes ya tenían más recursos. Llévala preparada, por ejemplo: efectos significativos en todos los niveles, y Stanford con alumnos desatendidos.\n\n**Víctor Ortega (conclusor).** Recuperar la página y el marcador choque a choque da una conclusión clara, y reconocer el dato de Nigeria sobre los alumnos con más recursos te dio credibilidad. Para mejorar:\n- «Cuatro a cero» exagera en un debate tan igualado y puede volverse en contra ante el jurado.\n- Al citar «cuenta» y «es un hecho» de Sofía omitiste su salvedad («en la moneda del aprendizaje»). Cita completo y responde a la salvedad.\n- La conclusión no respondió de frente a la objeción central del rival (la pregunta dice «es»). Dedícale un párrafo explícito.\n\n#### Método (en contra)\n\n**Carmen Llorens (jueza de fondo):** **Equipo.** Leísteis los estudios con un rigor ejemplar: la confusión de Nigeria, «dos medias pruebas no hacen una entera», el hallazgo de que los alumnos no notan lo que dejan de aprender. Con vuestras preguntas sacasteis concesiones que pesaron todo el debate. Tenéis dos agujeros que trabajar. Primero, el lado docente: el ahorro de tiempo con ChatGPT corriente de NFER y el copiloto de Stanford, que mide aprendizaje. Quedó sin respuesta, y dentro de vuestra propia lectura del «es» era un beneficio presente que teníais que pesar o neutralizar. Segundo, la condición del «instituto». Vuestra regla era «medido sin la máquina y frente a un grupo en igualdad», y la condición de etapa apareció después, cuando hizo falta para descartar Harvard. Si la necesitáis, justificadla desde el principio. Y sed coherentes: usasteis Reading y Anthropic, que también son universitarios. Para el argumento de que el uso actual en España perjudica, buscad una fuente sobre cómo usan la IA los alumnos españoles: el INE mide uso, no copia, como Daniel tuvo que conceder.\n\n**Sofía Llorca (introductora).** Exordio muy potente: la pregunta del viernes sin el móvil se queda en la cabeza. La regla de la pantalla apagada estuvo bien formulada. Usar en la exposición lo que Carla concedió en el examen cruzado fue eficaz, pero no te deslices hacia refutar en la exposición. En tus respuestas concediste con matiz, y eso es buena técnica. Evita, sin embargo, «si hay que regularla, es porque no es beneficiosa»: es un *non sequitur*, porque los medicamentos y las calculadoras se regulan y son beneficiosos. Al conceder que Harvard pasaba vuestra regla, el equipo necesitaba un motivo de principio para descontarlo, y conviene llevarlo preparado.\n\n**Daniel Mira (refutador 1).** El método de «qué dice exactamente el estudio» es excelente, y la cita de los autores de Harvard [3210] fue un gran hallazgo. Pero tu primer paso presentó como revelación una frase de PNAS que Carla ya había reconocido en su exposición, y Alba te lo devolvió. Antes de vender un hallazgo, comprueba si el rival ya lo ha concedido. La distinción entre la calculadora y el chatbot era buena, pero al conceder que salir del examen no condena la herramienta se cayó la «paradoja» que acababas de plantear: ordena mejor la secuencia.\n\n**Paula Esteve (refutadora 2 y refutación cruzada).** Fue la refutación metodológicamente más sólida del debate. Con las 18 horas de Nigeria, el marcador honrado y la vuelta del nivel socioeconómico desde la propia ficha del Banco Mundial fuiste a la raíz de las pruebas. Te quedó sin contestar «ser universitarios no los saca del sistema educativo», y era el punto que sostenía tu marcador. Gestionaste muy bien la interpelación de Alba sobre las barandillas. En la refutación cruzada te pasaste 10 s: recorta.\n\n**Héctor Molina (conclusor).** La balanza fue una estructura honesta y eficaz: reconocer que el plato rival «no viene vacío» da credibilidad. Usar la regla de Carla contra su propio ensayo de Nigeria fue muy fino, y el cierre con el cuaderno y los tachones, contundente. Repetiste la condición del instituto sin justificarla y no dijiste nada del lado docente; la conclusión era el último sitio para neutralizarlo. Te pasaste 8 s.\n\n**Forma.** El cuaderno con tachones como hilo conductor funcionó de principio a fin, y los cuatro tuvieron peso y voz propia. Cuidad los tiempos en los turnos cortos.\n\n**Álex Moreno (juez de forma):** **Equipo.** El cuaderno, la habitación y «es, no podría ser» formaron un hilo que llevasteis los cuatro, y fijó los términos del debate. Vuestro riesgo es «neutra no es beneficiosa»: descarta beneficios que vosotros mismos concedisteis, como el tiempo del profesor. Necesitáis una regla que los pese, no que los ignore. Repartid el tiempo para cubrir todos los frentes del rival, aunque sea con una frase. El tiempo del profesor, el copiloto de Stanford y las clases particulares quedaron casi sin respuesta, y el rival lo cobró en su conclusión.\n\n**Sofía Llorca.** El exordio del cuaderno respondía directamente a la página de Carla, y la pregunta «¿quién sabrá hacerlo el viernes, sin el móvil?» atrapa. Además, tradujiste las cifras a proporciones («por cada seis puntos…, cinco»), lo que las hace comprensibles a la primera. Para mejorar: en el examen cruzado concediste «el daño es de la IA sin barreras» y que Harvard «la pasa», y fueron las frases que el rival repitió en tres discursos. Acota antes de conceder («de esa versión, que es la que hay…»). Evita «si hay que regularla, no es beneficiosa»: también se regulan los medicamentos, y la réplica es fácil.\n\n**Daniel Mira.** «Tengo una manía» te dio un tono natural y cercano. Lo de que la calculadora hace la cuenta cuando ya sabes sumar y el chatbot hace justo lo que estás aprendiendo es una de las mejores líneas del debate, y el cierre («la que hoy los devuelve») funciona. Para mejorar: no dedicaste nada a la igualdad ni al tiempo del profesor, y te lo reprocharon. La frase tras la coma de PNAS ya la había reconocido Carla: comprueba qué concedió el rival antes de presentarlo como descubrimiento. Y si objetas a un estudio por ser de universitarios, no te apoyes después en datos de universitarios.\n\n**Paula Esteve.** «Un marcador solo vale si todos los partidos se juegan con las mismas reglas» y «dos medias pruebas no hacen una entera» fueron claras y fáciles de recordar. Leer la frase siguiente de Nigeria le dio la vuelta al lema del rival, y respondiste a las interpelaciones con firmeza. Para mejorar: en la refutación cruzada te pasaste 10 s, así que recorta una idea. Limitar la prueba a los institutos deja abierto que la universidad también es sistema educativo, y la carta la menciona. El argumento de las clases particulares pedía una respuesta más completa.\n\n**Héctor Molina.** La balanza, con «su plato no viene vacío», es un cierre honesto que da credibilidad. «Un chaval que hace los deberes solo» y «votéis por los tachones» se quedan en la memoria, y volver al cuaderno de Sofía cerró bien el hilo del equipo. Para mejorar: el choque del profesor (el tiempo ahorrado y el copiloto) quedó sin respuesta, y bastaba una frase para cerrarlo. Sobre Harvard, contesta a «ser universitarios no los saca del sistema» en lugar de seguir hablando solo de «instituto».\n\n**Isabel Garrigós (jueza principal):** **Equipo.** Disciplina admirable: una regla clara («qué sabe el alumno cuando se apaga la pantalla»), un hilo visual potente (los tachones frente a la página limpia) y un uso muy riguroso de la metodología de cada estudio (grupo en igualdad, variables de confusión, frase siguiente). Cosechasteis muy bien las concesiones sobre el uso real de hoy. Para mejorar:\n- Dejasteis sin refutar el copiloto de Stanford [3504] y el ahorro de tiempo docente [3505] más allá de una respuesta en el examen cruzado. Un argumento entero del rival sin contestar pesa mucho.\n- El argumento de la evaluación (Reading y detectores) se abandonó cuando os devolvieron vuestro propio remedio. Defendedlo o reconvertidlo, por ejemplo en el coste de rediseñar toda la evaluación.\n- La frase «si hay que regularla, es que no es beneficiosa» es lógicamente vulnerable. Evitadla o blindadla.\n- Os faltó usar el contexto normativo de la carta: el Reglamento europeo considera de alto riesgo la IA que evalúa, y la carta menciona la protección de datos de menores.\n\n**Sofía Llorca (introductora).** Darle la vuelta al objeto del rival con el cuaderno fue excelente, y la regla de pesar es memorable. Para mejorar:\n- En el examen cruzado, «Directamente, el daño es de la IA sin barreras» se convirtió en la palanca del rival durante todo el debate. Prepara una respuesta que encuadre, por ejemplo: es de la IA tal como entra en el sistema.\n- Al conceder que Harvard pasa vuestra regla, quedó claro que la regla no incluía de entrada la condición del instituto. Define todas las condiciones de tu criterio en la exposición.\n- Usar concesiones y adelantar respuestas en la exposición está en el límite. Mantén la exposición constructiva.\n\n**Daniel Mira (refutador 1).** La «manía» de preguntar qué dice exactamente cada estudio es un gran recurso de carácter, y encontrar la frase siguiente de Harvard [3210] fue un hallazgo. Para mejorar:\n- La cláusula de PNAS («aunque seguimos sin observar un efecto positivo») ya la había reconocido Carla. Preséntala como consecuencia, no como revelación, para que no te la devuelvan.\n- Le pusiste a Harvard la pega de que eran universitarios mientras citabas datos universitarios de Anthropic. Cuida la coherencia de tu criterio.\n- Anticipa las analogías: la calculadora te obligó a conceder.\n\n**Paula Esteve (refutadora 2 y refutación cruzada).** La refutación más afilada del debate: «dos medias pruebas no hacen una entera», la variable de confusión de las 18 horas en Nigeria y la frase siguiente del Banco Mundial sobre quién ganó más. Respondiste con soltura a las interpelaciones. Para mejorar:\n- Añadir la condición del instituto después de la regla de Sofía parece mover la portería. Justifícala o apóyate solo en la regla original.\n- No contestaste a que los universitarios también son sistema educativo.\n- «Dio más a quien ya tenía más» omite que en ese mismo estudio ganaron más las chicas, que partían por detrás. Sé completa para no perder credibilidad.\n- Vigila el tiempo en la refutación cruzada.\n\n**Héctor Molina (conclusor).** La balanza con dos platos, reconociendo con justicia lo que pesa el del rival, es un cierre elegante y creíble. Usar contra Contrapunto su propia regla de equidad fue inteligente, y «votad por los tachones» es un final contundente. Para mejorar:\n- Una conclusión tiene que cerrar todos los frentes que el rival va a reclamar: faltaron el profesor y la evaluación.\n- «Es, no podría ser» se repite en todo el equipo, pero no se argumenta por qué el presente excluye el uso gobernado por la escuela. Dale una razón, no solo la cita de la pregunta."
+ },
+ "volver": {
+  "url": "../../../torneo.html",
+  "texto": "Volver al torneo"
+ },
+ "banco": "../../evidencias.html"
+}

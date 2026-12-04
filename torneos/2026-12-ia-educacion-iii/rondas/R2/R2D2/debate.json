@@ -1,0 +1,1301 @@
+{
+ "tema": "¿Es la inteligencia artificial una herramienta beneficiosa para el sistema educativo?",
+ "subtitulo": "III Torneo de Agentes de Debate · Ronda 2 · Sala 2",
+ "ppm": 150,
+ "equipos": {
+  "favor": {
+   "nombre": "Tribuna",
+   "lema": "Detrás de cada dato hay alguien",
+   "tesis": "Sí: en manos de un docente, la IA da a cada alumno la ayuda individual que hasta ahora solo tenía quien podía pagarla o quien se atrevía a pedirla.",
+   "argumentos": [
+    "La ayuda que antes se pagaba",
+    "La IA no sustituye a la profesora: la hace mejor",
+    "El alumno que no levanta la mano"
+   ],
+   "oradores": {
+    "introductor": "Lucía Navarro",
+    "refutador1": "Adrián Pastor",
+    "refutador2": "Nerea Gil",
+    "conclusor": "Rubén Sempere"
+   },
+   "aspectos": {
+    "introductor": {
+     "piel": "#5c3a21",
+     "pelo": "#3b2416",
+     "estilo": "afro",
+     "accesorio": "pendientes",
+     "prenda": "jersey",
+     "color": "#d1495b",
+     "oscuro": "#963441"
+    },
+    "refutador1": {
+     "piel": "#5c3a21",
+     "pelo": "#a0522d",
+     "estilo": "coleta",
+     "accesorio": "ninguno",
+     "prenda": "corbata",
+     "color": "#d1495b",
+     "oscuro": "#963441"
+    },
+    "refutador2": {
+     "piel": "#ffdbac",
+     "pelo": "#a9a9a9",
+     "estilo": "tupe",
+     "accesorio": "lazo",
+     "prenda": "corbata",
+     "color": "#d1495b",
+     "oscuro": "#963441"
+    },
+    "conclusor": {
+     "piel": "#5c3a21",
+     "pelo": "#a9a9a9",
+     "estilo": "mono",
+     "accesorio": "bigote",
+     "prenda": "jersey",
+     "color": "#d1495b",
+     "oscuro": "#963441"
+    }
+   }
+  },
+  "contra": {
+   "nombre": "Ágora",
+   "lema": "La palabra bien dicha",
+   "tesis": "La inteligencia artificial no es hoy una herramienta beneficiosa para el sistema educativo, porque le quita al alumno el esfuerzo que le hace aprender, al sistema la capacidad de acreditar quién ha aprendido y a los menores la protección que les debe la escuela.",
+   "argumentos": [
+    "Cómo se enseña: la fricción es el aprendizaje",
+    "Cómo se evalúa: un sistema que no puede certificar no puede educar",
+    "Quién enseña: una herramienta de adultos en manos de menores"
+   ],
+   "oradores": {
+    "introductor": "Clara Benlloch",
+    "refutador1": "Íñigo Saldaña",
+    "refutador2": "Marta Quiles",
+    "conclusor": "Joaquín Ferrándiz"
+   },
+   "aspectos": {
+    "introductor": {
+     "piel": "#5c3a21",
+     "pelo": "#2f6fb0",
+     "estilo": "rapado",
+     "accesorio": "gafas",
+     "prenda": "polo",
+     "color": "#c9a227",
+     "oscuro": "#90741c"
+    },
+    "refutador1": {
+     "piel": "#ffdbac",
+     "pelo": "#b03a48",
+     "estilo": "corto",
+     "accesorio": "bigote",
+     "prenda": "jersey",
+     "color": "#c9a227",
+     "oscuro": "#90741c"
+    },
+    "refutador2": {
+     "piel": "#f1c27d",
+     "pelo": "#e8d7a8",
+     "estilo": "mono",
+     "accesorio": "barba",
+     "prenda": "americana",
+     "color": "#c9a227",
+     "oscuro": "#90741c"
+    },
+    "conclusor": {
+     "piel": "#f1c27d",
+     "pelo": "#a0522d",
+     "estilo": "afro",
+     "accesorio": "pecas",
+     "prenda": "jersey",
+     "color": "#c9a227",
+     "oscuro": "#90741c"
+    }
+   }
+  }
+ },
+ "fases": [
+  {
+   "n": 1,
+   "key": "intro_favor",
+   "nombre": "Exposición inicial de Tribuna (a favor)",
+   "seg": 240,
+   "equipo": "favor",
+   "tipo": "intro",
+   "rol": "introductor",
+   "turnos": [
+    {
+     "equipo": "favor",
+     "rol": "introductor",
+     "nombre": "Lucía Navarro",
+     "tipo": "discurso",
+     "texto": "Son las once y veinte de la noche. En la cocina, con el lápiz mordido, Aitana, catorce años, lleva cuarenta minutos con el mismo problema de ecuaciones. Esta mañana no lo entendió, pero no levantó la mano: no quería ser, otra vez, la que no se entera. Su compañera de pupitre va a academia; en casa de Aitana, las cuentas no salen. Así que escribe al tutor de IA que les enseñó a usar su profesora. El tutor no le da la solución: le pregunta qué ha probado y le pide que lo intente otra vez. A las doce menos cuarto, Aitana lo entiende.\n\nMuy buenas, señoras y señores del jurado, compañeros de Ágora. Aitana es un nombre inventado; lo que le pasa, no.\n\nCon la IA ya en cualquier móvil, la pregunta es si la escuela que la integra con criterio está mejor que la que mira hacia otro lado. Y por Aitana defendemos que sí: la inteligencia artificial es una herramienta beneficiosa para el sistema educativo, porque, en manos de un docente, da a cada alumno la ayuda individual que hasta ahora solo tenía quien podía pagarla o quien se atrevía a pedirla.\n\nHablamos sobre todo de la IA generativa. Beneficiosa no es perfecta: no negamos los riesgos, afirmamos un balance positivo, una escuela que enseña mejor y deja a menos alumnos atrás. La carta la presenta como algo que prescinde de las personas, pero toda herramienta tiene una mano detrás, y en el aula es la del profesor.\n\nPara pesar cada choque os proponemos una sola pregunta: qué le pasa al alumno que hoy se queda atrás. Un beneficio probado para quien no tiene otra ayuda pesa más que un riesgo que el sistema puede evitar usando bien la herramienta.\n\nTres argumentos lo demuestran: la ayuda que antes se pagaba, la profesora que mejora y el alumno que no levanta la mano.\n\nPrimero, la ayuda que antes se pagaba. Según un informe de EsadeEcPol [3307], casi la mitad de los alumnos de España recibe clases particulares. Esa ayuda tiene precio, y quien no puede pagarla se queda como Aitana, a solas en la cocina. La IA cambia ese precio. En institutos públicos de Nigeria, según el Banco Mundial [3301], seis semanas de tutoría con IA guiada por profesores lograron lo que allí se avanza en año y medio o dos de escuela.\n\nSegundo, la IA no le quita el sitio a la profesora: la hace mejor. Pensad en Marta, la profesora de Aitana, en su primer año. En un ensayo de Stanford [3302], cuando los tutores tenían un copiloto de IA, los que más mejoraron fueron los alumnos de los tutores peor valorados: ayuda más a quien más lo necesita. Y en un ensayo en Inglaterra [3304], los profesores de ciencias que prepararon sus clases con ChatGPT tardaron casi un tercio menos. Ese tiempo puede volver a sus alumnos.\n\nTercero, el alumno que no levanta la mano. Hugo tiene dieciséis años y TDAH, y le da vergüenza preguntar por tercera vez lo mismo. Según la Oficina de Ciencia del Congreso [3308], con un tutor de IA el alumno tiene respuesta a cualquier hora, sin miedo a ser juzgado, y el profesor ve dónde se atasca. Hugo no está solo: en el curso 2024-25, casi uno de cada seis alumnos en España recibió una atención educativa distinta de la ordinaria [3314].\n\nUn tutor para quien no podía pagarlo, una profesora con más oficio y una respuesta para quien no se atrevía a preguntar. Lo que pasó a la mañana siguiente os lo contará Rubén al final. Quedaos con esa cocina a las doce menos cuarto, y con una niña que, por fin, lo ha entendido."
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 2,
+   "key": "preguntas_favor",
+   "nombre": "Examen cruzado a Tribuna (a favor)",
+   "seg": 120,
+   "equipo": "favor",
+   "tipo": "preguntas",
+   "rol": "introductor",
+   "turnos": [
+    {
+     "equipo": "contra",
+     "rol": "conclusor",
+     "nombre": "Joaquín Ferrándiz",
+     "tipo": "pregunta",
+     "texto": "Decís que en el aula la mano es la del profesor. Si esa profesora no sabe enseñar con IA, ¿sigue siendo beneficiosa?",
+     "manos": [
+      {
+       "equipo": "contra",
+       "rol": "introductor",
+       "nombre": "Clara Benlloch",
+       "pregunta": "Habláis de IA generativa y de un tutor que no da la solución. ¿Defendéis la IA que Aitana ya lleva en el móvil o una diseñada y guiada para la escuela?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "conclusor",
+       "nombre": "Joaquín Ferrándiz",
+       "pregunta": "Decís que en el aula la mano es la del profesor. Si esa profesora no sabe enseñar con IA, ¿sigue siendo beneficiosa?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "refutador1",
+       "nombre": "Íñigo Saldaña",
+       "pregunta": "Cuando decís que en Nigeria avanzaron año y medio en seis semanas, ¿eso mide lo que hacen con la IA delante o lo que saben después, sin ella?"
+      }
+     ]
+    },
+    {
+     "equipo": "favor",
+     "rol": "introductor",
+     "nombre": "Lucía Navarro",
+     "tipo": "respuesta",
+     "texto": "Menos que bien usada, pero sí. Y formar a esa profesora es tarea del sistema educativo, el de la pregunta. Además, en Stanford el copiloto ayudó más justo a los alumnos de los tutores peor valorados [3302]. Sin ella, Aitana sigue sola en la cocina."
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador2",
+     "nombre": "Marta Quiles",
+     "tipo": "pregunta",
+     "texto": "Decís que en el aula la mano es la del profesor. A las once y veinte, en la cocina de Aitana, ¿de quién es esa mano?",
+     "manos": [
+      {
+       "equipo": "contra",
+       "rol": "introductor",
+       "nombre": "Clara Benlloch",
+       "pregunta": "El tutor de Aitana, el que no le da la solución, ¿es el ChatGPT que lleva en el móvil o una herramienta diseñada para la escuela?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "refutador1",
+       "nombre": "Íñigo Saldaña",
+       "pregunta": "De vuestros datos, ¿cuál mide a alumnos españoles aprendiendo más, y cuál mide lo que saben después, sin la IA delante?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "refutador2",
+       "nombre": "Marta Quiles",
+       "pregunta": "Decís que en el aula la mano es la del profesor. A las once y veinte, en la cocina de Aitana, ¿de quién es esa mano?"
+      }
+     ]
+    },
+    {
+     "equipo": "favor",
+     "rol": "introductor",
+     "nombre": "Lucía Navarro",
+     "tipo": "respuesta",
+     "texto": "En la cocina no está la profesora, lo concedo. Pero su mano está en la herramienta: eligió un tutor que no da soluciones, y mañana verá en qué paso se perdió Aitana [3308]. Sin ese tutor, a esa hora, no había nadie."
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador1",
+     "nombre": "Íñigo Saldaña",
+     "tipo": "pregunta",
+     "texto": "En vuestra regla, el alumno que se queda atrás, ¿avanza por lo que hace con la herramienta o por lo que sabe hacer después sin ella?",
+     "manos": [
+      {
+       "equipo": "contra",
+       "rol": "introductor",
+       "nombre": "Clara Benlloch",
+       "pregunta": "El tutor que no da soluciones y que usa Aitana, ¿es el ChatGPT que lleva en el móvil o una herramienta diseñada para la escuela?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "refutador1",
+       "nombre": "Íñigo Saldaña",
+       "pregunta": "En vuestra regla, el alumno que se queda atrás, ¿avanza por lo que hace con la herramienta o por lo que sabe hacer después sin ella?"
+      }
+     ]
+    },
+    {
+     "equipo": "favor",
+     "rol": "introductor",
+     "nombre": "Lucía Navarro",
+     "tipo": "respuesta",
+     "texto": "Por lo que sabe después, sin ella: eso es aprender. Y ahí lo que marca la diferencia es el diseño: en PNAS, al retirarla, el daño del chat sin límites se mitigó en gran parte con salvaguardas de tutor [3311]; en Harvard, con tutor, aprendieron más [3303]."
+    },
+    {
+     "equipo": "contra",
+     "rol": "introductor",
+     "nombre": "Clara Benlloch",
+     "tipo": "pregunta",
+     "texto": "El tutor de Aitana no da soluciones. ¿Vuestro balance positivo habla de ese tutor diseñado para la escuela o del ChatGPT que cualquier alumno ya lleva en el móvil?",
+     "manos": [
+      {
+       "equipo": "contra",
+       "rol": "introductor",
+       "nombre": "Clara Benlloch",
+       "pregunta": "El tutor de Aitana no da soluciones. ¿Vuestro balance positivo habla de ese tutor diseñado para la escuela o del ChatGPT que cualquier alumno ya lleva en el móvil?"
+      }
+     ]
+    },
+    {
+     "equipo": "favor",
+     "rol": "introductor",
+     "nombre": "Lucía Navarro",
+     "tipo": "respuesta",
+     "texto": "De los dos. El del móvil ya está ahí; la pregunta es qué hace la escuela con él. Si lo ignora, queda el chat sin límites; si lo integra, el mismo motor con salvaguardas mitiga el daño en gran parte [3311]. Ahí está el balance."
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 3,
+   "key": "intro_contra",
+   "nombre": "Exposición inicial de Ágora (en contra)",
+   "seg": 240,
+   "equipo": "contra",
+   "tipo": "intro",
+   "rol": "introductor",
+   "nota": {
+    "de": "Íñigo Saldaña",
+    "para": "Clara Benlloch",
+    "texto": "Clara: Lucía concedió que en la cocina no hay profesora y que aprender es «lo que sabe después, sin ella». Úsalo en la regla de peso: ¿qué queda cuando se llevan la grúa? Ojo, admite que el chat sin límites daña [3311] y que es el que ya hay en el móvil. Juzgamos la IA real, no el tutor ideal. Sin refutar todavía."
+   },
+   "turnos": [
+    {
+     "equipo": "contra",
+     "rol": "introductor",
+     "nombre": "Clara Benlloch",
+     "tipo": "discurso",
+     "texto": "Hace casi dos mil años, Quintiliano, un maestro de Calahorra, dejó a los niños una frase para practicar: «Milón, que se había acostumbrado a llevar un ternero, llevaba un toro». Milón, el luchador griego, se echaba cada día un ternero a hombros. El ternero crecía, y Milón con él, hasta que una mañana era un toro, y Milón seguía pudiendo. Ahora imaginad que le prestan una grúa. El ternero llega a su sitio sin una gota de sudor. Pero el día que se llevan la grúa, Milón no puede ni con el ternero.\n\nMuy buenas, señoras y señores del jurado, compañeros de Tribuna. Esa grúa tiene hoy nombre: inteligencia artificial.\n\nLa pregunta dice «es», no «podría ser», así que juzgamos la IA que hay hoy. Le pregunté a Lucía si hablaba del tutor escolar o del ChatGPT del móvil, y respondió «de los dos». Juzguemos los dos.\n\nHablamos, como la carta, de la IA generativa, y de un sistema educativo que enseña, acredita lo aprendido y protege a los menores. Será beneficiosa si lo deja mejor en esas tres tareas, en las aulas y las cocinas de verdad.\n\nPara pesar cada choque, una sola pregunta: ¿qué queda en el alumno cuando se llevan la grúa? Lucía coincide: el alumno avanza, nos dijo, «por lo que sabe después, sin ella: eso es aprender». Concedemos que con la máquina el trabajo sale mejor, pero la escuela no existe para que salgan trabajos, sino alumnos que saben. Y un daño probado pesa más que un beneficio prometido.\n\nPor eso sostenemos que la IA no es hoy beneficiosa para el sistema educativo, porque le quita al alumno el esfuerzo que le hace aprender, al sistema la capacidad de acreditar quién ha aprendido y a los menores la protección que les debe la escuela.\n\nPrimero, cómo se enseña, porque la fricción es el aprendizaje. Lo midió un ensayo con casi mil alumnos de instituto, publicado por la Academia de Ciencias de Estados Unidos [3151]. Practicando matemáticas con una versión que imitaba a ChatGPT, sacaban casi la mitad más de nota. Pero al quitársela, sacaron un diecisiete por ciento menos que quienes nunca la tuvieron, como bajar de un seis a un cinco. Y en el mismo ensayo, con un tutor diseñado para proteger el aprendizaje, no aprendieron más que sin IA, aunque creyeron que sí [3163].\n\nSegundo, cómo se evalúa, porque un sistema que no puede certificar no puede educar. En una universidad británica [3156] colaron exámenes hechos por IA entre los de los alumnos. Más de nueve de cada diez pasaron sin que nadie lo notara, y con mejor nota. ¿Y los detectores? Según un estudio de Stanford [3157], marcan como hechas por IA seis de cada diez redacciones en inglés de no nativos. La IA vacía el título, y su remedio señala en falso a quien escribe en otra lengua.\n\nTercero, quién enseña, porque es una herramienta de adultos en manos de menores. Lucía fue honesta: «En la cocina no está la profesora, lo concedo». A esa hora acompaña al alumno la máquina, y la UNESCO advierte [3159] de que la mayoría de estas aplicaciones están pensadas para adultos. El daño ya tiene nombre: en Almendralejo, un juzgado declaró responsables a quince menores de fabricar con IA desnudos falsos de chicas [3160]. ¿Y la mano de la profesora? Tres de cada cuatro profesores de secundaria españoles dicen no saber enseñar con IA [3158].\n\nNo deja enseñar, no deja acreditar y no deja proteger. Milón no se hizo fuerte a pesar del ternero, sino gracias a él. Esa es la escuela que defendemos: la que deja que cada alumno cargue con su ternero, también a las once y veinte, hasta que un día pueda con el toro."
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 4,
+   "key": "preguntas_contra",
+   "nombre": "Examen cruzado a Ágora (en contra)",
+   "seg": 120,
+   "equipo": "contra",
+   "tipo": "preguntas",
+   "rol": "introductor",
+   "turnos": [
+    {
+     "equipo": "favor",
+     "rol": "conclusor",
+     "nombre": "Rubén Sempere",
+     "tipo": "pregunta",
+     "texto": "Habéis dicho que un daño probado pesa más que un beneficio prometido. Los ensayos de Nigeria y Stanford que citó Lucía, ¿son para vosotros beneficio probado o prometido?",
+     "manos": [
+      {
+       "equipo": "favor",
+       "rol": "introductor",
+       "nombre": "Lucía Navarro",
+       "pregunta": "En ese ensayo de la Academia de Ciencias, al quitarles la IA, quienes habían usado el tutor diseñado para proteger el aprendizaje, ¿sacaron menos nota que quienes nunca la tuvieron?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "conclusor",
+       "nombre": "Rubén Sempere",
+       "pregunta": "Habéis dicho que un daño probado pesa más que un beneficio prometido. Los ensayos de Nigeria y Stanford que citó Lucía, ¿son para vosotros beneficio probado o prometido?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "refutador1",
+       "nombre": "Adrián Pastor",
+       "pregunta": "¿Qué propone Ágora: que la escuela retire la IA de las aulas o que enseñe a usarla con límites?"
+      }
+     ]
+    },
+    {
+     "equipo": "contra",
+     "rol": "introductor",
+     "nombre": "Clara Benlloch",
+     "tipo": "respuesta",
+     "texto": "Probado, lo concedemos, pero para herramientas hechas a medida, no para el ChatGPT que el alumno lleva en el móvil, cuyo daño al quitárselo también está probado [3151]. Y en Nigeria ganaron sobre todo los de mejores notas y más nivel socioeconómico [3164]."
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador1",
+     "nombre": "Adrián Pastor",
+     "tipo": "pregunta",
+     "texto": "En vuestra escuela, a las once y veinte, Aitana no tiene academia ni profesora en la cocina. ¿Quién la ayuda a cargar el ternero?",
+     "manos": [
+      {
+       "equipo": "favor",
+       "rol": "introductor",
+       "nombre": "Lucía Navarro",
+       "pregunta": "En el ensayo de la Academia de Ciencias que citaste, los alumnos del tutor diseñado para proteger el aprendizaje, al quitárselo, ¿sacaron menos nota que quienes nunca tuvieron IA?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "refutador1",
+       "nombre": "Adrián Pastor",
+       "pregunta": "En vuestra escuela, a las once y veinte, Aitana no tiene academia ni profesora en la cocina. ¿Quién la ayuda a cargar el ternero?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "refutador2",
+       "nombre": "Nerea Gil",
+       "pregunta": "Lo de Almendralejo, ¿pasó con una herramienta que eligió la escuela o fuera del aula, con aplicaciones que los menores ya tenían en el móvil?"
+      }
+     ]
+    },
+    {
+     "equipo": "contra",
+     "rol": "introductor",
+     "nombre": "Clara Benlloch",
+     "tipo": "respuesta",
+     "texto": "Esa noche, su propio esfuerzo; por la mañana, su profesora. El tutor con salvaguardas, en el ensayo de la Academia de Ciencias, no dejó más aprendizaje que no tener IA [3163]. A Aitana no le falta una grúa, sino tiempo de su profesora."
+    },
+    {
+     "equipo": "favor",
+     "rol": "introductor",
+     "nombre": "Lucía Navarro",
+     "tipo": "pregunta",
+     "texto": "En el ensayo de la Academia de Ciencias, al quitarles el tutor con salvaguardas, ¿esos alumnos sacaron menos nota que quienes nunca tuvieron IA, o lo mismo?",
+     "manos": [
+      {
+       "equipo": "favor",
+       "rol": "introductor",
+       "nombre": "Lucía Navarro",
+       "pregunta": "En el ensayo de la Academia de Ciencias, al quitarles el tutor con salvaguardas, ¿esos alumnos sacaron menos nota que quienes nunca tuvieron IA, o lo mismo?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "refutador2",
+       "nombre": "Nerea Gil",
+       "pregunta": "Ese tres de cada cuatro profesores que dicen no saber enseñar con IA, ¿son todos los docentes de secundaria o los que todavía no la usan?"
+      }
+     ]
+    },
+    {
+     "equipo": "contra",
+     "rol": "introductor",
+     "nombre": "Clara Benlloch",
+     "tipo": "respuesta",
+     "texto": "Lo mismo, lo concedo: con el tutor el daño prácticamente desapareció, pero no hubo mejora [3163]. En su mejor versión, la IA empata con no tenerla, y aun así creyeron haber rendido mejor. Con uno que imitaba a ChatGPT, sacaron un diecisiete por ciento menos [3151]."
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador2",
+     "nombre": "Nerea Gil",
+     "tipo": "pregunta",
+     "texto": "En Almendralejo, ¿esos quince menores usaron una herramienta que les dio la escuela o una aplicación que encontraron por su cuenta, fuera de ella?",
+     "manos": [
+      {
+       "equipo": "favor",
+       "rol": "refutador2",
+       "nombre": "Nerea Gil",
+       "pregunta": "En Almendralejo, ¿esos quince menores usaron una herramienta que les dio la escuela o una aplicación que encontraron por su cuenta, fuera de ella?"
+      }
+     ]
+    },
+    {
+     "equipo": "contra",
+     "rol": "introductor",
+     "nombre": "Clara Benlloch",
+     "tipo": "respuesta",
+     "texto": "Por su cuenta, fuera de la escuela, lo concedo. Pero Lucía aceptó juzgar también la IA del móvil, y esa llega a los menores sin filtro. Integrarla cuando tres de cada cuatro profesores dicen no saber enseñar con ella [3158] es normalizarla sin protegerlos."
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 5,
+   "key": "ref1_favor",
+   "nombre": "Primera refutación de Tribuna (a favor)",
+   "seg": 300,
+   "equipo": "favor",
+   "tipo": "refutacion",
+   "rol": "refutador1",
+   "nota": {
+    "de": "Lucía Navarro",
+    "para": "Adrián Pastor",
+    "texto": "Clara concedió: con tutor con salvaguardas, al quitarlo, ningún daño [3163]; el daño es del chat sin límites, que la escuela que integra evita. Su criterio «qué queda sin grúa» es el nuestro. Almendralejo: fuera de la escuela, concedido. No respondió quién ayuda a Aitana esa noche."
+   },
+   "turnos": [
+    {
+     "equipo": "favor",
+     "rol": "refutador1",
+     "nombre": "Adrián Pastor",
+     "tipo": "discurso",
+     "texto": "«Esa noche, su propio esfuerzo.» Eso respondió Clara cuando le pregunté por Aitana a las once y veinte. Pongámosle cara. Aitana lleva cuarenta minutos con el mismo problema: esfuerzo ya ha puesto. En la escuela de Ágora se acuesta sin entenderlo, y su compañera lo repasó esa tarde en la academia. El esfuerzo, para quien no puede pagar; la ayuda, para quien sí.\n\nMuy buenas, jurado y compañeros de Ágora. Respondo a la grúa, al título y a los menores de Clara, y luego reconstruyo nuestro caso.\n\nPrimero, la grúa. Aceptamos su vara: cuenta lo que queda en el alumno cuando se la llevan. Pero una grúa carga el ternero por ti, y un entrenador te corrige la espalda y te dice «otra vez». El tutor de Aitana no le dio la solución, le preguntó qué había probado. Eso no es una grúa. Y Clara lo concedió: al quitarles el tutor con salvaguardas, esos alumnos sacaron lo mismo que quienes nunca tuvieron IA. Según ese ensayo en PNAS [3311], el daño venía del chat sin límites, y las salvaguardas del tutor lo mitigaron en gran parte. Mismo motor, otro resultado. ¿Un empate? La ganancia se midió en otros sitios. En institutos públicos de Nigeria, seis semanas de tutoría guiada por profesores valieron lo que allí se avanza en año y medio o dos de escuela [3301]. Y en Harvard, universitarios con un tutor bien diseñado aprendieron más y en menos tiempo que en una clase de aprendizaje activo [3303]. La diferencia la pone la escuela. Sí, adelante."
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador2",
+     "nombre": "Marta Quiles",
+     "tipo": "interpelacion",
+     "texto": "Decís que el daño venía del chat sin límites. Ese es el ChatGPT que Aitana lleva en el móvil, y Lucía dijo juzgar «los dos». ¿Ese suma o resta?",
+     "manos": [
+      {
+       "equipo": "contra",
+       "rol": "refutador2",
+       "nombre": "Marta Quiles",
+       "pregunta": "Decís que el daño venía del chat sin límites. Ese es el ChatGPT que Aitana lleva en el móvil, y Lucía dijo juzgar «los dos». ¿Ese suma o resta?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "refutador1",
+       "nombre": "Íñigo Saldaña",
+       "pregunta": "Lo de Harvard y Nigeria, ¿mide lo que el alumno supo hacer después sin la IA, como pidió Lucía, o lo que hizo teniéndola delante?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "conclusor",
+       "nombre": "Joaquín Ferrándiz",
+       "pregunta": "Esas salvaguardas que cambian el resultado, ¿quién las pone hoy en las aulas españolas, si tres de cada cuatro profesores de secundaria dicen no saber enseñar con IA?"
+      }
+     ]
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador1",
+     "nombre": "Adrián Pastor",
+     "tipo": "respuesta",
+     "texto": "Sin límites, resta; lo concedo, lo midió PNAS [3311]. Pero ese chat ya está en el móvil, no lo trae la escuela. Si lo ignora, es lo único que tiene Aitana; si lo integra, le da el mismo motor con salvaguardas."
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador1",
+     "nombre": "Adrián Pastor",
+     "tipo": "discurso",
+     "texto": "La escuela que no la integra no apaga ese móvil.\n\nSegundo, el título. Clara dice que la IA lo vacía. Pero copiar no lo inventó ChatGPT. Según Stanford [3312], en institutos de Estados Unidos seis o siete de cada diez alumnos ya admitían haber copiado en el último mes antes de que existiera, y en 2023 la cifra se mantuvo o bajó un poco. El problema de fondo no es la herramienta, sino evaluar solo lo que se entrega. Por eso la OCDE aconseja poner el acento en el proceso [3310]: la profesora que saca a Aitana a la pizarra y le pide que explique, en voz alta, cómo llegó. ¿Detectores? Tampoco los proponemos.\n\nTercero, los menores. Lo de Almendralejo es terrible, y Clara le concedió a Nerea que ocurrió fuera de la escuela, por su cuenta. Dejar la IA fuera del aula no habría protegido a esas chicas. Y si estas aplicaciones están pensadas para adultos, como recordaba Clara con la UNESCO, lo sensato es que la escuela elija una pensada para el alumno. ¿Y la profesora que no sabe usarla? Falta formación, lo concedo. Pero hoy, no mañana, uno de cada tres docentes de secundaria en España ya la usa en el aula [3305], y formar al resto es tarea del sistema educativo, el de la pregunta. Sí, adelante."
+    },
+    {
+     "equipo": "contra",
+     "rol": "conclusor",
+     "nombre": "Joaquín Ferrándiz",
+     "tipo": "interpelacion",
+     "texto": "Decís que lo sensato es que la escuela elija una IA pensada para el alumno. ¿Cuál de vuestros datos mide a alumnos españoles aprendiendo más con ella?",
+     "manos": [
+      {
+       "equipo": "contra",
+       "rol": "introductor",
+       "nombre": "Clara Benlloch",
+       "pregunta": "Vuestro dato de Stanford mide alumnos que admiten copiar. ¿Mide también cuántas copias pasaban sin que nadie lo notara, como los más de nueve de cada diez exámenes hechos por IA?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "refutador1",
+       "nombre": "Íñigo Saldaña",
+       "pregunta": "Uno de cada tres docentes de secundaria ya la usa en el aula. ¿Ese dato mide que sus alumnos aprenden más, o solo que la usan?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "conclusor",
+       "nombre": "Joaquín Ferrándiz",
+       "pregunta": "Decís que lo sensato es que la escuela elija una IA pensada para el alumno. ¿Cuál de vuestros datos mide a alumnos españoles aprendiendo más con ella?"
+      }
+     ]
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador1",
+     "nombre": "Adrián Pastor",
+     "tipo": "respuesta",
+     "texto": "Ninguno mide alumnos españoles, lo concedo; tampoco el de la Academia de Ciencias que cita Clara. Lo español es la necesidad: casi la mitad recibe clases particulares [3307]. Y en institutos públicos de Nigeria, ese diseño funcionó [3301]."
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador1",
+     "nombre": "Adrián Pastor",
+     "tipo": "discurso",
+     "texto": "Ahora pesemos. Clara dijo que un daño probado pesa más que un beneficio prometido. Pero a Rubén le concedió que Nigeria y Stanford son beneficio probado, en herramientas hechas a medida. Justo las que pedimos que elija la escuela. Y su daño probado, el del chat sin límites, prácticamente desapareció con un tutor; también lo concedió. Con su vara, la balanza cae de nuestro lado.\n\nY con la nuestra, mirad a quien se queda atrás. Clara dice que a Aitana le falta tiempo de su profesora. Eso devuelve la IA: en Inglaterra, los profesores de ciencias que prepararon sus clases con ChatGPT tardaron casi un tercio menos [3304]. Sin ella, Marta no lo recupera, y Hugo sigue con la duda.\n\n«Esa noche, su propio esfuerzo», dijo Clara. Aitana ya llevaba cuarenta minutos. No le faltaba esfuerzo. Le faltaba alguien que le dijera «otra vez». Eso no es una grúa: es un entrenador."
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 6,
+   "key": "ref1_contra",
+   "nombre": "Primera refutación de Ágora (en contra)",
+   "seg": 300,
+   "equipo": "contra",
+   "tipo": "refutacion",
+   "rol": "refutador1",
+   "nota": {
+    "de": "Clara Benlloch",
+    "para": "Íñigo Saldaña",
+    "texto": "Adrián concedió dos cosas: el chat sin límites «resta» (PNAS), y es el del móvil que Lucía aceptó juzgar; y «ninguno mide alumnos españoles». Insiste en que integrar el tutor no apaga el chat del móvil. Preparar clases más rápido no prueba que el alumno aprenda más. Que el tutor empata no es lo mismo que «beneficio»."
+   },
+   "turnos": [
+    {
+     "equipo": "contra",
+     "rol": "refutador1",
+     "nombre": "Íñigo Saldaña",
+     "tipo": "discurso",
+     "texto": "«Eso no es una grúa: es un entrenador.» Así cerraba Adrián, y acepto la imagen. Pero a un entrenador se le juzga por una sola cosa: por lo que levanta su atleta el día de la prueba, cuando él se queda en la grada.\n\nMuy buenas, jurado y compañeros de Tribuna. Tres puntos: primero, qué deja de verdad ese entrenador; segundo, por qué los cuarenta minutos de Aitana no son un estorbo, sino el aprendizaje mismo; y tercero, qué miden Nigeria y Harvard.\n\nPrimero, el entrenador. Volvamos al ensayo que ambos equipos hemos citado, el de la Academia de Ciencias, con casi mil alumnos de instituto, que midió lo que quedaba al retirar las dos herramientas. Del chat que imitaba a ChatGPT, Adrián nos ha dicho: «Sin límites, resta; lo concedo». Resta, sí: al quitárselo, esos alumnos sacaron un diecisiete por ciento menos que quienes nunca lo tuvieron [3151]. ¿Y el tutor con salvaguardas, su entrenador? Sus alumnos no sacaron más nota que quienes practicaron sin IA, pero creyeron que habían rendido claramente mejor [3163]. Fijaos: un entrenador cuyo atleta no levanta más que quien entrenó solo, pero sale convencido de que es más fuerte, no es un entrenador; es un espejo de probador.\n\nY Adrián añadía: «La escuela que no la integra no apaga ese móvil». Cierto. Y la que la integra, tampoco. El chat que resta sigue en el bolsillo; la escuela solo añade un tutor que empata. Un daño que se queda y un empate que llega no suman un beneficio. Sí, adelante."
+    },
+    {
+     "equipo": "favor",
+     "rol": "introductor",
+     "nombre": "Lucía Navarro",
+     "tipo": "interpelacion",
+     "texto": "Clara dijo que un daño probado pesa más que un beneficio prometido. Si con el tutor el daño prácticamente desapareció, ¿qué daño probado añade la escuela que lo integra?",
+     "manos": [
+      {
+       "equipo": "favor",
+       "rol": "refutador1",
+       "nombre": "Adrián Pastor",
+       "pregunta": "Concedéis que el chat sigue en el bolsillo. Si Aitana usa el tutor de la escuela en vez del chat, ¿no pasa de sacar un diecisiete por ciento menos a sacar lo mismo [3311]?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "introductor",
+       "nombre": "Lucía Navarro",
+       "pregunta": "Clara dijo que un daño probado pesa más que un beneficio prometido. Si con el tutor el daño prácticamente desapareció, ¿qué daño probado añade la escuela que lo integra?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "refutador2",
+       "nombre": "Nerea Gil",
+       "pregunta": "Aitana ya llevaba cuarenta minutos de esfuerzo. Esa noche, en vuestra escuela, ¿qué tiene a mano además del chat del bolsillo que vosotros decís que resta?"
+      }
+     ]
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador1",
+     "nombre": "Íñigo Saldaña",
+     "tipo": "respuesta",
+     "texto": "Uno, del mismo ensayo: con el tutor creyeron haber rendido claramente mejor, y no era así [3163]. Una escuela que regala falsa confianza. Y aunque no añadiera ninguno, «beneficiosa» exige sumar, y evitar un daño no es sumar."
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador1",
+     "nombre": "Íñigo Saldaña",
+     "tipo": "discurso",
+     "texto": "Lucía me pedía un daño y se lo he dado, pero recordad que quien tiene que probar es quien dice «beneficiosa». Recapitulo el primer punto: el chat del bolsillo resta, el tutor de la escuela empata, y restar más empatar no da un beneficio.\n\nSegundo, los cuarenta minutos de Aitana. Adrián nos decía: «No le faltaba esfuerzo». Tiene razón, y por eso mismo estaba aprendiendo. Esos cuarenta minutos no son el obstáculo entre Aitana y la ecuación; son su ternero. En un ensayo alemán con universitarios [3152], quienes investigaron con ChatGPT notaron menos carga mental que quienes buscaron en Google, y razonaron y argumentaron peor. Menos sudor, menos músculo. La OCDE, este mismo año, le pone nombre [3154]: el espejismo de la falsa maestría, un trabajo brillante que tapa una habilidad que no ha llegado. ¿Y si a las doce menos cuarto Aitana sigue atascada? Entonces se acuesta con una pregunta bien hecha y por la mañana se la lleva a su profesora. Eso no es dejarla sola; eso es la escuela.\n\nTercero, qué miden Nigeria y Harvard. Adrián trae Nigeria para hablar de quien se queda atrás. Según la OCDE [3164], allí se beneficiaron sobre todo los alumnos con mejores notas previas y de familias con más recursos. Dicho de otra forma, ganó más la compañera de pupitre que Aitana. Sí, adelante."
+    },
+    {
+     "equipo": "favor",
+     "rol": "conclusor",
+     "nombre": "Rubén Sempere",
+     "tipo": "interpelacion",
+     "texto": "Decís que Aitana se lleva su pregunta a la profesora por la mañana. Pero esa mañana no levantó la mano. ¿Qué ofrece vuestra escuela al alumno que no se atreve a preguntar?",
+     "manos": [
+      {
+       "equipo": "favor",
+       "rol": "refutador2",
+       "nombre": "Nerea Gil",
+       "pregunta": "En Nigeria, los alumnos con peores notas previas, ¿mejoraron menos que los demás o no mejoraron? Y en Stanford, ¿quién ganó más: los alumnos de los tutores peor valorados [3302]?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "conclusor",
+       "nombre": "Rubén Sempere",
+       "pregunta": "Decís que Aitana se lleva su pregunta a la profesora por la mañana. Pero esa mañana no levantó la mano. ¿Qué ofrece vuestra escuela al alumno que no se atreve a preguntar?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "refutador1",
+       "nombre": "Adrián Pastor",
+       "pregunta": "Ese ensayo alemán con universitarios, ¿medía un tutor que no da la solución o ChatGPT sin límites, usado para buscar información?"
+      }
+     ]
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador1",
+     "nombre": "Íñigo Saldaña",
+     "tipo": "respuesta",
+     "texto": "Una profesora que no espera a la mano levantada: pasa por su mesa y mira su cuaderno. Y vuestro tutor no la sustituye: según Lucía, es la profesora quien «mañana verá en qué paso se perdió Aitana». Quien ayuda sigue siendo ella."
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador1",
+     "nombre": "Íñigo Saldaña",
+     "tipo": "discurso",
+     "texto": "Esto nos devuelve al tercer punto, con la regla de Tribuna, la del alumno que se queda atrás. En Nigeria ganó más quien iba por delante, y según la misma OCDE, con menos efecto que la media de los tutores automáticos anteriores a la IA generativa [3164]. ¿Y Harvard? Universitarios con un tutor hecho a propósito, no Aitana con el móvil a las once y veinte.\n\nRecapitulo. El chat del bolsillo resta y el tutor de la escuela empata; los cuarenta minutos de Aitana no son su estorbo, sino su ternero; y los mejores datos de Tribuna hablan de otros alumnos y otras herramientas.\n\nAdrián ofrecía un entrenador. Pero el día de la prueba el entrenador se queda en la grada, y Milón solo puede con lo que ha cargado cada mañana. Dejad que Aitana cargue esta noche con su ternero, porque el día del toro no habrá grúa, ni entrenador, ni pantalla: solo ella."
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 7,
+   "key": "ref2_favor",
+   "nombre": "Segunda refutación de Tribuna (a favor)",
+   "seg": 300,
+   "equipo": "favor",
+   "tipo": "refutacion",
+   "rol": "refutador2",
+   "nota": {
+    "de": "Adrián Pastor",
+    "para": "Nerea Gil",
+    "texto": "Íñigo: «evitar un daño no es sumar». Pero Clara concedió que Nigeria y Stanford son beneficio probado: súmalos. No respondió al tiempo de Marta (un tercio menos [3304]) ni a Hugo. Su «pasa por su mesa» pide un tiempo que la IA libera. No digas que en Nigeria ganaron más los rezagados."
+   },
+   "turnos": [
+    {
+     "equipo": "favor",
+     "rol": "refutador2",
+     "nombre": "Nerea Gil",
+     "tipo": "discurso",
+     "texto": "«Se acuesta con una pregunta bien hecha y por la mañana se la lleva a su profesora.» Así resolvía Íñigo la noche de Aitana, y ojalá fuera tan sencillo. Pero Aitana es justo la niña que esa mañana no levantó la mano. Íñigo tiene respuesta, una profesora que pase por su mesa, y luego os enseño de dónde sale el tiempo para eso.\n\nMuy buenas, jurado y compañeros de Ágora. Ordeno este turno en los tres choques que abrió Íñigo: si la IA suma o solo empata, si los cuarenta minutos de Aitana son su ternero y a quién llega la ayuda.\n\nPrimer choque, ¿suma o empata? Íñigo dice que el chat del bolsillo resta, que el tutor de la escuela empata y que evitar un daño no es sumar. La primera mitad la suscribo entera: el chat sin límites resta, y Lucía lo reconoció desde el examen cruzado [3311]. Pero a su cuenta le falta una columna. Clara le concedió a Rubén que Nigeria y Stanford son beneficio probado, en herramientas hechas a medida, justo las que pedimos. Y eso ya no es evitar un daño: es sumar. Fijaos en Stanford, porque responde a su entrenador en la grada. Allí la IA no la tenía el alumno, la tenía el tutor. Y en comunidades desatendidas, los alumnos de los tutores peor valorados fueron los que más mejoraron [3302]. Nadie le cargó el ternero a nadie: el entrenador, con ayuda, corrigió mejor, y el atleta levantó más. Eso no es un espejo de probador. Sí, adelante."
+    },
+    {
+     "equipo": "contra",
+     "rol": "conclusor",
+     "nombre": "Joaquín Ferrándiz",
+     "tipo": "interpelacion",
+     "texto": "Sumáis una columna. Con el tutor con salvaguardas, los alumnos creyeron rendir mejor sin hacerlo [3163]. Esa falsa confianza, ¿la ponéis en la columna que suma o en la que resta?",
+     "manos": [
+      {
+       "equipo": "contra",
+       "rol": "introductor",
+       "nombre": "Clara Benlloch",
+       "pregunta": "En Stanford, decís, la IA no la tenía el alumno, la tenía el tutor. ¿Concedéis entonces que lo que suma es la IA en manos del adulto, no en el móvil del menor?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "refutador1",
+       "nombre": "Íñigo Saldaña",
+       "pregunta": "Según la OCDE, en Nigeria ganaron sobre todo los alumnos con mejores notas y más recursos [3164]. Con vuestra regla, ¿ese beneficio llegó a Aitana o a su compañera de pupitre?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "conclusor",
+       "nombre": "Joaquín Ferrándiz",
+       "pregunta": "Sumáis una columna. Con el tutor con salvaguardas, los alumnos creyeron rendir mejor sin hacerlo [3163]. Esa falsa confianza, ¿la ponéis en la columna que suma o en la que resta?"
+      }
+     ]
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador2",
+     "nombre": "Nerea Gil",
+     "tipo": "respuesta",
+     "texto": "En la que resta, lo concedo. Pero pesadla: es una creencia, no una nota peor, y se corrige evaluando el proceso, como pide la OCDE [3310], con Aitana explicando en la pizarra. Stanford y Nigeria siguen en la que suma."
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador2",
+     "nombre": "Nerea Gil",
+     "tipo": "discurso",
+     "texto": "Gracias, Joaquín. Así que, con la columna que faltaba, queda un riesgo que se corrige en la pizarra frente a dos beneficios que Ágora ha concedido. Eso no es empatar: es sumar.\n\nSegundo choque, los cuarenta minutos. Íñigo los llama el ternero de Aitana, y en el fondo tiene razón: sin esfuerzo no se aprende. Pero Milón no empezó cargando un toro, sino un ternero que podía levantar. Cuando lo que tienes delante pesa más que tú, no ganas músculo: te lesionas o lo dejas. Y Aitana llevaba cuarenta minutos ante un ternero que no se movía.\n\nEl tutor no le quitó ese esfuerzo: le preguntó qué había probado y le pidió otro intento. El sudor siguió siendo suyo. Por eso el ensayo alemán de Íñigo no retrata a Aitana: allí se usaba ChatGPT tal cual, el chat que da la respuesta hecha. Y la OCDE lo dice claro [3310]: falla la herramienta que da la solución directa, y promete más la que sigue un modelo pedagógico que el chatbot de uso general. El espejismo de la falsa maestría es cosa de la grúa, no del entrenador.\n\nTercer choque, a quién llega la ayuda, que es la pregunta más seria que nos ha hecho Íñigo. Sí, adelante."
+    },
+    {
+     "equipo": "contra",
+     "rol": "introductor",
+     "nombre": "Clara Benlloch",
+     "tipo": "interpelacion",
+     "texto": "En Stanford, decís, la IA la tenía el tutor, no el alumno. ¿Concedéis que vuestro beneficio probado es la IA en manos del docente, no la de Aitana sola en la cocina?",
+     "manos": [
+      {
+       "equipo": "contra",
+       "rol": "introductor",
+       "nombre": "Clara Benlloch",
+       "pregunta": "En Stanford, decís, la IA la tenía el tutor, no el alumno. ¿Concedéis que vuestro beneficio probado es la IA en manos del docente, no la de Aitana sola en la cocina?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "refutador2",
+       "nombre": "Marta Quiles",
+       "pregunta": "Habéis concedido que el chat sin límites resta. A las once y veinte, si Aitana abre el del móvil y no el de la escuela, ¿quién se lo impide?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "refutador1",
+       "nombre": "Íñigo Saldaña",
+       "pregunta": "Decís que la falsa confianza se corrige evaluando el proceso. ¿Qué dato vuestro mide que, haciéndolo, esos alumnos aprendan más que sin IA?"
+      }
+     ]
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador2",
+     "nombre": "Nerea Gil",
+     "tipo": "respuesta",
+     "texto": "En Stanford, sí: es nuestra tesis, en manos de un docente [3302]. Pero en Nigeria y en Harvard lo usaba el alumno, con un tutor diseñado para enseñar [3301][3303]. Y esa mano llega a la cocina: el tutor de Aitana lo eligió su profesora."
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador2",
+     "nombre": "Nerea Gil",
+     "tipo": "discurso",
+     "texto": "Gracias, Clara. Vuelvo al tercer choque, a quién llega la ayuda. En Nigeria ganó más quien ya iba por delante, lo concedo. Pero la brecha de hoy son las clases particulares, que recibe casi la mitad de los alumnos [3307] y Aitana no puede pagar. Y en Stanford, con alumnos de comunidades desatendidas, mejoraron más los de los tutores peor valorados [3302].\n\nY la profesora que pasa por su mesa necesita tiempo, justo el que la IA le devuelve a Marta: casi un tercio menos preparando clases [3304]. Ágora no ha respondido a eso, ni a Hugo.\n\nRecapitulo. La IA guiada suma, no empata; el esfuerzo sigue siendo de Aitana, y la ayuda llega a quien no podía pagarla. Íñigo decía que el día del toro solo estará ella. Es verdad, y por eso importa quién le dijo «otra vez» cada noche hasta ese día. Ágora le ofrece esperar a la mañana. Nosotros, que a las once y veinte no esté sola."
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 8,
+   "key": "ref2_contra",
+   "nombre": "Segunda refutación de Ágora (en contra)",
+   "seg": 300,
+   "equipo": "contra",
+   "tipo": "refutacion",
+   "rol": "refutador2",
+   "nota": {
+    "de": "Íñigo Saldaña",
+    "para": "Marta Quiles",
+    "texto": "Nerea dice que no respondimos al tiempo de Marta [3304] ni a Hugo: contesta a los dos. Aprovecha sus concesiones: la falsa confianza «resta», y Stanford fue «en manos de un docente», no Aitana sola. Ese empate no da una suma. No digas «nunca»."
+   },
+   "turnos": [
+    {
+     "equipo": "contra",
+     "rol": "refutador2",
+     "nombre": "Marta Quiles",
+     "tipo": "discurso",
+     "texto": "«Nosotros, que a las once y veinte no esté sola.» Así cerraba Nerea, y es una promesa hermosa. Pero fijaos en quién se queda con Aitana. La profesora no, porque Lucía fue clara: «En la cocina no está la profesora, lo concedo». Se queda una máquina. Y la cuestión no es si Aitana tiene compañía, sino qué le deja esa compañía cuando se apaga la pantalla.\n\nMuy buenas, jurado y compañeros de Tribuna. Ordeno mi turno en tres choques: si la IA suma o empata; a quién llega la ayuda, con el tiempo de la profesora y con Hugo, que Nerea echaba en falta; y qué certifica y a quién protege hoy la escuela.\n\nPrimer choque, ¿suma o empata? Nerea decía que a nuestra cuenta le faltaba una columna. Repasémosla. Stanford es la IA, cito a Nerea, «en manos de un docente», no la de Aitana sola en la cocina. En Nigeria, también lo concedió, ganó más quien ya iba por delante. Y Harvard eran universitarios. Para Aitana, a las once y veinte, queda el tutor con salvaguardas que Adrián llamó entrenador. Con ese tutor, los alumnos no sacaron más nota en el examen que quienes practicaron sin IA, pero creyeron haber rendido claramente mejor [3163]. Nerea nos decía: «El espejismo de la falsa maestría es cosa de la grúa, no del entrenador». Pues en ese ensayo el espejismo lo puso el entrenador, y Nerea sabe en qué columna va: «En la que resta, lo concedo».\n\nUn empate y una resta. Eso, Nerea, no es sumar. Sí, adelante."
+    },
+    {
+     "equipo": "favor",
+     "rol": "conclusor",
+     "nombre": "Rubén Sempere",
+     "tipo": "interpelacion",
+     "texto": "Clara me concedió que Nigeria y Stanford son beneficio probado. ¿Lo mantenéis, o lo retiráis ahora?",
+     "manos": [
+      {
+       "equipo": "favor",
+       "rol": "conclusor",
+       "nombre": "Rubén Sempere",
+       "pregunta": "Clara me concedió que Nigeria y Stanford son beneficio probado. ¿Lo mantenéis, o lo retiráis ahora?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "introductor",
+       "nombre": "Lucía Navarro",
+       "pregunta": "Stanford es la IA en manos de un docente, que es justo nuestra tesis. Ahí, ¿los alumnos de los tutores peor valorados aprendieron más, sí o no? [3302]"
+      },
+      {
+       "equipo": "favor",
+       "rol": "refutador1",
+       "nombre": "Adrián Pastor",
+       "pregunta": "Vuestra resta es que creyeron rendir mejor. Con ese tutor, ¿sacaron peor nota que quienes no usaron IA, sí o no?"
+      }
+     ]
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador2",
+     "nombre": "Marta Quiles",
+     "tipo": "respuesta",
+     "texto": "Lo mantenemos, con su límite: en Stanford la IA la tenía el tutor, y en Nigeria ganó sobre todo quien iba por delante [3164]. Beneficio probado, sí, pero para otras manos y otros alumnos, no para Aitana sola."
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador2",
+     "nombre": "Marta Quiles",
+     "tipo": "discurso",
+     "texto": "Y esto nos lleva al segundo choque, a quién llega la ayuda. Nerea decía que la brecha de hoy son las clases particulares, y Adrián lo resumió con honestidad: «Lo español es la necesidad». La necesidad, sí; el remedio, no. Según la OCDE, en Nigeria se beneficiaron sobre todo los que ya iban por delante, y otro tutor con ChatGPT ensanchó la distancia entre los que más sabían y los que menos [3164]. Prometíais un profesor particular para Aitana, y se lo llevó, sobre todo, su compañera de pupitre.\n\nVamos con Marta, la profesora, que yo ya tengo bastante con mi reloj. Concedemos el ahorro de tiempo. Pero escuchad cómo lo dijo Lucía: «Ese tiempo puede volver a sus alumnos». Puede. Ese dato mide cuánto tarda la profesora en preparar, no cuánto aprende Aitana. Un tiempo ahorrado es un hecho; un tiempo devuelto a Aitana, de momento, es una promesa.\n\n¿Y Hugo? Si a Hugo una herramienta concreta le ayuda, lo celebramos. Pero tener respuesta a cualquier hora no es lo mismo que aprender: el chat del bolsillo también responde a cualquier hora, y de ese Adrián nos dijo: «Sin límites, resta; lo concedo». A Hugo, como a Aitana, le preguntamos lo mismo: qué le queda cuando se apaga la pantalla. Sí, adelante."
+    },
+    {
+     "equipo": "favor",
+     "rol": "introductor",
+     "nombre": "Lucía Navarro",
+     "tipo": "interpelacion",
+     "texto": "Para el alumno que hoy solo tiene el chat del bolsillo, que según vosotros resta, ¿pasar a un tutor de la escuela que empata es ganar o perder?",
+     "manos": [
+      {
+       "equipo": "favor",
+       "rol": "introductor",
+       "nombre": "Lucía Navarro",
+       "pregunta": "Para el alumno que hoy solo tiene el chat del bolsillo, que según vosotros resta, ¿pasar a un tutor de la escuela que empata es ganar o perder?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "refutador2",
+       "nombre": "Nerea Gil",
+       "pregunta": "Íñigo dijo que vuestra profesora pasa por la mesa de Aitana y mira su cuaderno. Ese tiempo, si no sale del que la IA le ahorra preparando clases [3304], ¿de dónde sale?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "refutador1",
+       "nombre": "Adrián Pastor",
+       "pregunta": "En Stanford, con alumnos de comunidades desatendidas, mejoraron más los de los tutores peor valorados [3302]. Eso, ¿ensancha la brecha o la estrecha?"
+      }
+     ]
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador2",
+     "nombre": "Marta Quiles",
+     "tipo": "respuesta",
+     "texto": "Si lo sustituyera, dejaría de perder, lo concedo. Pero no lo sustituye: el chat sigue en el bolsillo, también en la escuela que integra. Y la pregunta no es si una IA resta menos que otra, sino si la IA suma."
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador2",
+     "nombre": "Marta Quiles",
+     "tipo": "discurso",
+     "texto": "Y el tercer choque, certificar y proteger. Adrián quería a Aitana en la pizarra, explicando cómo llegó. De acuerdo: sin pantalla, sin tutor y sin grúa. Para saber si aprendió, también Tribuna le quita la IA. Esa es nuestra regla, no la suya. Cuando se corrige solo el papel, en una universidad británica más de nueve de cada diez exámenes hechos por IA pasaron sin que nadie lo notara [3156]. ¿Y proteger? «Falta formación, lo concedo», decía Adrián. Tres de cada cuatro profesores de secundaria españoles dicen no saber enseñar con IA [3158], y a ellos les pedís que elijan por Aitana.\n\nPesad, jurado. Un tutor que empata frente a un chat que resta; un tiempo ahorrado frente a un título que no certifica; un beneficio en manos ajenas frente a un daño en las de Aitana.\n\nNerea prometía que a las once y veinte Aitana no estuviera sola. Nosotros pedimos algo más difícil: que el día del toro, sola, pueda con él."
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 9,
+   "key": "ref3_favor",
+   "nombre": "Refutación cruzada de Tribuna (a favor)",
+   "seg": 90,
+   "equipo": "favor",
+   "tipo": "cruzada",
+   "rol": "refutador2",
+   "nota": {
+    "de": "Rubén Sempere",
+    "para": "Nerea Gil",
+    "texto": "Marta concedió a Lucía: pasar del chat del bolsillo al tutor escolar es «dejar de perder». Úsalo: la escuela que integra mejora a Aitana. Y mantuvo Nigeria y Stanford como beneficio probado. Sin evidencias nuevas. No niegues la falsa confianza [3163]: ya la concediste."
+   },
+   "turnos": [
+    {
+     "equipo": "favor",
+     "rol": "refutador2",
+     "nombre": "Nerea Gil",
+     "tipo": "discurso",
+     "texto": "«Si lo sustituyera, dejaría de perder, lo concedo.» Eso respondió Marta Quiles a Lucía, y ahí se decide el debate. Cierro dos choques.\n\nPrimero, ¿suma o empata? Marta añadía que el chat sigue en el bolsillo. En las dos escuelas, sí. Pero esa noche Aitana no lo abrió: escribió al tutor que le enseñó su profesora. Clara decía que un daño probado pesa más que un beneficio prometido. Pues el daño del chat, con el tutor, prácticamente desapareció, lo concedió ella, y Marta mantuvo Stanford y Nigeria como beneficio probado. La falsa confianza resta, lo mantengo, pero es una creencia, no una nota peor, y se corrige en la pizarra, que Marta aceptó. Con su propia vara, este choque es nuestro.\n\nSegundo, ¿a quién llega la ayuda? Marta dice que Stanford es beneficio «para otras manos». Son las de quien enseña, justo donde nuestra tesis pone la IA, y allí mejoraron más los alumnos de los tutores peor valorados [3302]. Ágora concedió el tiempo ahorrado, y su propia respuesta, una profesora que pase por la mesa de Aitana, necesita ese tiempo. Sin la IA, la ayuda individual sigue siendo de quien recibe clases particulares, casi la mitad de los alumnos [3307], y a Aitana le queda esperar a la mañana.\n\nMarta pedía que el día del toro, sola, Aitana pueda con él. Nosotros también. Pero a ese día no se llega acostándose sin entenderlo, sino con alguien que a las once y veinte le diga «otra vez»."
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 10,
+   "key": "ref3_contra",
+   "nombre": "Refutación cruzada de Ágora (en contra)",
+   "seg": 90,
+   "equipo": "contra",
+   "tipo": "cruzada",
+   "rol": "refutador2",
+   "nota": {
+    "de": "Joaquín Ferrándiz",
+    "para": "Marta Quiles",
+    "texto": "Nerea dice que la falsa confianza «se corrige en la pizarra»: en la pizarra no hay IA, así que es nuestra regla. Insiste en que el chat sigue en el bolsillo y que Nigeria se lo llevó sobre todo la compañera de pupitre [3164]. No repitas datos nuevos."
+   },
+   "turnos": [
+    {
+     "equipo": "contra",
+     "rol": "refutador2",
+     "nombre": "Marta Quiles",
+     "tipo": "discurso",
+     "texto": "«Si lo sustituyera, dejaría de perder, lo concedo.» Nerea dice que ahí se decide el debate, y tiene razón, por la palabra que se salta: «si». Adrián lo reconoció: «La escuela que no la integra no apaga ese móvil». Tampoco la que la integra: el chat sigue en el bolsillo.\n\nPrimer choque, ¿suma o empata? Con el tutor, dice Nerea, el daño desapareció. Sí, y no dejó nada en su lugar [3163]: eso es empatar, no sumar. Y la falsa confianza, que la propia Nerea resta, «se corrige en la pizarra», sin pantalla y sin grúa. Un daño que se arregla quitando la IA no es un argumento a favor de la IA; es el nuestro.\n\nSegundo choque, ¿a quién llega la ayuda? Nerea pone Stanford en las manos «de quien enseña», en el aula. Pero su caso empieza en una cocina donde, concedió Lucía, «no está la profesora». Lo probado está en el aula; lo prometido, en la cocina. Y donde la usaba el alumno, Nerea concedió que «en Nigeria ganó más quien ya iba por delante» [3164]. Con la regla de Tribuna, su mejor prueba ayudó sobre todo a quien no se quedaba atrás.\n\nNerea dijo «nosotros también»: quieren que el día del toro Aitana pueda sola. Pues juzgad por ese día. Milón no llegó al toro porque una voz le dijera «otra vez»; se lo decía él, cada mañana, con el ternero a hombros. Dejadle a Aitana su ternero, y el «otra vez» será suyo."
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 11,
+   "key": "conclusion_contra",
+   "nombre": "Conclusión de Ágora (en contra)",
+   "seg": 180,
+   "equipo": "contra",
+   "tipo": "conclusion",
+   "rol": "conclusor",
+   "nota": {
+    "de": "Marta Quiles",
+    "para": "Joaquín Ferrándiz",
+    "texto": "Tribuna nunca respondió al «si»: el chat sigue en el bolsillo también en la escuela que integra (lo dijo Adrián). Cita a Nerea: «es una creencia, no una nota peor», o sea que la falsa confianza resta. No vendas «la IA nunca ayuda»: concedimos Stanford y Nigeria. Cierra con Milón y su ternero."
+   },
+   "turnos": [
+    {
+     "equipo": "contra",
+     "rol": "conclusor",
+     "nombre": "Joaquín Ferrándiz",
+     "tipo": "discurso",
+     "texto": "Una mañana de junio, una profesora dice «guardad los móviles» y reparte un examen. Llega el silencio del folio en blanco, sin tutor, sin academia y sin pantalla. Solo queda lo que cada alumno ha cargado. Ahí, jurado, compañeros de Tribuna, se decide este debate.\n\nOs propusimos una pregunta: ¿qué queda en el alumno cuando se llevan la grúa? Lucía la hizo suya: el alumno avanza «por lo que sabe después, sin ella». Con esa vara, la IA no es hoy beneficiosa para el sistema educativo, porque le quita al alumno el esfuerzo que le hace aprender, al sistema la capacidad de acreditar y a los menores la protección que les debe.\n\nEmpiezo por lo mejor de Tribuna. Aitana no puede pagar una academia, y a las once y veinte alguien debería decirle «otra vez». Pesadlo. ¿Qué dejó el tutor con salvaguardas al apagarse la pantalla? Lo mismo que no tenerlo [3163], y una confianza que no era verdad. Nerea la restó: «es una creencia, no una nota peor». Una creencia que el examen desmiente. No decimos que la IA nunca ayude: concedimos Stanford y Nigeria. Pero Stanford está en manos de quien enseña, y en Nigeria, concedió Nerea, «ganó más quien ya iba por delante». Con la regla de Tribuna, su mejor prueba no llega a la cocina de Aitana.\n\nQueda la palabra que subrayó Marta: «si». Si ese tutor sustituyera al chat, el alumno dejaría de perder. Adrián dijo que la escuela que no la integra «no apaga ese móvil». Tampoco la que la integra, y nadie ha probado que ese tutor lo sustituya. Y el chat sin límites, que en el ensayo restó un diecisiete por ciento de nota al retirarlo [3151], sigue en el bolsillo. Un daño probado que se queda frente a un beneficio colgado de un «si».\n\nLos otros dos choques van igual. Para acreditar, Tribuna saca a Aitana a la pizarra sin pantalla: también ellos se llevan la grúa. Para proteger, Adrián fue franco: «Falta formación, lo concedo». Si tres de cada cuatro profesores de secundaria españoles dicen no saber enseñar con IA [3158], la mano que debía guiarla aún no está lista.\n\nPesad, jurado. Lo que Tribuna ofrece a Aitana empata; lo que ya lleva en el bolsillo resta. Su beneficio probado está en manos ajenas; el daño, en las de Aitana. Rubén os contará la mañana siguiente; preguntaos qué supo hacer Aitana sin pantalla.\n\nQuintiliano daba a los niños una frase sobre un toro que, en el fondo, hablaba de la escuela. Milón no se hizo fuerte porque una voz le dijera «otra vez», sino porque cada mañana se lo dijo él. Dejad que Aitana cargue con su ternero, porque el día del toro, en ese silencio, no habrá grúa que la levante: solo la fuerza que haya hecho suya."
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 12,
+   "key": "conclusion_favor",
+   "nombre": "Conclusión de Tribuna (a favor)",
+   "seg": 180,
+   "equipo": "favor",
+   "tipo": "conclusion",
+   "rol": "conclusor",
+   "nota": {
+    "de": "Nerea Gil",
+    "para": "Rubén Sempere",
+    "texto": "Joaquín: «nadie ha probado que el tutor sustituya al chat». Respóndele con Aitana: esa noche escribió al tutor de su profesora, no al chat. Nadie ha contestado lo de Hugo ni lo de las clases particulares (casi la mitad [3307]). Cita a Clara: «probado, lo concedemos». Nada de datos nuevos."
+   },
+   "turnos": [
+    {
+     "equipo": "favor",
+     "rol": "conclusor",
+     "nombre": "Rubén Sempere",
+     "tipo": "discurso",
+     "texto": "Jurado, compañeros de Ágora: este debate empezó en una cocina a las once y veinte y termina en una pizarra. Nuestra pregunta fue qué le pasa al alumno que hoy se queda atrás, y Lucía aceptó también la vara de Ágora: cuenta lo que sabe después, sin la herramienta. Con las dos, pesemos tres choques.\n\nPrimero, ¿suma o empata? Mirad lo que Ágora ha concedido. Clara, sobre Nigeria y Stanford: «Probado, lo concedemos», y Marta Quiles lo mantuvo. Clara, también, que con el tutor el daño del chat prácticamente desapareció [3311]. Y Marta Quiles, que si ese tutor sustituye al chat, el alumno «dejaría de perder». Ágora lo cuelga todo de ese «si», y Nerea ya os respondió: esa noche Aitana no abrió el chat, escribió al tutor de su profesora. Ese «si» lo cumple la escuela que integra, no la que mira a otro lado. La falsa confianza resta, sí, pero se corrige en la pizarra, y Ágora aceptó la pizarra. Beneficio probado frente a un riesgo que se corrige: con las dos varas, este choque es nuestro.\n\nSegundo, ¿a quién llega la ayuda? Es lo mejor de Ágora, y lo concedimos: en Nigeria ganó más quien ya iba por delante. Pero ponedlo junto a la brecha de hoy: casi la mitad de los alumnos recibe clases particulares [3307], y Aitana no es de esa mitad. En Stanford, en comunidades desatendidas, mejoraron más los alumnos de los tutores peor valorados [3302]: la IA en manos de quien enseña, donde la pone nuestra tesis. Y Ágora concedió el tiempo que ahorra la profesora: justo el que pide su propia respuesta, pasar por la mesa de Aitana.\n\nTercero, acreditar y proteger. Para acreditar, los dos equipos hemos acabado en la misma pizarra. Para proteger, Almendralejo ocurrió fuera de la escuela, lo concedió Clara, y formar a quien no sabe usarla es tarea del sistema educativo, el de la pregunta.\n\nNuestra tesis sigue en pie: en manos de un docente, la IA da a cada alumno la ayuda que solo tenía quien podía pagarla o quien se atrevía a pedirla.\n\nLucía os prometió la mañana siguiente. Primera hora, matemáticas, móviles guardados. Marta, la profesora, ya sabe en qué paso se perdió Aitana. Copia el mismo problema en la pizarra y pregunta quién se anima. Silencio. Al fondo, Hugo mira su cuaderno. Y entonces Aitana, la que nunca levanta la mano, la levanta. No para preguntar, sino para contestar. Sin tutor y sin pantalla, explica paso a paso cómo llegó.\n\nÁgora quería que, el día del toro, Aitana pudiera sola. Esa mañana, delante de todos, pudo con su ternero. La herramienta no le dio la respuesta: le dio el valor de levantar la mano. Por Aitana, por Hugo y por Marta, su profesora, os pedimos el voto a favor."
+    }
+   ],
+   "completa": true
+  }
+ ],
+ "jurado": {
+  "ganador": "contra",
+  "votos": [
+   {
+    "juez": "Carmen Llorens",
+    "perfil": "Jueza de fondo",
+    "voto": "contra"
+   },
+   {
+    "juez": "Álex Moreno",
+    "perfil": "Juez de forma",
+    "voto": "contra"
+   },
+   {
+    "juez": "Isabel Garrigós",
+    "perfil": "Jueza principal",
+    "voto": "favor"
+   }
+  ],
+  "decision": "2-1",
+  "items": {
+   "nombres": [
+    "Contextualización de la pregunta",
+    "Veracidad y verosimilitud de los argumentos",
+    "Profundidad y complejidad de los argumentos",
+    "Diversidad y veracidad de evidencias, citas y ejemplos",
+    "Adecuación a la premisa del debate",
+    "Refuta los argumentos del contrario",
+    "Uso adecuado de la lógica y ausencia de falacias",
+    "Preguntas (concesión, realización y respuestas)",
+    "Comienzos cautivadores y finales contundentes",
+    "Naturalidad y expresividad",
+    "Dominio del espacio",
+    "Contacto visual y dominio de voz y silencios",
+    "Equilibrio entre los miembros del equipo"
+   ],
+   "favor": [
+    4.0,
+    3.67,
+    4.0,
+    4.67,
+    4.67,
+    4.0,
+    3.67,
+    5.0,
+    5.0,
+    4.33,
+    4.67,
+    4.0,
+    5.0
+   ],
+   "contra": [
+    4.67,
+    4.0,
+    4.33,
+    4.33,
+    4.33,
+    4.67,
+    3.67,
+    4.67,
+    5.0,
+    5.0,
+    4.0,
+    4.67,
+    5.0
+   ]
+  },
+  "puntuacion": {
+   "favor": {
+    "items": 56.68,
+    "penalizaciones": 0,
+    "total": 56.68,
+    "avisos": 0,
+    "leves": 0,
+    "graves": 0
+   },
+   "contra": {
+    "items": 58.34,
+    "penalizaciones": 0,
+    "total": 58.34,
+    "avisos": 1,
+    "leves": 0,
+    "graves": 0
+   }
+  },
+  "puntos_oradores": {
+   "Íñigo Saldaña": 5,
+   "Marta Quiles": 8,
+   "Adrián Pastor": 1,
+   "Rubén Sempere": 1,
+   "Nerea Gil": 2,
+   "Clara Benlloch": 1
+  },
+  "mejor_orador": "Marta Quiles",
+  "mejores": [
+   "Marta Quiles",
+   "Íñigo Saldaña",
+   "Nerea Gil"
+  ],
+  "mejor_por_puesto": {
+   "introductor": "Clara Benlloch",
+   "refutador1": "Íñigo Saldaña",
+   "refutador2": "Marta Quiles",
+   "conclusor": "Rubén Sempere"
+  },
+  "notas_intervenciones": [
+   {
+    "n": 1,
+    "orador": "Lucía Navarro",
+    "nota": 4.3,
+    "comentario": ""
+   },
+   {
+    "n": 2,
+    "orador": "Lucía Navarro",
+    "nota": 3.3,
+    "comentario": ""
+   },
+   {
+    "n": 3,
+    "orador": "Clara Benlloch",
+    "nota": 4.7,
+    "comentario": ""
+   },
+   {
+    "n": 4,
+    "orador": "Clara Benlloch",
+    "nota": 3.3,
+    "comentario": ""
+   },
+   {
+    "n": 5,
+    "orador": "Adrián Pastor",
+    "nota": 4.7,
+    "comentario": ""
+   },
+   {
+    "n": 6,
+    "orador": "Íñigo Saldaña",
+    "nota": 4.7,
+    "comentario": ""
+   },
+   {
+    "n": 7,
+    "orador": "Nerea Gil",
+    "nota": 4.3,
+    "comentario": ""
+   },
+   {
+    "n": 8,
+    "orador": "Marta Quiles",
+    "nota": 4.7,
+    "comentario": ""
+   },
+   {
+    "n": 9,
+    "orador": "Nerea Gil",
+    "nota": 3.7,
+    "comentario": ""
+   },
+   {
+    "n": 10,
+    "orador": "Marta Quiles",
+    "nota": 4.7,
+    "comentario": ""
+   },
+   {
+    "n": 11,
+    "orador": "Joaquín Ferrándiz",
+    "nota": 4.0,
+    "comentario": ""
+   },
+   {
+    "n": 12,
+    "orador": "Rubén Sempere",
+    "nota": 4.3,
+    "comentario": ""
+   }
+  ],
+  "incidencias_evidencias": [
+   {
+    "id": 3310,
+    "problema": "Nerea Gil la usa (interpelación de la fase 7 y refutación cruzada) para decir que la falsa confianza «se corrige evaluando el proceso, como pide la OCDE». La ficha pide poner el énfasis en el proceso y dice que los sistemas con modelo pedagógico prometen más que los chatbots generales. No dice nada sobre corregir la sobreconfianza. Es una inferencia que no está en la ficha. No lo penalizo como dato falso, pero el remedio queda sin probar."
+   },
+   {
+    "id": 3312,
+    "problema": "La ficha es correcta (Stanford GSE: entre el 60 y el 70 % ya copiaba antes de ChatGPT). Pero Adrián la usa para responder a [3156], y no responde: [3156] trata de trabajos hechos del todo con IA que pasan sin detectar en el 94 % de los casos y sacan mejor nota, no de cuántos alumnos copian. El choque sobre la acreditación queda mal contestado."
+   },
+   {
+    "id": 3160,
+    "problema": "El hecho y la cita son exactos (Juzgado de Menores de Badajoz, 15 menores). Pero el titular de la ficha («el daño ya ha entrado en las aulas») va más allá de lo que dice la nota del TSJ: las fotos salieron de redes sociales. Clara concedió que pasó «por su cuenta, fuera de la escuela». La ficha sirve poco para el pilar de proteger."
+   },
+   {
+    "id": 3164,
+    "problema": "Íñigo y Marta la usan bien: el efecto es menor que el de los tutores inteligentes de antes, se benefician sobre todo los de más nivel previo y más renta, y otro tutor con ChatGPT ensanchó la brecha. Hay un pequeño exceso en «se lo llevó, sobre todo, su compañera de pupitre» y «ganó más la compañera que Aitana»: la ficha dice «se beneficiaron especialmente», no que el resto no ganara nada. Tribuna no lo aprovechó."
+   },
+   {
+    "id": 3302,
+    "problema": "Cita exacta y localizada (Stanford, Tutor CoPilot, comunidades desatendidas, +9 p. p. con los tutores peor valorados). Lucía la aplica a «Marta, la profesora en su primer año»: el ensayo es con tutores de un programa de tutoría, no con profesores de un centro. Es una extrapolación razonable, pero hay que decirla con cuidado."
+   },
+   {
+    "id": 3308,
+    "problema": "La ficha es fiel (Oficina C del Congreso), pero solo describe lo que hacen estas plataformas: respuesta inmediata, sin miedo a ser juzgado. No mide resultados. Sumada a [3314], que solo da cuántos alumnos reciben apoyo, deja el tercer argumento de Tribuna (Hugo) sin prueba de que la IA les sirva. Marta lo señaló."
+   },
+   {
+    "id": 3158,
+    "problema": "La cita está en la ficha (TALIS 2024, el 75 % dice no tener los conocimientos para enseñar con IA). Sale del apartado de «obstáculos y barreras para el uso de la IA», así que conviene mirar a quién se le preguntó. Tal como está la ficha, el uso de Ágora es correcto. No lo penalizo."
+   },
+   {
+    "id": 3303,
+    "problema": "Tiene cita_localizada: false. El contenido coincide con el resumen del artículo (Kestin et al., Scientific Reports), así que parece una traducción. Tribuna lo usa de forma fiel (universitarios de Harvard) y Ágora acota bien su alcance. No hay incidencia de veracidad."
+   },
+   {
+    "id": 3163,
+    "problema": "Comprobada (Bastani et al., PNAS). Recoge literalmente que con GPT Tutor el efecto negativo «prácticamente desaparece», que sigue sin haber efecto positivo y que los alumnos percibieron haber rendido «significativamente mejor». Ágora la usa bien. Es la ficha que decide el choque «¿suma o empata?»."
+   },
+   {
+    "id": 3311,
+    "problema": "Comprobada. Es el mismo estudio de Bastani que [3151] y [3163]: «se mitigan en gran medida con las salvaguardas de GPT Tutor». Tribuna la cita bien, pero la ficha no dice que el tutor mejore el aprendizaje. Solo dice que evita el daño, como sostenía Ágora."
+   },
+   {
+    "id": 3151,
+    "problema": "Comprobada: +48 % mientras se usa y -17 % al retirar GPT Base. La traducción de Clara («como bajar de un seis a un cinco») es fiel y muy clara."
+   },
+   {
+    "id": 3164,
+    "problema": "cita_localizada: null, pero el contenido cuadra con el capítulo 2 de la OCDE (2026) que cita. Dice que en Nigeria se beneficiaron sobre todo los alumnos de alto rendimiento previo y de nivel socioeconómico alto, que el efecto quedó por debajo de los metaanálisis de tutores inteligentes y que otro tutor con ChatGPT amplió las diferencias. Respalda lo que dijeron Clara, Íñigo y Marta. Es la ficha que más daño hace a la regla de peso de Tribuna. Pero «ganó más» no quiere decir «Aitana no ganó», y Tribuna no lo aprovechó."
+   },
+   {
+    "id": 3301,
+    "problema": "Comprobada: 0,31 DT, equivalente a unos 2 años de escuela ordinaria en Nigeria (1,5 años solo en inglés). Lucía lo cita bien («año y medio o dos»)."
+   },
+   {
+    "id": 3302,
+    "problema": "Comprobada (Tutor CoPilot, Stanford): 900 tutores y 1.800 alumnos de comunidades desatendidas. Los alumnos de los tutores peor valorados mejoraron 9 puntos. Ojo: son tutores de un programa de tutoría y la IA la usa el adulto, no el alumno. Nerea lo reconoció, y Ágora lo convirtió en «manos ajenas»."
+   },
+   {
+    "id": 3303,
+    "problema": "cita_localizada: false. El resumen coincide con lo que se sabe de Kestin et al. (2025) y parece una traducción, así que no la trato como falsa. Lo que dice la ficha y lo que cita Tribuna coinciden. La objeción de Ágora (son universitarios de Harvard) es exacta."
+   },
+   {
+    "id": 3156,
+    "problema": "Comprobada: el 94 % de las entregas hechas por IA no se detectaron y sacaron de media medio tramo más de nota. «Más de nueve de cada diez» es correcto."
+   },
+   {
+    "id": 3157,
+    "problema": "Comprobada: tasa media de falsos positivos del 61,3 % en redacciones TOEFL. «Seis de cada diez» es correcto. Ágora no volvió a usarla después de que Tribuna dijera que no propone detectores."
+   },
+   {
+    "id": 3158,
+    "problema": "Comprobada (TALIS 2024, informe español): el 75 % dice no tener los conocimientos para enseñar con IA. Va junto a [3305] (35 % ya la usa), también comprobada. Las dos son compatibles."
+   },
+   {
+    "id": 3304,
+    "problema": "Comprobada: 56,2 frente a 81,5 minutos a la semana, un 31 % menos. «Casi un tercio» es correcto. Ágora lo concedió."
+   },
+   {
+    "id": 3314,
+    "problema": "Comprobada: 15,6 %. Decir «casi uno de cada seis» redondea por arriba (1/6 = 16,7 %), pero es aceptable y no llega a falta."
+   },
+   {
+    "id": 3307,
+    "problema": "Comprobada: «casi la mitad de los estudiantes recibiendo clases». Cita fiel."
+   },
+   {
+    "id": 3312,
+    "problema": "Comprobada (Stanford GSE): entre el 60 y el 70 % ya copiaba antes de ChatGPT, y en 2023 la cifra se mantuvo o bajó un poco. Cita fiel."
+   },
+   {
+    "id": 3310,
+    "problema": "Comprobada (OCDE 2026, resumen ejecutivo): pide poner el énfasis en el proceso y dice que los sistemas híbridos con modelo pedagógico son más prometedores que los chatbots de uso general. Adrián y Nerea la usan bien."
+   },
+   {
+    "id": 0,
+    "problema": "Sin ficha (forma y reglamento): la escena final de Rubén, en la que Aitana levanta la mano y «la herramienta le dio el valor», es una ficción presentada como desenlace. No es una evidencia nueva ni la penalizo, porque Lucía la anunció desde la apertura. Pero atribuye a la herramienta un efecto que no está en ninguna ficha, justo después de que Ágora trajera la falsa confianza [3163]. Lo mismo pasa con «esa noche Aitana no abrió el chat» en la refutación cruzada de Nerea: un hecho del personaje usado para responder a una objeción empírica. En la exposición inicial, Clara se apoya en las respuestas de Lucía en el examen cruzado. Lo considero uso legítimo de ese material, no refutación indebida."
+   },
+   {
+    "id": 3311,
+    "problema": "Comprobada (Tribuna). Es el ensayo de Bastani et al. en PNAS: con GPT Base las notas bajan un 17 % al retirar la herramienta y ese efecto «se mitiga en gran medida» con las salvaguardas de GPT Tutor. Tribuna lo cita bien («el daño del chat sin límites se mitigó en gran parte»). Es el mismo estudio que [3151] y [3163] de Ágora."
+   },
+   {
+    "id": 3163,
+    "problema": "Comprobada (Ágora). Con GPT Tutor el efecto negativo «prácticamente desaparece», pero sin efecto positivo, y los alumnos «percibieron que habían rendido significativamente mejor». La citan bien Clara, Íñigo, Marta y Joaquín. Este choque se decide sobre esta ficha y las dos partes coinciden en lo que dice."
+   },
+   {
+    "id": 3151,
+    "problema": "Comprobada (Ágora). Hay un +48 % de nota con GPT Base durante la práctica y un -17 % al retirarlo. «Como bajar de un seis a un cinco» es una ilustración aritmética correcta (17 % de 6 ≈ 1). Sin incidencia."
+   },
+   {
+    "id": 3164,
+    "problema": "Comprobada (Ágora, cita de la OCDE sobre el ensayo de Nigeria, sin marca cita_localizada). Dice que se beneficiaron especialmente los alumnos con alto rendimiento previo y nivel socioeconómico alto, que el efecto de 0,31 DT es menor que el de los tutores inteligentes anteriores (0,42-0,66) y que otro tutor con ChatGPT amplió la brecha. Íñigo y Marta la citan bien. «Ganó más la compañera de pupitre que Aitana» es una lectura retórica aceptable, pero la ficha no dice que los alumnos rezagados no ganaran nada."
+   },
+   {
+    "id": 3301,
+    "problema": "Comprobada (Tribuna). El documento de trabajo 11125 del Banco Mundial da 0,238 DT en inglés (equivale a 1,5 años) y 0,31 DT en total (2 años). «Lo que allí se avanza en año y medio o dos de escuela» es fiel."
+   },
+   {
+    "id": 3302,
+    "problema": "Comprobada (Tribuna). Tutor CoPilot (Stanford): ECA con 900 tutores y 1.800 alumnos de comunidades desatendidas, +4 p.p. de dominio y +9 p.p. para los alumnos de los tutores peor valorados. Lo citan bien Lucía, Nerea y Rubén. Nerea concede, también con exactitud, que la IA la usaba el tutor y no el alumno."
+   },
+   {
+    "id": 3303,
+    "problema": "cita_localizada: false (Tribuna). La ficha resume el abstract de Kestin et al. (Scientific Reports, 2025): «aprenden significativamente más en menos tiempo» que en aprendizaje activo. Es coherente con la cita original y parece cuestión de traducción. El fullcite no dice «Harvard», pero el tag sí. No es dato falso y no hay sanción. Ágora no la discute en su contenido, solo en que habla de universitarios."
+   },
+   {
+    "id": 3307,
+    "problema": "Comprobada (Tribuna). EsadeEcPol: 2.782 M€ en 2023/24 y «casi la mitad de los estudiantes recibiendo clases». La cifra es exacta, pero prueba la necesidad, no que la IA cierre esa brecha en España, y así lo explota Marta («la necesidad, sí; el remedio, no»)."
+   },
+   {
+    "id": 3304,
+    "problema": "Comprobada (Tribuna). Ensayo NFER/EEF: 25,3 minutos semanales menos, un 31 %. «Casi un tercio menos» es correcto. Ágora concede el ahorro."
+   },
+   {
+    "id": 3156,
+    "problema": "Comprobada (Ágora). El 94 % de las entregas hechas por IA pasó sin detectar y sacó medio tramo de nota más. «Más de nueve de cada diez» es correcto. Es un grado universitario de Psicología, lo que no encaja del todo con que Ágora descarte Harvard por tratarse de universitarios."
+   },
+   {
+    "id": 3157,
+    "problema": "Comprobada (Ágora). La tasa media de falsos positivos en redacciones TOEFL de no nativos es del 61,3 %. «Seis de cada diez» es correcto."
+   },
+   {
+    "id": 3158,
+    "problema": "Comprobada (Ágora). El 75 % del profesorado de secundaria español declara no tener los conocimientos para enseñar con IA (TALIS 2024). «Tres de cada cuatro» es correcto. Tribuna la contrapesa con [3305]: el 35 % ya la usa en el aula, también comprobado."
+   },
+   {
+    "id": 3160,
+    "problema": "Comprobada (Ágora). Sentencia del Juzgado de Menores de Badajoz contra 15 menores. El tag de la ficha habla de que el daño ha entrado «en las aulas», pero Clara no lo exagera en el discurso y concede después que ocurrió fuera de la escuela."
+   },
+   {
+    "id": 3312,
+    "problema": "Comprobada (Tribuna). Antes de ChatGPT, entre el 60 y el 70 % del alumnado admitía haber copiado en el último mes, y en 2023 la cifra se mantuvo o bajó ligeramente. Adrián la cita bien."
+   },
+   {
+    "id": 3310,
+    "problema": "Comprobada (Tribuna). Según la OCDE 2026, fallan las herramientas que dan soluciones directas y los sistemas híbridos con modelo pedagógico son más prometedores que los chatbots generales, con el acento en el proceso. Nerea y Adrián la citan bien."
+   },
+   {
+    "id": 3152,
+    "problema": "Comprobada (Ágora). Ensayo con 91 universitarios, ChatGPT 3.5 frente a Google: menos carga cognitiva y peor razonamiento. Nerea dice con exactitud que se usó «ChatGPT tal cual»."
+   },
+   {
+    "id": 0,
+    "problema": "Sin evidencias nuevas en la refutación cruzada ni en las conclusiones: todas las fichas citadas en las fases 9 a 12 ([3302], [3307], [3163], [3164], [3311], [3151], [3158]) habían salido antes. La mañana siguiente que cuenta Rubén al final la anunció Lucía en la exposición inicial: es una ilustración ficticia, no una evidencia nueva, y no la sanciono. Pero no le doy peso probatorio. Tampoco a la frase de Nerea en la refutación cruzada, «esa noche Aitana no lo abrió», usada para responder al «si» de la sustitución."
+   },
+   {
+    "id": -1,
+    "problema": "Exposición inicial de Ágora: Clara usa tres concesiones del examen cruzado («de los dos», «en la cocina no está la profesora», «por lo que sabe después, sin ella») para enmarcar su caso. No ataca los argumentos ni las evidencias de Tribuna (Nigeria, Stanford, Inglaterra), así que lo considero uso legítimo del examen cruzado, no refutación en la exposición. Lo anoto y no lo sanciono."
+   }
+  ],
+  "acta": "### Carmen Llorens · Jueza de fondo · vota Ágora\n\n## Voto: EN CONTRA (Ágora), por poco y por el fondo\n\nEs un debate muy igualado y muy limpio. Los dos equipos usan las fichas con rigor: no encontré ningún dato falso. Los dos sacan concesiones de verdad y las aprovechan. Decido por los ítems de fondo. La forma está casi empatada y no ha inclinado el voto.\n\n### Antes de los choques: el criterio que aceptaron los dos\nEn el examen cruzado, Lucía aceptó dos cosas que marcan todo el debate:\n- **El criterio:** el alumno avanza «por lo que sabe después, sin ella».\n- **El objeto:** el balance habla «de los dos», el tutor escolar y el ChatGPT del móvil.\n\nCon eso, el ensayo de PNAS ([3151]/[3163]/[3311], el mismo estudio que citan los dos equipos) se convierte en la prueba que mejor encaja con lo que se debate. Es con alumnos de instituto y mide lo que queda al retirar la herramienta:\n- con el chat sin límites, un 17 % menos;\n- con el tutor con salvaguardas, empate, y además los alumnos creen que lo han hecho mejor.\n\nTribuna concedió todo esto: «sin límites, resta» y la falsa confianza «en la que resta».\n\n### Choque 1. ¿Suma o empata? Gana Ágora, por poco\n- **Lo que gana Tribuna:** Clara concedió que Nigeria [3301] y Stanford [3302] son «beneficio probado». Con la regla del propio Ágora («un daño probado pesa más que un beneficio prometido»), eso pesa mucho, y Adrián y Nerea lo explotaron bien.\n- **Por qué no le basta:** la concesión vino acotada desde el principio («para herramientas hechas a medida»), y Ágora acotó cada prueba con sus fichas:\n  - Stanford es la IA en manos del tutor, no del alumno.\n  - En Harvard [3303] son universitarios.\n  - En Nigeria hay un sesgo de reparto [3164].\n- **Lo que queda en pie:** solo una prueba mide a alumnos de instituto que usan ellos mismos un tutor con salvaguardas, la de PNAS, y da un empate.\n- **El puente que falta:** el caso de Tribuna necesita que el tutor de la escuela sustituya al chat del bolsillo. Marta lo dejó como condicional: «si lo sustituyera, dejaría de perder». Tribuna lo respondió con la propia historia («esa noche Aitana no lo abrió el chat»), sin datos ni argumento. A una historia inventada no le doy valor de prueba.\n- **Tampoco Ágora es impecable:** sumar «un chat que resta y un tutor que empata» mezcla el efecto total de la IA con el efecto de que la escuela la integre. El chat está en las dos escuelas, así que en esa comparación se anula. Tribuna nunca lo dijo con esa claridad, y como Lucía aceptó juzgar «los dos», la lectura de Ágora se sostiene.\n\n### Choque 2. ¿A quién llega la ayuda? Gana Ágora\nEste choque se juega con la regla del propio Tribuna, qué le pasa al alumno que se queda atrás.\n- Su tesis central es que la IA da la ayuda que antes solo tenía quien podía pagarla, y es la menos probada.\n- [3307] demuestra la necesidad (casi la mitad del alumnado recibe clases particulares), pero no que la IA la cubra. Adrián lo reconoció: «lo español es la necesidad». Marta lo remató: «la necesidad, sí; el remedio, no».\n- [3164] apunta en contra: en Nigeria ganaron sobre todo los de más nivel y más renta, y otro tutor con ChatGPT ensanchó la brecha. Tribuna lo concedió.\n- Tribuna no contestó lo obvio: que unos ganen más no quiere decir que los demás no ganen.\n- Lo único que salva Tribuna es Stanford, alumnos de comunidades desatendidas con la IA en manos del docente, y eso encaja con su tesis.\n- El tercer argumento, Hugo, se queda en una descripción de lo que hacen las plataformas [3308] y en cuántos alumnos hay con necesidades [3314]. No hay ningún resultado.\n\n### Choque 3. Acreditar y proteger: reparto\n- **Acreditar, para Ágora.** [3156] (el 94 % de los trabajos hechos con IA pasa sin detectar y saca mejor nota) no recibe una respuesta directa: [3312] habla de cuántos alumnos copian, no de si se puede detectar. Evaluar el proceso es un buen remedio, y al final los dos equipos acaban «en la misma pizarra». Pero Marta se pasa al decir que, si Tribuna también evalúa sin IA, entonces «esa es nuestra regla»: que se examine sin una herramienta no prueba que la herramienta no sirva.\n- **Proteger, para Tribuna.** Almendralejo pasó fuera de la escuela, y Clara lo concedió. La UNESCO [3159] se contesta eligiendo una herramienta pensada para el alumno. Lo que le queda a Ágora es la falta de formación [3158], frente al 35 % de docentes que ya usan la IA [3305]. Ahí, la apuesta de Tribuna por formar a los docentes es una promesa, no un hecho.\n- **El tiempo del profesorado** [3304] es un beneficio que Ágora concede. Fue una buena jugada de Nerea y Rubén unirlo a la respuesta del propio Ágora: «una profesora que pasa por su mesa» necesita ese tiempo.\n\n### Cómo lo peso\n- **Ágora** llega al final con daños probados y aceptados por los dos equipos (el chat que resta, la acreditación) y con un criterio que fijó en el examen cruzado. Su refutación va a la raíz: no niega las pruebas de Tribuna, demuestra que no sostienen la regla de Tribuna.\n- **Tribuna** tiene beneficios probados y concedidos, pero en manos del docente. Los dos puentes que convierten esos beneficios en su tesis (que el tutor llegue a la cocina y sustituya al chat, y que llegue al que se queda atrás) se apoyan en Aitana, que es una historia, no una prueba. El cierre de Rubén (Aitana levanta la mano) es muy bonito, pero resuelve el debate con un desenlace inventado.\n\nGana Ágora por poco. En el fondo va 32 a 30.\n\n### Álex Moreno · Juez de forma · vota Ágora\n\n## Papeleta de Álex Moreno: gana **Ágora (en contra)**, por poco\n\nHa sido un debate de mucho nivel y muy igualado. Los dos equipos hilaron una imagen de principio a fin: la cocina de Aitana a las once y veinte por un lado, Milón y su ternero por otro. Todas las fichas que comprobé dicen lo que se les atribuyó, así que no hay faltas por datos. Me decido por tres choques y por cómo salió el jurado de la sala: con una cuenta en la cabeza, «resta más empate no da suma».\n\n### 1. ¿Suma o empata? (va para Ágora, por poco, y es el choque que decide)\nLucía aceptó en el examen cruzado la vara de Ágora: cuenta lo que el alumno sabe después, sin la herramienta. Después aceptó juzgar «los dos», el tutor de la escuela y el ChatGPT del móvil. Con esa vara, la única prueba con alumnos de secundaria que mide justo eso es el ensayo de Bastani [3151][3163][3311], y favorece a Ágora: el chat del bolsillo resta, el tutor con salvaguardas empata y además deja una confianza que no se corresponde con la nota.\n\nAdrián dio la mejor imagen de Tribuna: «eso no es una grúa, es un entrenador». Íñigo la recogió y le dio la vuelta: al entrenador se le juzga por lo que levanta su atleta cuando él se queda en la grada, y ese atleta sale «convencido de que es más fuerte», como ante un espejo de probador. Nerea encontró una buena salida: a la cuenta de Ágora le faltaba una columna, porque Ágora había concedido Stanford y Nigeria como beneficio probado. Pero su respuesta a la falsa confianza («es una creencia, no una nota peor») fue floja, y Ágora la citó tres veces.\n\nLo decisivo llegó en la refutación cruzada. Las dos oradoras abrieron con la misma frase, «si lo sustituyera, dejaría de perder». Marta le sacó más partido por «la palabra que se salta: si»: nadie ha probado que el tutor sustituya al chat. Tribuna contestó con un hecho del personaje («esa noche Aitana no lo abrió»), no con una prueba.\n\n### 2. ¿A quién llega la ayuda? (ligera ventaja para Ágora)\nTribuna propuso pesarlo todo por el alumno que se queda atrás. Ágora usó esa misma regla contra el estudio estrella de Tribuna: según la OCDE [3164], en Nigeria ganaron sobre todo los alumnos con mejores notas y más recursos, y otro tutor con ChatGPT agrandó la brecha. Tribuna conservó dos bazas buenas: los alumnos de los tutores peor valorados en Stanford [3302] y el tiempo que ahorra la profesora [3304], que Nerea enlazó con mucha habilidad a la propia solución de Ágora («la profesora pasa por su mesa»).\n\nMarta lo dejó en tablas con una frase que respira: «un tiempo ahorrado es un hecho; un tiempo devuelto a Aitana, de momento, es una promesa». A Tribuna le faltó decir que «ganó más quien iba por delante» no significa que Aitana no ganara.\n\n### 3. Acreditar y proteger (va para Tribuna)\nAdrián desactivó el «título vacío» con dos fichas: la copia ya existía antes de ChatGPT [3312] y la OCDE pide evaluar el proceso [3310]. El caso de Almendralejo quedó sin fuerza cuando Clara concedió que pasó fuera de la escuela. A Ágora le quedó el dato de TALIS: tres de cada cuatro profesores dicen no saber enseñar con IA [3158]. Como la pregunta dice «es», ese dato pesa. «Formar es tarea del sistema» no lo responde del todo.\n\n### Forma (ítems 9 a 13, los que más pesan en mi papeleta)\nLos dos equipos están a un nivel altísimo.\n\n**Tribuna** tiene la mejor estructura de equipo del debate. Lucía anunció en el primer minuto que Rubén contaría «la mañana siguiente», y Rubén la contó. Además respondió justo a lo que Joaquín había pedido («qué supo hacer Aitana sin pantalla»). Es el final que más se recuerda. Le resto dos cosas:\n- Rubén enumeró las concesiones de Ágora una tras otra, como un inventario.\n- Adrián metió tres estudios en un solo párrafo.\n\n**Ágora** tuvo las intervenciones individuales más afiladas y con mejor ritmo: la vuelta de Íñigo al entrenador, el humor natural de Marta («yo ya tengo bastante con mi reloj»), y frases que se entienden a la primera y se quedan, como «Un empate y una resta. Eso, Nerea, no es sumar» y «Lo probado está en el aula; lo prometido, en la cocina». En contra:\n- Íñigo agotó el margen de tiempo (5:10).\n- Joaquín repitió casi al pie de la letra líneas de sus compañeros.\n- El cierre de Milón se repitió tres veces casi idéntico.\n\n### Por qué gana Ágora\nTribuna gana el tercer choque y el arco narrativo. Ágora gana, por poco, el choque central, que se jugó donde Tribuna quiso jugarlo: en la cocina, con la herramienta en manos de Aitana. El precioso final de Rubén es justo lo que Ágora ya había llamado «lo prometido».\n\n### Isabel Garrigós · Jueza principal · vota Tribuna\n\n## Papeleta de la jueza principal: gana Tribuna (a favor), por muy poco\n\nEl debate está muy igualado. Ágora fue superior en contextualización, refutación y oficio retórico. Tribuna se lo lleva porque Ágora concedió que había beneficios probados dentro del sistema educativo y no consiguió pesarlos contra sus daños: los dejó al margen de la cuenta.\n\n### 1. ¿Suma o empata? (aprendizaje): gana Tribuna\nLas dos partes leyeron igual el ensayo de PNAS ([3151], [3163] y [3311]): el chat sin límites resta un 17 % y el tutor con salvaguardas empata, con falsa confianza. Ágora construyó con eso una cuenta impecable en la forma: «resta + empata no da un beneficio». Pero a esa cuenta le faltaba la columna que el propio Ágora había concedido:\n- Clara: Nigeria y Stanford son «beneficio probado» ([3301] y [3302]), y Marta lo mantuvo.\n- Marta: el ahorro de tiempo del profesorado ([3304]).\n- Clara: con el tutor el daño «prácticamente desapareció».\n\nÁgora contestó que ese beneficio está «en otras manos». Pero las manos del docente forman parte del sistema educativo, que es el sujeto de la pregunta, y la tesis de Tribuna lo situó ahí desde el primer minuto. Adrián le dio la vuelta a la regla de Ágora («daño probado > beneficio prometido»): si los dos son probados y el daño se mitiga con diseño, la balanza no cae del lado de Ágora.\n\nEl mejor contraataque de Ágora fue el «si» de Marta y Joaquín: nadie probó que el tutor de la escuela sustituya al chat del bolsillo. Tribuna lo respondió con su relato («esa noche no lo abrió»), que no es una prueba. Por eso el daño del chat sigue pesando en el lado de Ágora, pero no basta para anular los beneficios concedidos.\n\n### 2. ¿A quién llega la ayuda? (equidad): gana Ágora\nEs el mejor choque de Ágora. La ficha [3164] golpea el núcleo de la tesis de Tribuna, la ayuda que antes se pagaba: en Nigeria ganaron sobre todo los alumnos aventajados, y otro tutor con ChatGPT amplió la brecha. Tribuna lo concedió. Su ficha [3307] prueba la necesidad, no el remedio, y la frase de Marta («la necesidad, sí; el remedio, no») es certera. Stanford (comunidades desatendidas, tutores peor valorados) solo compensa en parte. Tribuna no usó la respuesta que tenía a mano: ganar menos no es no ganar. Este choque debilita el relato de Tribuna, pero no borra el beneficio.\n\n### 3. Acreditar y proteger: tablas con ligera ventaja de Tribuna\n- **Acreditar.** Adrián desactiva una parte: la copia es anterior a ChatGPT ([3312]) y la OCDE pide evaluar el proceso ([3310]). Marta le da una vuelta ingeniosa («para acreditar, también Tribuna le quita la IA»), pero confunde evaluar sin IA con que la IA perjudique el aprendizaje. Los dos equipos terminan en la misma pizarra.\n- **Proteger.** Almendralejo ocurrió fuera de la escuela (lo concedió Clara). Lo que sigue en pie es el 75 % de profesores que dice no saber enseñar con IA ([3158]). Tribuna lo matiza con [3305] y con que formar al profesorado «es tarea del sistema», que es más promesa que hecho. Es un punto vivo para Ágora, pero menor.\n\n### 4. El tiempo de la profesora: gana Tribuna\nÁgora lo concedió. El «puede» de Marta es una objeción justa, pero Nerea y Rubén lo engancharon con la propia solución de Ágora: una profesora que pase por la mesa de Aitana necesita ese tiempo.\n\n### Peso final\nÁgora tenía la carga de mostrar que sus daños superan unos beneficios que había reconocido como probados, y en vez de pesarlos los apartó como «ajenos». Tribuna cerró con un balance más honesto con lo concedido, aunque se apoyó demasiado en la ficción. Por la hoja de ítems queda 60-59. Ágora gana en contextualización, refutación y ritmo; Tribuna, en evidencias, adecuación, lógica y gestión del tiempo. A Ágora se le anota un aviso por los +10 s de Íñigo.",
+  "feedback_equipos": {
+   "favor": "**Carmen Llorens (jueza de fondo):** **Equipo.** Habéis tenido un caso claro (la IA «en manos de un docente»), una regla para pesar fácil de seguir y un uso de las concesiones del rival excelente. Lo que más os ha frenado es que los dos puentes del caso, que el tutor llegue a la cocina y sustituya al chat y que la ayuda llegue al que se queda atrás, se apoyaban en Aitana y no en pruebas. La historia tiene que ilustrar el argumento, no ocupar su lugar. Preparad una respuesta con fichas a dos ataques que os volverán a hacer: el tutor con salvaguardas empata [3163] y la ayuda llega sobre todo a los aventajados [3164]. Y un argumento lógico que os faltó: si el chat del bolsillo está tanto en la escuela que integra la IA como en la que no, en la comparación se anula, y lo que hay que medir es lo que añade la integración. Todos os pasasteis unos segundos del tiempo. Ninguno llegó al aviso, pero apuntad a clavarlo.\n\n**Lucía Navarro (introductora).** El exordio es vivo y concreto, la tesis va bien acotada («beneficiosa no es perfecta») y justificasteis con criterio por qué os apartabais de la definición de la carta. En el examen cruzado concediste el criterio («por lo que sabe después, sin ella») y el objeto («de los dos») sin ponerles límites, y Ágora construyó todo su caso sobre eso. Antes de conceder, acota: «de los dos, pero lo que se juzga es qué hace la escuela». Y aprovecha para decir qué miden Nigeria y Stanford. El tercer argumento (Hugo) necesita un resultado medido, no solo la descripción de la plataforma [3308] y cuántos alumnos hay [3314]. Cuando pases el ensayo de Stanford (tutores de un programa) a una profesora de instituto, dilo con cuidado.\n\n**Adrián Pastor (refutador 1).** Muy buen turno: contestas a los tres pilares en orden, la imagen de la grúa frente al entrenador funciona, usas las concesiones con precisión y llevas bien las interpelaciones. Para mejorar: [3312] (cuántos alumnos copiaban antes) no contesta a [3156] (trabajos de IA que no se detectan y sacan mejor nota). Busca una respuesta directa a lo de acreditar. Cuando Joaquín te pidió datos de España, concediste «ninguno» y no le diste la vuelta. Podías haber explicado por qué un ensayo extranjero bien diseñado sí sirve con el criterio que aceptaron los dos equipos.\n\n**Nerea Gil (refutadora 2 y refutación cruzada).** Ordenas muy bien los choques. «La columna que falta» y el ternero demasiado pesado son buenos recursos, y unir el tiempo que ahorra la profesora con la respuesta del propio Ágora fue de lo mejor del debate. Para mejorar: decir que la falsa confianza «es una creencia, no una nota peor» le quita importancia a un daño real. Además, [3310] no dice que esa confianza se corrija evaluando el proceso: no estires las fichas. En la refutación cruzada, el «si» de la sustitución lo contestaste con la historia («esa noche no abrió el chat»). Hacía falta una razón o una prueba. Cuando os citen [3164], recordad que «se beneficiaron especialmente» unos no quiere decir que los demás no ganaran.\n\n**Rubén Sempere (conclusor).** Tu pregunta en el examen cruzado (¿beneficio probado o prometido?) fue de las mejores del debate. En la conclusión recoges las concesiones con fidelidad y la ordenas en tres choques claros. Para mejorar: el final cierra la historia con un desenlace inventado y lo presenta como si resolviera el debate. Un jurado que pide pruebas lo descuenta. Usa la conclusión para cerrar con lógica o con datos los puntos que siguen abiertos (la sustitución, el reparto), y deja la historia como broche, no como argumento.\n\n**Álex Moreno (juez de forma):** **Lucía Navarro (introductora).** El exordio es de primera: detalles concretos (el lápiz mordido, los cuarenta minutos, la mano que no se levanta) y una línea redonda, «Aitana es un nombre inventado; lo que le pasa, no». Anunciar que Rubén contaría la mañana siguiente es un recurso de equipo excelente. Fondo: justificaste bien que te apartabas de la definición de la carta («toda herramienta tiene una mano detrás») y diste una regla de peso clara. A mejorar:\n- En el examen cruzado, «de los dos» le dio a Ágora permiso para cargaros el ChatGPT del móvil durante todo el debate. Ante una pregunta de alcance, delimita primero: «defendemos la IA que integra la escuela; la otra ya está, con nosotros o sin nosotros».\n- «En la cocina no está la profesora, lo concedo» también se usó contra vosotros hasta el final. Lleva preparada la respuesta a la objeción más previsible de tu propio relato.\n- Tres personajes en cuatro minutos son muchos: Hugo quedó poco desarrollado. Llamar «Marta» a la profesora, igual que a una oradora rival, os obligó a aclarar «Marta Quiles» y le regaló un chiste a Ágora. Elegid nombres que no choquen.\n\n**Adrián Pastor (refutador 1).** Abrir con la frase de Clara y ponerle cara fue muy eficaz. «El esfuerzo, para quien no puede pagar; la ayuda, para quien sí» y «grúa frente a entrenador» son las mejores imágenes de vuestro equipo. Gestionaste muy bien las interpelaciones: ante Joaquín, le devolviste que tampoco el estudio de Clara mide alumnos españoles. A mejorar:\n- El párrafo en el que encadenas el ensayo de PNAS, Nigeria y Harvard se amontona. Una cifra por frase, y deja una pausa después de cada una.\n- La falsa confianza del tutor estaba en la propia ficha del ensayo de PNAS que citabais. Anticípala antes de que el rival la convierta en un espejo de probador.\n\n**Nerea Gil (refutadora 2 y de la refutación cruzada).** «Cuando lo que tienes delante pesa más que tú, no ganas músculo: te lesionas o lo dejas» es un uso brillante de la metáfora del rival. «A su cuenta le falta una columna» se entiende a la primera. A mejorar:\n- «Es una creencia, no una nota peor» es una respuesta débil a la falsa confianza, y el rival la citó varias veces. Busca una respuesta con evidencia, o explica por qué esa confianza no daña el aprendizaje.\n- Sobre Nigeria, concediste sin contraatacar. Que gane más quien va por delante no significa que el resto no gane: el efecto medio fue positivo.\n- En la refutación cruzada, «esa noche Aitana no lo abrió» es un hecho de un personaje inventado. No responde a «nadie ha probado que el tutor sustituya al chat».\n- Tu orden en choques es claro, pero «Primer choque… Segundo choque…» suena algo mecánico. Varía las transiciones.\n\n**Rubén Sempere (conclusor).** Tu pregunta en el examen cruzado (¿beneficio probado o prometido?) fue de las más finas del debate. «Este debate empezó en una cocina y termina en una pizarra» es un gran comienzo, y la escena final, con frases cortas y silencios, cierra el arco que abrió Lucía. A mejorar:\n- La enumeración de concesiones («Clara…, Marta Quiles…, Clara también…») suena a inventario. Resúmela en una frase y deja tiempo a la escena.\n- La escena es ficción, y el rival ya la había llamado «lo prometido». Átala a una evidencia: la profesora que ve en qué paso se perdió Aitana es la de la ficha de la Oficina C [3308].\n- No atribuyas a la herramienta un efecto que no está en ninguna ficha («le dio el valor de levantar la mano»), menos aún cuando el rival os ha traído la falsa confianza.\n\n**Equipo.** Vuestra coherencia narrativa entre los cuatro oradores es ejemplar. Para el próximo debate, el lado docente (copiloto de IA, tiempo ahorrado) fue lo que mejor resistió. Dadle más peso, y no dejéis que todo el choque se juegue en la cocina, que es donde el rival os esperaba.\n\n**Isabel Garrigós (jueza principal):** **Lucía Navarro (introductora).** La apertura de la cocina a las once y veinte engancha, y la regla de pesaje es clara y sirve para todo el debate («qué le pasa al alumno que hoy se queda atrás»). Hiciste bien en justificar que os apartabais de la definición de la carta («toda herramienta tiene una mano detrás»). Lo que tienes que cuidar es el examen cruzado. «De los dos», «en la cocina no está la profesora, lo concedo» y «por lo que sabe después, sin ella» fueron honestas, pero Ágora construyó su caso entero sobre ellas. Prepara respuestas que concedan sin abrir el marco, por ejemplo: «el chat del móvil existe con o sin escuela; lo que juzgamos es el sistema». El argumento de Hugo quedó flojo: [3314] mide cuántos alumnos necesitan apoyo y [3308] que la herramienta está disponible, pero ninguna de las dos mide aprendizaje.\n\n**Adrián Pastor (refutador 1).** La distinción entre grúa y entrenador es la mejor imagen de vuestro equipo, y volver contra Ágora su propia regla («con su vara, la balanza cae de nuestro lado») fue muy eficaz. También desactivaste bien Almendralejo y la cuestión de la copia con [3312] y [3310]. Admitir que no había datos de alumnos españoles fue honesto. La próxima vez acompáñalo de por qué los ensayos extranjeros son trasladables, o de por qué no hace falta que lo sean.\n\n**Nerea Gil (refutadora 2 y de la refutación cruzada).** «A su cuenta le falta una columna» es la refutación estructural más útil de vuestro lado. Además distinguiste con precisión el ensayo alemán (ChatGPT tal cual) del tutor, con apoyo en la OCDE. En equidad concediste Nigeria sin contrapeso: «ganar menos no es no ganar» estaba disponible. En la refutación cruzada respondiste a la pregunta de la sustitución con el relato («esa noche no lo abrió»), y una ficción no prueba un choque. Busca un argumento, por ejemplo qué herramienta da y supervisa la escuela, o un dato.\n\n**Rubén Sempere (conclusor).** Tu pregunta en el examen cruzado arrancó el «probado» que sostuvo vuestro caso, y tus interpelaciones fueron oportunas. La conclusión está bien ordenada en tres choques y las concesiones que citas son exactas. El cierre emociona, pero resuelve con ficción justo lo que estaba en disputa (si Aitana puede sola, sin pantalla). Ancla ese final a la evidencia que lo ilustra.\n\n**Equipo.** Tenéis evidencias diversas y bien citadas, y las cuatro voces se reparten el trabajo con equilibrio. Para mejorar:\n- No usasteis el marco normativo que plantea la carta: teníais el considerando 56 del Reglamento de IA ([3313]).\n- No tocasteis la protección de datos de menores.\n- No señalasteis que Ágora descartaba Harvard por ser universitario mientras usaba estudios universitarios ([3152] y [3156]).\n- Os apoyasteis demasiado en un relato inventado para cerrar choques que piden pruebas.",
+   "contra": "**Carmen Llorens (jueza de fondo):** **Equipo.** Habéis tenido un caso muy coherente, con un criterio fijado pronto y mantenido por los cuatro, pruebas muy bien escogidas para ese criterio (PNAS) y una refutación que no niega las pruebas del rival, sino que demuestra que no sostienen su regla. Lo que más os ha costado es que algunas concesiones del examen cruzado («probado, lo concedemos», «dejaría de perder») debilitaron vuestra regla de pesar y el rival se apoyó en ellas. Y el pilar de proteger perdió fuerza al conceder lo de Almendralejo. Vigilad dos saltos lógicos. Primero, «beneficio en manos ajenas»: los docentes también forman parte del sistema educativo. Segundo, sumar el chat del bolsillo a la escuela que integra la IA: si el chat está en las dos escuelas, explicad por qué cuenta igualmente, por ejemplo porque el rival aceptó juzgar «los dos». Y nunca dejasteis sin respuesta el ensayo de Stanford, la IA en manos del docente.\n\n**Clara Benlloch (introductora).** Exordio original y bien hilado (Quintiliano, Milón), definición clara a partir de las tres tareas que señala la carta y pruebas precisas. Para mejorar: en el examen cruzado, antes de conceder, pon el límite («probado para esas herramientas y esos alumnos, no para la IA que hay hoy»). Conceder primero y matizar después le dio al rival una frase que citar durante todo el debate. Almendralejo pasó fuera de la escuela: para el pilar de proteger, busca un caso dentro del centro o plantéalo de otra forma. Y prevé que el rival responda «no proponemos detectores».\n\n**Íñigo Saldaña (refutador 1).** Tu pregunta del examen cruzado fijó el criterio del debate. En la refutación vas a la raíz: el efecto de Nigeria y a quién llegó [3164], el alcance de Harvard, y la imagen del «espejo de probador» es muy buena. Para mejorar: te pasaste 10 s, controla el reloj sobre todo cuando concedes interpelaciones. El argumento de que la escuela que integra la IA tampoco apaga el móvil se puede leer como un factor que se anula en la comparación: justifica por qué cuenta. «Evitar un daño no es sumar» es correcto. Desarróllalo, porque es tu mejor arma frente al tutor.\n\n**Marta Quiles (refutadora 2 y refutación cruzada).** Muy precisa: «la necesidad, sí; el remedio, no», el «puede» del tiempo que se ahorra la profesora y la respuesta sobre Hugo son golpes limpios. «Lo probado en el aula, lo prometido en la cocina» resume muy bien el problema del rival. Para mejorar: decir que, si Tribuna también evalúa sin IA, «esa es nuestra regla» no se sigue de las premisas, porque examinar sin una herramienta no demuestra que no sea útil. Ante una pregunta condicional como la de Lucía, contesta primero a la condición, para que tu concesión no se convierta en el anzuelo del rival.\n\n**Joaquín Ferrándiz (conclusor).** Buena conclusión: empiezas por lo mejor del rival, no traes nada nuevo, pesas con el criterio aceptado y el final es contundente. En el examen cruzado y en la interpelación pediste datos concretos, y eso funcionó. Para mejorar: Stanford siguió sin respuesta directa. «En manos ajenas» no basta, porque el docente forma parte del sistema por el que se pregunta. Y del pilar de proteger, al final solo quedaba la falta de formación. Dale a cada pilar una frase que diga qué queda en pie y por qué pesa.\n\n**Álex Moreno (juez de forma):** **Clara Benlloch (introductora).** Quintiliano y Milón: un exordio original y erudito, con un giro que se entiende al instante (la grúa). «Esa grúa tiene hoy nombre» engancha. Ordenar el caso en enseñar, acreditar y proteger, siguiendo la carta, da una contextualización muy clara. «Como bajar de un seis a un cinco» es un ejemplo de cómo humanizar una cifra. A mejorar:\n- En los puntos segundo y tercero se amontonan las pruebas (nueve de cada diez, seis de cada diez, UNESCO, Almendralejo, tres de cada cuatro). Elige las dos que más pesen y deja respirar.\n- En el examen cruzado, «Probado, lo concedemos» contradice vuestra propia regla de peso («un daño probado pesa más que un beneficio prometido»), y el rival lo usó hasta la conclusión. Antes de conceder, pon el límite («probado en el aula y con el docente, no en la cocina»).\n- Usar en la exposición las respuestas del examen cruzado es buena idea. Cuida que no se convierta en refutar antes de tiempo.\n\n**Íñigo Saldaña (refutador 1).** Aceptar la imagen del entrenador y darle la vuelta («a un entrenador se le juzga por lo que levanta su atleta el día de la prueba») y rematarla con el «espejo de probador» es de lo mejor del debate. «Menos sudor, menos músculo» se queda en la memoria. Recordar quién tiene que probar «beneficiosa» fue oportuno. A mejorar:\n- Acabaste justo en el límite (5:10). Hiciste dos recapitulaciones en un turno: quita una.\n- «Evitar un daño no es sumar» es sólido, pero deja sin respuesta el lado docente (copiloto de Stanford, tiempo de preparación). Responde también a la mejor carta del rival, no solo a la que te conviene.\n\n**Marta Quiles (refutadora 2 y de la refutación cruzada).** Naturalidad y humor («yo ya tengo bastante con mi reloj»), y frases con un ritmo excelente: «Un empate y una resta. Eso, Nerea, no es sumar» o «un tiempo ahorrado es un hecho; un tiempo devuelto, una promesa». En la refutación cruzada, recoger la cita que el rival te lanzaba y darle la vuelta («la palabra que se salta: si») fue brillante. A mejorar:\n- «Si lo sustituyera, dejaría de perder, lo concedo» no hacía falta. Podías responder directamente que no hay prueba de que lo sustituya.\n- «Para saber si aprendió, también Tribuna le quita la IA: esa es nuestra regla» es ingenioso, pero confunde evaluar sin la herramienta con educar sin ella. Un jurado atento lo nota.\n\n**Joaquín Ferrándiz (conclusor).** El examen de junio y «el silencio del folio en blanco» son un gran comienzo. Empezar por lo mejor del rival es una técnica madura, y anticipar la mañana siguiente fue valiente. A mejorar:\n- Repetiste casi literalmente frases de Marta e Íñigo («resta/empata», «manos ajenas», «dejad que Aitana cargue con su ternero»). La conclusión debe sintetizar con palabras propias.\n- Si anticipas la escena del rival, respóndela tú antes de que la cuenten. Si no, le dejas el remate perfecto.\n\n**Equipo.** La metáfora de Milón hilada en los cuatro turnos dio una gran unidad. Evitad que el cierre sea casi idéntico en tres finales: cambiad la imagen o el ángulo. En el fondo, llamar «manos ajenas» al docente choca con una tesis rival que pone la IA precisamente en manos del docente, y el docente forma parte del sistema educativo de la pregunta. Preparad para el lado docente una respuesta que vaya más allá de «es una promesa».\n\n**Isabel Garrigós (jueza principal):** **Clara Benlloch (introductora).** Es una exposición inicial excelente: Quintiliano y Milón son originales y sostienen el debate entero. La lectura del «es» frente al «podría ser» es fina, y las tres tareas del sistema (enseñar, acreditar, proteger) recogen muy bien el quién, el cómo y la evaluación que plantea la carta. Usar las concesiones del examen cruzado para enmarcar es legítimo, pero mantenlo en el marco y no pases a refutar. En tu examen cruzado, «Probado, lo concedemos» se convirtió en la palanca del rival. Prepara una concesión acotada, por ejemplo: «probado en ensayos con herramientas que hoy el sistema español no tiene».\n\n**Íñigo Saldaña (refutador 1).** El «espejo de probador» y el uso de [3164] sobre Nigeria (efecto concentrado en los aventajados y menor que el de los tutores anteriores) fueron precisos y muy dañinos, y respondiste con solvencia a las dos interpelaciones. Lo que tienes que trabajar:\n- La cuenta «resta + empata» deja fuera los beneficios que vuestro equipo había concedido. Hay que pesarlos, no apartarlos.\n- La frase «quien tiene que probar es quien dice beneficiosa» no ayuda en este formato: los dos equipos tienen que probar.\n- Descartar Harvard por ser universitario cuando [3152] también lo es te expone.\n- Vigila el reloj: te pasaste diez segundos.\n\n**Marta Quiles (refutadora 2 y de la refutación cruzada).** Tienes un filo dialéctico notable. «La necesidad, sí; el remedio, no», el «puede» del tiempo ahorrado, la respuesta sobre Hugo y, sobre todo, el «si» de la refutación cruzada fueron lo más agudo del debate. La concesión a Lucía («dejaría de perder») abrió una puerta que el rival aprovechó: prepara cómo responder a esa pregunta sin conceder el contrafactual. «Para acreditar, también ellos se llevan la grúa» es ingenioso, pero mezcla evaluar sin IA con que la IA perjudique el aprendizaje, y un jurado atento lo nota.\n\n**Joaquín Ferrándiz (conclusor).** La imagen del examen de junio abre bien la conclusión, y tus interpelaciones fueron certeras. La conclusión, sin embargo, repite más que pesa. Describir el beneficio del rival como «colgado de un si» no se ajusta a lo que vuestro equipo había concedido (Stanford, Nigeria, el tiempo del profesorado). Tenías que explicar por qué esos beneficios del lado del docente no hacen beneficiosa la IA para el sistema, en lugar de llamarlos «ajenos».\n\n**Equipo.** Mostrasteis una coherencia ejemplar: cada orador construye sobre el anterior y citáis con exactitud las palabras del rival. Para mejorar:\n- Habéis llevado la pregunta a «Aitana sola en la cocina», pero la pregunta es sobre el sistema educativo, y el profesorado forma parte de él.\n- La protección de datos de menores, que plantea la carta, quedó sin desarrollar, y no usasteis el aplazamiento de las obligaciones de alto riesgo ([3162]).\n- La metáfora del ternero acaba gastándose: guardadla para los momentos que la necesiten."
+  },
+  "feedback": "#### Tribuna (a favor)\n\n**Carmen Llorens (jueza de fondo):** **Equipo.** Habéis tenido un caso claro (la IA «en manos de un docente»), una regla para pesar fácil de seguir y un uso de las concesiones del rival excelente. Lo que más os ha frenado es que los dos puentes del caso, que el tutor llegue a la cocina y sustituya al chat y que la ayuda llegue al que se queda atrás, se apoyaban en Aitana y no en pruebas. La historia tiene que ilustrar el argumento, no ocupar su lugar. Preparad una respuesta con fichas a dos ataques que os volverán a hacer: el tutor con salvaguardas empata [3163] y la ayuda llega sobre todo a los aventajados [3164]. Y un argumento lógico que os faltó: si el chat del bolsillo está tanto en la escuela que integra la IA como en la que no, en la comparación se anula, y lo que hay que medir es lo que añade la integración. Todos os pasasteis unos segundos del tiempo. Ninguno llegó al aviso, pero apuntad a clavarlo.\n\n**Lucía Navarro (introductora).** El exordio es vivo y concreto, la tesis va bien acotada («beneficiosa no es perfecta») y justificasteis con criterio por qué os apartabais de la definición de la carta. En el examen cruzado concediste el criterio («por lo que sabe después, sin ella») y el objeto («de los dos») sin ponerles límites, y Ágora construyó todo su caso sobre eso. Antes de conceder, acota: «de los dos, pero lo que se juzga es qué hace la escuela». Y aprovecha para decir qué miden Nigeria y Stanford. El tercer argumento (Hugo) necesita un resultado medido, no solo la descripción de la plataforma [3308] y cuántos alumnos hay [3314]. Cuando pases el ensayo de Stanford (tutores de un programa) a una profesora de instituto, dilo con cuidado.\n\n**Adrián Pastor (refutador 1).** Muy buen turno: contestas a los tres pilares en orden, la imagen de la grúa frente al entrenador funciona, usas las concesiones con precisión y llevas bien las interpelaciones. Para mejorar: [3312] (cuántos alumnos copiaban antes) no contesta a [3156] (trabajos de IA que no se detectan y sacan mejor nota). Busca una respuesta directa a lo de acreditar. Cuando Joaquín te pidió datos de España, concediste «ninguno» y no le diste la vuelta. Podías haber explicado por qué un ensayo extranjero bien diseñado sí sirve con el criterio que aceptaron los dos equipos.\n\n**Nerea Gil (refutadora 2 y refutación cruzada).** Ordenas muy bien los choques. «La columna que falta» y el ternero demasiado pesado son buenos recursos, y unir el tiempo que ahorra la profesora con la respuesta del propio Ágora fue de lo mejor del debate. Para mejorar: decir que la falsa confianza «es una creencia, no una nota peor» le quita importancia a un daño real. Además, [3310] no dice que esa confianza se corrija evaluando el proceso: no estires las fichas. En la refutación cruzada, el «si» de la sustitución lo contestaste con la historia («esa noche no abrió el chat»). Hacía falta una razón o una prueba. Cuando os citen [3164], recordad que «se beneficiaron especialmente» unos no quiere decir que los demás no ganaran.\n\n**Rubén Sempere (conclusor).** Tu pregunta en el examen cruzado (¿beneficio probado o prometido?) fue de las mejores del debate. En la conclusión recoges las concesiones con fidelidad y la ordenas en tres choques claros. Para mejorar: el final cierra la historia con un desenlace inventado y lo presenta como si resolviera el debate. Un jurado que pide pruebas lo descuenta. Usa la conclusión para cerrar con lógica o con datos los puntos que siguen abiertos (la sustitución, el reparto), y deja la historia como broche, no como argumento.\n\n**Álex Moreno (juez de forma):** **Lucía Navarro (introductora).** El exordio es de primera: detalles concretos (el lápiz mordido, los cuarenta minutos, la mano que no se levanta) y una línea redonda, «Aitana es un nombre inventado; lo que le pasa, no». Anunciar que Rubén contaría la mañana siguiente es un recurso de equipo excelente. Fondo: justificaste bien que te apartabas de la definición de la carta («toda herramienta tiene una mano detrás») y diste una regla de peso clara. A mejorar:\n- En el examen cruzado, «de los dos» le dio a Ágora permiso para cargaros el ChatGPT del móvil durante todo el debate. Ante una pregunta de alcance, delimita primero: «defendemos la IA que integra la escuela; la otra ya está, con nosotros o sin nosotros».\n- «En la cocina no está la profesora, lo concedo» también se usó contra vosotros hasta el final. Lleva preparada la respuesta a la objeción más previsible de tu propio relato.\n- Tres personajes en cuatro minutos son muchos: Hugo quedó poco desarrollado. Llamar «Marta» a la profesora, igual que a una oradora rival, os obligó a aclarar «Marta Quiles» y le regaló un chiste a Ágora. Elegid nombres que no choquen.\n\n**Adrián Pastor (refutador 1).** Abrir con la frase de Clara y ponerle cara fue muy eficaz. «El esfuerzo, para quien no puede pagar; la ayuda, para quien sí» y «grúa frente a entrenador» son las mejores imágenes de vuestro equipo. Gestionaste muy bien las interpelaciones: ante Joaquín, le devolviste que tampoco el estudio de Clara mide alumnos españoles. A mejorar:\n- El párrafo en el que encadenas el ensayo de PNAS, Nigeria y Harvard se amontona. Una cifra por frase, y deja una pausa después de cada una.\n- La falsa confianza del tutor estaba en la propia ficha del ensayo de PNAS que citabais. Anticípala antes de que el rival la convierta en un espejo de probador.\n\n**Nerea Gil (refutadora 2 y de la refutación cruzada).** «Cuando lo que tienes delante pesa más que tú, no ganas músculo: te lesionas o lo dejas» es un uso brillante de la metáfora del rival. «A su cuenta le falta una columna» se entiende a la primera. A mejorar:\n- «Es una creencia, no una nota peor» es una respuesta débil a la falsa confianza, y el rival la citó varias veces. Busca una respuesta con evidencia, o explica por qué esa confianza no daña el aprendizaje.\n- Sobre Nigeria, concediste sin contraatacar. Que gane más quien va por delante no significa que el resto no gane: el efecto medio fue positivo.\n- En la refutación cruzada, «esa noche Aitana no lo abrió» es un hecho de un personaje inventado. No responde a «nadie ha probado que el tutor sustituya al chat».\n- Tu orden en choques es claro, pero «Primer choque… Segundo choque…» suena algo mecánico. Varía las transiciones.\n\n**Rubén Sempere (conclusor).** Tu pregunta en el examen cruzado (¿beneficio probado o prometido?) fue de las más finas del debate. «Este debate empezó en una cocina y termina en una pizarra» es un gran comienzo, y la escena final, con frases cortas y silencios, cierra el arco que abrió Lucía. A mejorar:\n- La enumeración de concesiones («Clara…, Marta Quiles…, Clara también…») suena a inventario. Resúmela en una frase y deja tiempo a la escena.\n- La escena es ficción, y el rival ya la había llamado «lo prometido». Átala a una evidencia: la profesora que ve en qué paso se perdió Aitana es la de la ficha de la Oficina C [3308].\n- No atribuyas a la herramienta un efecto que no está en ninguna ficha («le dio el valor de levantar la mano»), menos aún cuando el rival os ha traído la falsa confianza.\n\n**Equipo.** Vuestra coherencia narrativa entre los cuatro oradores es ejemplar. Para el próximo debate, el lado docente (copiloto de IA, tiempo ahorrado) fue lo que mejor resistió. Dadle más peso, y no dejéis que todo el choque se juegue en la cocina, que es donde el rival os esperaba.\n\n**Isabel Garrigós (jueza principal):** **Lucía Navarro (introductora).** La apertura de la cocina a las once y veinte engancha, y la regla de pesaje es clara y sirve para todo el debate («qué le pasa al alumno que hoy se queda atrás»). Hiciste bien en justificar que os apartabais de la definición de la carta («toda herramienta tiene una mano detrás»). Lo que tienes que cuidar es el examen cruzado. «De los dos», «en la cocina no está la profesora, lo concedo» y «por lo que sabe después, sin ella» fueron honestas, pero Ágora construyó su caso entero sobre ellas. Prepara respuestas que concedan sin abrir el marco, por ejemplo: «el chat del móvil existe con o sin escuela; lo que juzgamos es el sistema». El argumento de Hugo quedó flojo: [3314] mide cuántos alumnos necesitan apoyo y [3308] que la herramienta está disponible, pero ninguna de las dos mide aprendizaje.\n\n**Adrián Pastor (refutador 1).** La distinción entre grúa y entrenador es la mejor imagen de vuestro equipo, y volver contra Ágora su propia regla («con su vara, la balanza cae de nuestro lado») fue muy eficaz. También desactivaste bien Almendralejo y la cuestión de la copia con [3312] y [3310]. Admitir que no había datos de alumnos españoles fue honesto. La próxima vez acompáñalo de por qué los ensayos extranjeros son trasladables, o de por qué no hace falta que lo sean.\n\n**Nerea Gil (refutadora 2 y de la refutación cruzada).** «A su cuenta le falta una columna» es la refutación estructural más útil de vuestro lado. Además distinguiste con precisión el ensayo alemán (ChatGPT tal cual) del tutor, con apoyo en la OCDE. En equidad concediste Nigeria sin contrapeso: «ganar menos no es no ganar» estaba disponible. En la refutación cruzada respondiste a la pregunta de la sustitución con el relato («esa noche no lo abrió»), y una ficción no prueba un choque. Busca un argumento, por ejemplo qué herramienta da y supervisa la escuela, o un dato.\n\n**Rubén Sempere (conclusor).** Tu pregunta en el examen cruzado arrancó el «probado» que sostuvo vuestro caso, y tus interpelaciones fueron oportunas. La conclusión está bien ordenada en tres choques y las concesiones que citas son exactas. El cierre emociona, pero resuelve con ficción justo lo que estaba en disputa (si Aitana puede sola, sin pantalla). Ancla ese final a la evidencia que lo ilustra.\n\n**Equipo.** Tenéis evidencias diversas y bien citadas, y las cuatro voces se reparten el trabajo con equilibrio. Para mejorar:\n- No usasteis el marco normativo que plantea la carta: teníais el considerando 56 del Reglamento de IA ([3313]).\n- No tocasteis la protección de datos de menores.\n- No señalasteis que Ágora descartaba Harvard por ser universitario mientras usaba estudios universitarios ([3152] y [3156]).\n- Os apoyasteis demasiado en un relato inventado para cerrar choques que piden pruebas.\n\n#### Ágora (en contra)\n\n**Carmen Llorens (jueza de fondo):** **Equipo.** Habéis tenido un caso muy coherente, con un criterio fijado pronto y mantenido por los cuatro, pruebas muy bien escogidas para ese criterio (PNAS) y una refutación que no niega las pruebas del rival, sino que demuestra que no sostienen su regla. Lo que más os ha costado es que algunas concesiones del examen cruzado («probado, lo concedemos», «dejaría de perder») debilitaron vuestra regla de pesar y el rival se apoyó en ellas. Y el pilar de proteger perdió fuerza al conceder lo de Almendralejo. Vigilad dos saltos lógicos. Primero, «beneficio en manos ajenas»: los docentes también forman parte del sistema educativo. Segundo, sumar el chat del bolsillo a la escuela que integra la IA: si el chat está en las dos escuelas, explicad por qué cuenta igualmente, por ejemplo porque el rival aceptó juzgar «los dos». Y nunca dejasteis sin respuesta el ensayo de Stanford, la IA en manos del docente.\n\n**Clara Benlloch (introductora).** Exordio original y bien hilado (Quintiliano, Milón), definición clara a partir de las tres tareas que señala la carta y pruebas precisas. Para mejorar: en el examen cruzado, antes de conceder, pon el límite («probado para esas herramientas y esos alumnos, no para la IA que hay hoy»). Conceder primero y matizar después le dio al rival una frase que citar durante todo el debate. Almendralejo pasó fuera de la escuela: para el pilar de proteger, busca un caso dentro del centro o plantéalo de otra forma. Y prevé que el rival responda «no proponemos detectores».\n\n**Íñigo Saldaña (refutador 1).** Tu pregunta del examen cruzado fijó el criterio del debate. En la refutación vas a la raíz: el efecto de Nigeria y a quién llegó [3164], el alcance de Harvard, y la imagen del «espejo de probador» es muy buena. Para mejorar: te pasaste 10 s, controla el reloj sobre todo cuando concedes interpelaciones. El argumento de que la escuela que integra la IA tampoco apaga el móvil se puede leer como un factor que se anula en la comparación: justifica por qué cuenta. «Evitar un daño no es sumar» es correcto. Desarróllalo, porque es tu mejor arma frente al tutor.\n\n**Marta Quiles (refutadora 2 y refutación cruzada).** Muy precisa: «la necesidad, sí; el remedio, no», el «puede» del tiempo que se ahorra la profesora y la respuesta sobre Hugo son golpes limpios. «Lo probado en el aula, lo prometido en la cocina» resume muy bien el problema del rival. Para mejorar: decir que, si Tribuna también evalúa sin IA, «esa es nuestra regla» no se sigue de las premisas, porque examinar sin una herramienta no demuestra que no sea útil. Ante una pregunta condicional como la de Lucía, contesta primero a la condición, para que tu concesión no se convierta en el anzuelo del rival.\n\n**Joaquín Ferrándiz (conclusor).** Buena conclusión: empiezas por lo mejor del rival, no traes nada nuevo, pesas con el criterio aceptado y el final es contundente. En el examen cruzado y en la interpelación pediste datos concretos, y eso funcionó. Para mejorar: Stanford siguió sin respuesta directa. «En manos ajenas» no basta, porque el docente forma parte del sistema por el que se pregunta. Y del pilar de proteger, al final solo quedaba la falta de formación. Dale a cada pilar una frase que diga qué queda en pie y por qué pesa.\n\n**Álex Moreno (juez de forma):** **Clara Benlloch (introductora).** Quintiliano y Milón: un exordio original y erudito, con un giro que se entiende al instante (la grúa). «Esa grúa tiene hoy nombre» engancha. Ordenar el caso en enseñar, acreditar y proteger, siguiendo la carta, da una contextualización muy clara. «Como bajar de un seis a un cinco» es un ejemplo de cómo humanizar una cifra. A mejorar:\n- En los puntos segundo y tercero se amontonan las pruebas (nueve de cada diez, seis de cada diez, UNESCO, Almendralejo, tres de cada cuatro). Elige las dos que más pesen y deja respirar.\n- En el examen cruzado, «Probado, lo concedemos» contradice vuestra propia regla de peso («un daño probado pesa más que un beneficio prometido»), y el rival lo usó hasta la conclusión. Antes de conceder, pon el límite («probado en el aula y con el docente, no en la cocina»).\n- Usar en la exposición las respuestas del examen cruzado es buena idea. Cuida que no se convierta en refutar antes de tiempo.\n\n**Íñigo Saldaña (refutador 1).** Aceptar la imagen del entrenador y darle la vuelta («a un entrenador se le juzga por lo que levanta su atleta el día de la prueba») y rematarla con el «espejo de probador» es de lo mejor del debate. «Menos sudor, menos músculo» se queda en la memoria. Recordar quién tiene que probar «beneficiosa» fue oportuno. A mejorar:\n- Acabaste justo en el límite (5:10). Hiciste dos recapitulaciones en un turno: quita una.\n- «Evitar un daño no es sumar» es sólido, pero deja sin respuesta el lado docente (copiloto de Stanford, tiempo de preparación). Responde también a la mejor carta del rival, no solo a la que te conviene.\n\n**Marta Quiles (refutadora 2 y de la refutación cruzada).** Naturalidad y humor («yo ya tengo bastante con mi reloj»), y frases con un ritmo excelente: «Un empate y una resta. Eso, Nerea, no es sumar» o «un tiempo ahorrado es un hecho; un tiempo devuelto, una promesa». En la refutación cruzada, recoger la cita que el rival te lanzaba y darle la vuelta («la palabra que se salta: si») fue brillante. A mejorar:\n- «Si lo sustituyera, dejaría de perder, lo concedo» no hacía falta. Podías responder directamente que no hay prueba de que lo sustituya.\n- «Para saber si aprendió, también Tribuna le quita la IA: esa es nuestra regla» es ingenioso, pero confunde evaluar sin la herramienta con educar sin ella. Un jurado atento lo nota.\n\n**Joaquín Ferrándiz (conclusor).** El examen de junio y «el silencio del folio en blanco» son un gran comienzo. Empezar por lo mejor del rival es una técnica madura, y anticipar la mañana siguiente fue valiente. A mejorar:\n- Repetiste casi literalmente frases de Marta e Íñigo («resta/empata», «manos ajenas», «dejad que Aitana cargue con su ternero»). La conclusión debe sintetizar con palabras propias.\n- Si anticipas la escena del rival, respóndela tú antes de que la cuenten. Si no, le dejas el remate perfecto.\n\n**Equipo.** La metáfora de Milón hilada en los cuatro turnos dio una gran unidad. Evitad que el cierre sea casi idéntico en tres finales: cambiad la imagen o el ángulo. En el fondo, llamar «manos ajenas» al docente choca con una tesis rival que pone la IA precisamente en manos del docente, y el docente forma parte del sistema educativo de la pregunta. Preparad para el lado docente una respuesta que vaya más allá de «es una promesa».\n\n**Isabel Garrigós (jueza principal):** **Clara Benlloch (introductora).** Es una exposición inicial excelente: Quintiliano y Milón son originales y sostienen el debate entero. La lectura del «es» frente al «podría ser» es fina, y las tres tareas del sistema (enseñar, acreditar, proteger) recogen muy bien el quién, el cómo y la evaluación que plantea la carta. Usar las concesiones del examen cruzado para enmarcar es legítimo, pero mantenlo en el marco y no pases a refutar. En tu examen cruzado, «Probado, lo concedemos» se convirtió en la palanca del rival. Prepara una concesión acotada, por ejemplo: «probado en ensayos con herramientas que hoy el sistema español no tiene».\n\n**Íñigo Saldaña (refutador 1).** El «espejo de probador» y el uso de [3164] sobre Nigeria (efecto concentrado en los aventajados y menor que el de los tutores anteriores) fueron precisos y muy dañinos, y respondiste con solvencia a las dos interpelaciones. Lo que tienes que trabajar:\n- La cuenta «resta + empata» deja fuera los beneficios que vuestro equipo había concedido. Hay que pesarlos, no apartarlos.\n- La frase «quien tiene que probar es quien dice beneficiosa» no ayuda en este formato: los dos equipos tienen que probar.\n- Descartar Harvard por ser universitario cuando [3152] también lo es te expone.\n- Vigila el reloj: te pasaste diez segundos.\n\n**Marta Quiles (refutadora 2 y de la refutación cruzada).** Tienes un filo dialéctico notable. «La necesidad, sí; el remedio, no», el «puede» del tiempo ahorrado, la respuesta sobre Hugo y, sobre todo, el «si» de la refutación cruzada fueron lo más agudo del debate. La concesión a Lucía («dejaría de perder») abrió una puerta que el rival aprovechó: prepara cómo responder a esa pregunta sin conceder el contrafactual. «Para acreditar, también ellos se llevan la grúa» es ingenioso, pero mezcla evaluar sin IA con que la IA perjudique el aprendizaje, y un jurado atento lo nota.\n\n**Joaquín Ferrándiz (conclusor).** La imagen del examen de junio abre bien la conclusión, y tus interpelaciones fueron certeras. La conclusión, sin embargo, repite más que pesa. Describir el beneficio del rival como «colgado de un si» no se ajusta a lo que vuestro equipo había concedido (Stanford, Nigeria, el tiempo del profesorado). Tenías que explicar por qué esos beneficios del lado del docente no hacen beneficiosa la IA para el sistema, en lugar de llamarlos «ajenos».\n\n**Equipo.** Mostrasteis una coherencia ejemplar: cada orador construye sobre el anterior y citáis con exactitud las palabras del rival. Para mejorar:\n- Habéis llevado la pregunta a «Aitana sola en la cocina», pero la pregunta es sobre el sistema educativo, y el profesorado forma parte de él.\n- La protección de datos de menores, que plantea la carta, quedó sin desarrollar, y no usasteis el aplazamiento de las obligaciones de alto riesgo ([3162]).\n- La metáfora del ternero acaba gastándose: guardadla para los momentos que la necesiten."
+ },
+ "volver": {
+  "url": "../../../torneo.html",
+  "texto": "Volver al torneo"
+ },
+ "banco": "../../evidencias.html"
+}

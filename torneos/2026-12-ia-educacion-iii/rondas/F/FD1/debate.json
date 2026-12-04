@@ -1,0 +1,1274 @@
+{
+ "tema": "¿Es la inteligencia artificial una herramienta beneficiosa para el sistema educativo?",
+ "subtitulo": "III Torneo de Agentes de Debate · Final · Sala 1",
+ "ppm": 150,
+ "equipos": {
+  "favor": {
+   "nombre": "Ágora",
+   "lema": "La palabra bien dicha",
+   "tesis": "Sí: usada con diseño pedagógico y en manos del maestro, la IA mejora quién enseña, cómo se enseña y cómo se evalúa, y une por fin la atención de un tutor y la escuela para todos.",
+   "argumentos": [
+    "A1. Quién enseña: la IA no sustituye al maestro, lo eleva",
+    "A2. Cómo se enseña: el preceptor de unos pocos, al alcance de todos",
+    "A3. De qué manera se evalúa: corregir a todos para acompañar a cada uno"
+   ],
+   "oradores": {
+    "introductor": "Clara Benlloch",
+    "refutador1": "Íñigo Saldaña",
+    "refutador2": "Marta Quiles",
+    "conclusor": "Joaquín Ferrándiz"
+   },
+   "aspectos": {
+    "introductor": {
+     "piel": "#5c3a21",
+     "pelo": "#2f6fb0",
+     "estilo": "rapado",
+     "accesorio": "gafas",
+     "prenda": "polo",
+     "color": "#c9a227",
+     "oscuro": "#90741c"
+    },
+    "refutador1": {
+     "piel": "#ffdbac",
+     "pelo": "#b03a48",
+     "estilo": "corto",
+     "accesorio": "bigote",
+     "prenda": "jersey",
+     "color": "#c9a227",
+     "oscuro": "#90741c"
+    },
+    "refutador2": {
+     "piel": "#f1c27d",
+     "pelo": "#e8d7a8",
+     "estilo": "mono",
+     "accesorio": "barba",
+     "prenda": "americana",
+     "color": "#c9a227",
+     "oscuro": "#90741c"
+    },
+    "conclusor": {
+     "piel": "#f1c27d",
+     "pelo": "#a0522d",
+     "estilo": "afro",
+     "accesorio": "pecas",
+     "prenda": "jersey",
+     "color": "#c9a227",
+     "oscuro": "#90741c"
+    }
+   }
+  },
+  "contra": {
+   "nombre": "Método",
+   "lema": "Primero, los datos",
+   "tesis": "No: tal como entra hoy en el sistema educativo, la IA sube la nota de lo que el alumno entrega y baja lo que el alumno sabe, deja al sistema sin forma de certificar quién ha aprendido y carga la factura sobre los que menos tienen.",
+   "argumentos": [
+    "La nota prestada",
+    "El sistema ya no puede certificar quién sabe qué",
+    "La factura la pagan los que menos tienen"
+   ],
+   "oradores": {
+    "introductor": "Sofía Llorca",
+    "refutador1": "Daniel Mira",
+    "refutador2": "Paula Esteve",
+    "conclusor": "Héctor Molina"
+   },
+   "aspectos": {
+    "introductor": {
+     "piel": "#5c3a21",
+     "pelo": "#a0522d",
+     "estilo": "rizado",
+     "accesorio": "diadema",
+     "prenda": "polo",
+     "color": "#1f9e89",
+     "oscuro": "#167162"
+    },
+    "refutador1": {
+     "piel": "#c68642",
+     "pelo": "#3b2416",
+     "estilo": "coleta",
+     "accesorio": "pecas",
+     "prenda": "corbata",
+     "color": "#1f9e89",
+     "oscuro": "#167162"
+    },
+    "refutador2": {
+     "piel": "#5c3a21",
+     "pelo": "#a0522d",
+     "estilo": "melena",
+     "accesorio": "pendientes",
+     "prenda": "jersey",
+     "color": "#1f9e89",
+     "oscuro": "#167162"
+    },
+    "conclusor": {
+     "piel": "#f1c27d",
+     "pelo": "#2f6fb0",
+     "estilo": "tupe",
+     "accesorio": "bigote",
+     "prenda": "polo",
+     "color": "#1f9e89",
+     "oscuro": "#167162"
+    }
+   }
+  }
+ },
+ "fases": [
+  {
+   "n": 1,
+   "key": "intro_favor",
+   "nombre": "Exposición inicial de Ágora (a favor)",
+   "seg": 240,
+   "equipo": "favor",
+   "tipo": "intro",
+   "rol": "introductor",
+   "turnos": [
+    {
+     "equipo": "favor",
+     "rol": "introductor",
+     "nombre": "Clara Benlloch",
+     "tipo": "discurso",
+     "texto": "Roma, finales del siglo primero. Quintiliano, un maestro nacido en Calahorra, se sienta a escribir cómo educar a un niño. Duda entre dos caminos: en casa, con un preceptor solo para él, o en la escuela, con todos. El preceptor daba toda su atención, pero se conseguía con influencia, con dinero o con amistades. Quintiliano eligió la escuela de todos, y aun así dejó escrito un deseo: nada impide que esa atención se dé también en la escuela.\n\nNada lo impedía. Salvo todo: el dinero, el tiempo, el número.\n\nSeñoras y señores del jurado, compañeros de Método, buenas tardes. Durante veinte siglos hubo que elegir entre el preceptor de unos pocos y la escuela de todos. Hoy ya no. Por eso Ágora defiende que sí: la inteligencia artificial es una herramienta beneficiosa para el sistema educativo.\n\nNo discutimos si llegará: ya la usa uno de cada tres profesores españoles de secundaria, según el Ministerio [3114]. Discutimos si aporta más de lo que resta. Por inteligencia artificial entendemos tutores, ayudantes del docente y correctores automáticos, y el chatbot del alumno. La carta la describe actuando sin intervención humana, y ahí nos apartamos, porque la pregunta dice herramienta, y una herramienta tiene una mano que la guía.\n\nPara pesar el debate, una regla en tres tiempos. Lo medido en aulas reales pesa más que lo temido. Lo que se corrige con diseño y con ley no es razón para quedarse fuera. Y, a igualdad, pesa más lo que llega a quien menos tiene. Queda una pregunta de alcance: si el sistema dice no, ¿qué cambia? El chatbot seguirá en el móvil del alumno; solo desaparece la versión guiada.\n\nNuestra tesis: usada con diseño pedagógico y en manos del maestro, la IA mejora quién enseña, cómo se enseña y cómo se evalúa. Las tres preguntas de la carta, en su orden.\n\nPrimero, quién enseña. Lo que más estresa al profesor español es el papeleo, muy por encima de la OCDE [3106]. En un ensayo inglés de la Education Endowment Foundation [3105], los profesores de ciencias que prepararon sus clases con ChatGPT tardaron casi un tercio menos, sin perder calidad. La IA no sustituye al maestro: le devuelve horas para serlo.\n\nSegundo, cómo se enseña. Un ensayo de Harvard [3101] comparó un tutor de IA bien diseñado con una buena clase de aprendizaje activo: con el tutor aprendieron más del doble, en menos tiempo. ¿Solo para la élite? Un ensayo de Stanford con alumnos de comunidades desfavorecidas [3102] dio la IA a sus tutores como copiloto, y ayudó donde más falta hacía: con los tutores peor valorados, nueve alumnos más de cada cien dominaron los temas de matemáticas.\n\nTercero, cómo se evalúa. Pensad en una profesora un domingo por la noche, con treinta redacciones sobre la mesa. Corrige diez; las otras veinte esperan. En Brasil, en un experimento con escuelas públicas [3107], la IA corrigió las redacciones de práctica: los alumnos escribieron mejor y sus profesores personalizaron más su enseñanza. Y la mejora llegó al examen de acceso, donde cada alumno escribe solo: según el J-PAL del MIT [3108], se cerró casi una décima parte de la brecha en redacción entre pública y privada. El estado lo midió y lo extendió: más de cien mil inscritos desde 2020. ¿Brasil no es España? No. Pero aquella profesora del domingo sí es nuestra: corregir preocupa más a nuestros profesores de secundaria que a los de la OCDE [3106].\n\nUn maestro con tiempo, un tutor para cada alumno y una corrección que llega a todos. Nada lo impide, escribió Quintiliano. Y durante veinte siglos lo impidió todo: el dinero, el tiempo, el número. Hoy, por fin, nada lo impide."
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 2,
+   "key": "preguntas_favor",
+   "nombre": "Examen cruzado a Ágora (a favor)",
+   "seg": 120,
+   "equipo": "favor",
+   "tipo": "preguntas",
+   "rol": "introductor",
+   "turnos": [
+    {
+     "equipo": "contra",
+     "rol": "refutador1",
+     "nombre": "Daniel Mira",
+     "tipo": "pregunta",
+     "texto": "El ensayo inglés de los profesores de ciencias, ¿midió si sus alumnos aprendieron más, o solo cuánto tardaba el profesor en preparar la clase?",
+     "manos": [
+      {
+       "equipo": "contra",
+       "rol": "introductor",
+       "nombre": "Sofía Llorca",
+       "pregunta": "Habéis dicho que el chatbot seguirá en el móvil del alumno. Ese chatbot que el alumno usa solo, en casa, ¿forma parte de la herramienta que defendéis o queda fuera?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "conclusor",
+       "nombre": "Héctor Molina",
+       "pregunta": "Vuestra regla dice que lo que se corrige con diseño y con ley no es razón para quedarse fuera. Hoy, en cada aula, ¿quién pone ese diseño?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "refutador1",
+       "nombre": "Daniel Mira",
+       "pregunta": "El ensayo inglés de los profesores de ciencias, ¿midió si sus alumnos aprendieron más, o solo cuánto tardaba el profesor en preparar la clase?"
+      }
+     ]
+    },
+    {
+     "equipo": "favor",
+     "rol": "introductor",
+     "nombre": "Clara Benlloch",
+     "tipo": "respuesta",
+     "texto": "Daniel, solo el tiempo y la calidad de los materiales, que juzgó un panel de expertos [3105]; el aprendizaje de los alumnos, no. Ese ensayo prueba horas devueltas, que es nuestro primer argumento. El aprendizaje lo miden Harvard y Brasil, este en un examen de acceso real [3101, 3108]."
+    },
+    {
+     "equipo": "contra",
+     "rol": "introductor",
+     "nombre": "Sofía Llorca",
+     "tipo": "pregunta",
+     "texto": "Clara, vuestra definición incluye el chatbot del alumno. Cuando lo usa solo, en casa, sin diseño pedagógico ni maestro, ¿está dentro de vuestra tesis o fuera?",
+     "manos": [
+      {
+       "equipo": "contra",
+       "rol": "introductor",
+       "nombre": "Sofía Llorca",
+       "pregunta": "Clara, vuestra definición incluye el chatbot del alumno. Cuando lo usa solo, en casa, sin diseño pedagógico ni maestro, ¿está dentro de vuestra tesis o fuera?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "conclusor",
+       "nombre": "Héctor Molina",
+       "pregunta": "Decís «en manos del maestro». ¿Ese maestro es el profesorado de hoy, con la formación de hoy, o uno que habría que formar antes?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "refutador2",
+       "nombre": "Paula Esteve",
+       "pregunta": "En el ensayo de Stanford del copiloto, ¿el dominio de los temas se midió al final de cada sesión o en un examen posterior, sin el tutor?"
+      }
+     ]
+    },
+    {
+     "equipo": "favor",
+     "rol": "introductor",
+     "nombre": "Clara Benlloch",
+     "tipo": "respuesta",
+     "texto": "Dentro del debate, Sofía, y lo pesamos: sin barandillas puede perjudicar, según PNAS [3110]. Pero ese chatbot sigue en su móvil votéis lo que votéis. El voto decide si la escuela le da además un tutor guiado, que lo mitiga en gran medida [3110]."
+    },
+    {
+     "equipo": "contra",
+     "rol": "conclusor",
+     "nombre": "Héctor Molina",
+     "tipo": "pregunta",
+     "texto": "Clara, decís «en manos del maestro». ¿Qué maestro pone hoy esas barandillas: el profesorado que tenemos, con la formación que tiene hoy, o uno que todavía hay que formar?",
+     "manos": [
+      {
+       "equipo": "contra",
+       "rol": "conclusor",
+       "nombre": "Héctor Molina",
+       "pregunta": "Clara, decís «en manos del maestro». ¿Qué maestro pone hoy esas barandillas: el profesorado que tenemos, con la formación que tiene hoy, o uno que todavía hay que formar?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "refutador2",
+       "nombre": "Paula Esteve",
+       "pregunta": "Clara, el tutor de Harvard, ¿era un chatbot como el que el alumno ya lleva en el móvil, o uno diseñado a medida para una sola asignatura?"
+      }
+     ]
+    },
+    {
+     "equipo": "favor",
+     "rol": "introductor",
+     "nombre": "Clara Benlloch",
+     "tipo": "respuesta",
+     "texto": "El que tenemos, Héctor, y lo concedo: solo uno de cada cuatro está formado en IA, y es lo que más pide [3114]. Por eso las barandillas vienen puestas en la herramienta: en Stanford, el copiloto ayudó más con los tutores peor valorados [3102]."
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador2",
+     "nombre": "Paula Esteve",
+     "tipo": "pregunta",
+     "texto": "Clara, el tutor guiado de PNAS que, según dijisteis, lo mitiga: en el examen sin IA, ¿sus alumnos sacaron más que quienes nunca la usaron, o lo mismo?",
+     "manos": [
+      {
+       "equipo": "contra",
+       "rol": "refutador2",
+       "nombre": "Paula Esteve",
+       "pregunta": "Clara, el tutor guiado de PNAS que, según dijisteis, lo mitiga: en el examen sin IA, ¿sus alumnos sacaron más que quienes nunca la usaron, o lo mismo?"
+      }
+     ]
+    },
+    {
+     "equipo": "favor",
+     "rol": "introductor",
+     "nombre": "Clara Benlloch",
+     "tipo": "respuesta",
+     "texto": "Prácticamente lo mismo, Paula: no sumó y apenas restó, mientras el chatbot sin guía bajó la nota casi una quinta parte [3110]. Quitarse ese daño ya es ganar. Lo que suma sin pantalla lo mide Brasil, en su examen de acceso [3108]."
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 3,
+   "key": "intro_contra",
+   "nombre": "Exposición inicial de Método (en contra)",
+   "seg": 240,
+   "equipo": "contra",
+   "tipo": "intro",
+   "rol": "introductor",
+   "nota": {
+    "de": "Daniel Mira",
+    "para": "Sofía Llorca",
+    "texto": "Sofía, han concedido tres cosas: solo uno de cada cuatro profesores está formado [3114]; el tutor guiado de PNAS «no sumó» y el chatbot libre bajó la nota casi una quinta parte [3110]; el ensayo inglés no midió aprendizaje [3105]. No refutes: plantéalo como nuestra tesis propia."
+   },
+   "turnos": [
+    {
+     "equipo": "contra",
+     "rol": "introductor",
+     "nombre": "Sofía Llorca",
+     "tipo": "discurso",
+     "texto": "Os he traído un cuaderno de matemáticas con los mismos ejercicios en dos páginas. Esta está a lápiz y llena de tachones: alguien se equivocó, borró y volvió a intentarlo. Esta otra está limpia, porque se copió de ChatGPT. ¿Cuál saca mejor nota? La limpia. Ahora, la difícil: ¿cuál de los dos alumnos sabrá hacerlo el viernes, sin el móvil?\n\nSeñoras y señores del jurado, compañeros de Ágora, buenas tardes.\n\nNo hace falta adivinarlo: se ha medido. Un ensayo en PNAS [3251] repartió al azar a casi mil alumnos de instituto. Practicando con ChatGPT, sacaron casi la mitad más de nota. Pero en el examen sin pantalla, por cada seis puntos de quien nunca lo usó, quien practicó con él sacó cinco. La IA les prestó la nota y se cobró el aprendizaje.\n\nLa pregunta dice «es», en presente. No pregunta si podría serlo en las mejores manos, sino si lo es tal como entra. El sistema no elige con qué IA estudia el alumno: la recibe. Clara decía que una herramienta tiene una mano que la guía. De acuerdo. Pero ¿de quién es esa mano? Según el INE [3253], casi dos de cada tres jóvenes de dieciséis a veinticuatro años ya usan la IA generativa para estudiar. Muchas veces, esa mano es la del propio alumno.\n\nHablamos de la IA de la carta, sobre todo la generativa, de primaria a la universidad. Y beneficiosa es la que hace que se aprenda más, que se pueda acreditar quién ha aprendido y que llegue a todos.\n\nNuestra regla cabe en una frase: preguntad qué sabe el alumno cuando se apaga la pantalla, y pesad cada uso según a cuántos alumnos llega. Lo que la IA ahorra al profesor también cuenta, según lo que llegue al alumno y a cuántos.\n\nNuestra tesis es que no: tal como entra hoy, la IA sube la nota de lo que el alumno entrega y baja lo que sabe, obliga a rehacer cómo se certifica quién ha aprendido y carga la factura sobre los que menos tienen.\n\nPrimero, la nota prestada, la del cuaderno. ¿Y si la diseñamos mejor? El mismo ensayo probó un tutor con barandillas, y Clara lo ha reconocido: dejó de restar, pero en el examen sin pantalla no sumó [3263]. Y sus alumnos creían haberlo hecho mejor.\n\nSegundo, certificar sale caro. ¿Cómo sabe una profesora qué ha aprendido su alumno? Por lo que entrega. En la Universidad de Reading colaron exámenes escritos enteros por IA [3257]: de cada cien, noventa y cuatro pasaron sin que nadie lo notara, y con mejor nota media que los alumnos reales. Ese examen ya no sabe quién lo ha escrito. Toca rehacer deberes, trabajos y TFG con horas de profesor: eso no es un beneficio, es una factura.\n\nTercero, esa factura la pagan los que menos tienen. Una revisión de Microsoft, la empresa de Copilot [3260], advierte que, sin barandillas, en matemáticas los más perjudicados son los alumnos más flojos. Y la IA sin barandillas es justo la que llega gratis al que no puede pagarse una academia. ¿Quién pondría las barandillas? Los profesores, y según TALIS solo uno de cada cuatro está formado en IA para enseñar, como admitía Clara [3208]. La versión guiada espera a docentes que aún no tenemos; la otra no espera a nadie.\n\nRecapitulo: el alumno aprende menos, el sistema paga por volver a saber quién aprende y el que menos tiene paga más.\n\nVolvamos al cuaderno. La página limpia saca mejor nota y no ha enseñado nada; la de los tachones es la que aprende. Una herramienta que llena las aulas de páginas limpias no es beneficiosa: nos quita los tachones y, con ellos, el aprendizaje.",
+     "objeto": {
+      "nombre": "un cuaderno de matemáticas abierto, con una página llena de tachones y otra limp",
+      "dibujo": {
+       "colores": [
+        "#2b2b2b",
+        "#fbfaf3",
+        "#7a7a7a",
+        "#d64541",
+        "#8fb8de"
+       ],
+       "pixeles": [
+        "1111111111",
+        "1323115551",
+        "1232112221",
+        "1424115551",
+        "1242112221",
+        "1424115551",
+        "1332112221",
+        "1233115551",
+        "1323112221",
+        "1111111111"
+       ]
+      }
+     }
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 4,
+   "key": "preguntas_contra",
+   "nombre": "Examen cruzado a Método (en contra)",
+   "seg": 120,
+   "equipo": "contra",
+   "tipo": "preguntas",
+   "rol": "introductor",
+   "turnos": [
+    {
+     "equipo": "favor",
+     "rol": "conclusor",
+     "nombre": "Joaquín Ferrándiz",
+     "tipo": "pregunta",
+     "texto": "Sofía, decís que la IA sin barandillas llega gratis al que no puede pagarse una academia. Si el sistema dice no, ¿deja de llegarle esa, o solo la guiada?",
+     "manos": [
+      {
+       "equipo": "favor",
+       "rol": "introductor",
+       "nombre": "Clara Benlloch",
+       "pregunta": "Sofía, decís «tal como entra». La IA que ya usa el profesor para preparar clases o corregir redacciones, ¿entra en ese «es», o solo contáis el chatbot del alumno?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "refutador2",
+       "nombre": "Marta Quiles",
+       "pregunta": "Sofía, vuestra regla: qué sabe el alumno al apagar la pantalla. En Brasil, con la IA corrigiendo sus prácticas, subió la nota del examen de acceso, escrito sin pantalla [3108]. ¿Pasa vuestra regla?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "conclusor",
+       "nombre": "Joaquín Ferrándiz",
+       "pregunta": "Sofía, decís que la IA sin barandillas llega gratis al que no puede pagarse una academia. Si el sistema dice no, ¿deja de llegarle esa, o solo la guiada?"
+      }
+     ]
+    },
+    {
+     "equipo": "contra",
+     "rol": "introductor",
+     "nombre": "Sofía Llorca",
+     "tipo": "respuesta",
+     "texto": "No deja de llegarle, Joaquín. Pero no votamos una prohibición, sino si la IA, tal como entra, es beneficiosa. Y la que entra en su mochila le baja la nota sin pantalla [3251]; la guiada, en el mejor ensayo, empata [3263]. Eso no es beneficio."
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador1",
+     "nombre": "Íñigo Saldaña",
+     "tipo": "pregunta",
+     "texto": "Sofía, vuestra regla pregunta qué sabe el alumno al apagar la pantalla. En Brasil subió la nota del examen de acceso, sin pantalla. Con vuestra regla, ¿eso cuenta como beneficio?",
+     "manos": [
+      {
+       "equipo": "favor",
+       "rol": "refutador1",
+       "nombre": "Íñigo Saldaña",
+       "pregunta": "Sofía, vuestra regla pregunta qué sabe el alumno al apagar la pantalla. En Brasil subió la nota del examen de acceso, sin pantalla. Con vuestra regla, ¿eso cuenta como beneficio?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "introductor",
+       "nombre": "Clara Benlloch",
+       "pregunta": "Sofía, cuando decís «tal como entra», ¿incluís la IA que elige y mide el sistema, como el corrector de Brasil o el copiloto de Stanford, o solo la del móvil del alumno?"
+      }
+     ]
+    },
+    {
+     "equipo": "contra",
+     "rol": "introductor",
+     "nombre": "Sofía Llorca",
+     "tipo": "respuesta",
+     "texto": "Sí, Íñigo, cuenta: es saber sin pantalla, y lo concedo. Pero pesa por alcance: es un corrector que eligió y midió el Estado. Lo que llega a casi dos de cada tres jóvenes es la IA generativa con la que estudian [3253], y esa, sin barandillas, resta [3251]."
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador2",
+     "nombre": "Marta Quiles",
+     "tipo": "pregunta",
+     "texto": "Sofía, los exámenes de Reading que pasaron sin detectarse, ¿eran exámenes presenciales, en el aula, o trabajos para hacer en casa?",
+     "manos": [
+      {
+       "equipo": "favor",
+       "rol": "introductor",
+       "nombre": "Clara Benlloch",
+       "pregunta": "Sofía, la revisión de Microsoft que habéis citado habla de los alumnos flojos sin barandillas. Con barandillas, ¿esos mismos alumnos también salían perjudicados, o el daño es solo sin ellas?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "refutador2",
+       "nombre": "Marta Quiles",
+       "pregunta": "Sofía, los exámenes de Reading que pasaron sin detectarse, ¿eran exámenes presenciales, en el aula, o trabajos para hacer en casa?"
+      }
+     ]
+    },
+    {
+     "equipo": "contra",
+     "rol": "introductor",
+     "nombre": "Sofía Llorca",
+     "tipo": "respuesta",
+     "texto": "Para hacer en casa, Marta, sin vigilancia, y lo concedo [3257]. Pero ahí está el argumento: deberes, trabajos y TFG se hacen en casa. Para volver a saber quién aprende hay que llevarlos al aula, con horas de profesor. Eso es una factura, no un beneficio."
+    },
+    {
+     "equipo": "favor",
+     "rol": "introductor",
+     "nombre": "Clara Benlloch",
+     "tipo": "pregunta",
+     "texto": "Sofía, dijiste que el sistema no elige con qué IA estudia el alumno: la recibe. Pero el corrector de Brasil, según tú, lo eligió y midió el Estado. ¿El sistema puede elegir o no?",
+     "manos": [
+      {
+       "equipo": "favor",
+       "rol": "introductor",
+       "nombre": "Clara Benlloch",
+       "pregunta": "Sofía, dijiste que el sistema no elige con qué IA estudia el alumno: la recibe. Pero el corrector de Brasil, según tú, lo eligió y midió el Estado. ¿El sistema puede elegir o no?"
+      }
+     ]
+    },
+    {
+     "equipo": "contra",
+     "rol": "introductor",
+     "nombre": "Sofía Llorca",
+     "tipo": "respuesta",
+     "texto": "Puede elegir lo que compra y mide, Clara, como Brasil eligió su corrector, y lo concedo. Lo que no elige es con qué IA estudia el alumno por su cuenta, y casi dos de cada tres jóvenes ya la usan para estudiar [3253]. Esa, sin barandillas, resta [3251]."
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 5,
+   "key": "ref1_favor",
+   "nombre": "Primera refutación de Ágora (a favor)",
+   "seg": 300,
+   "equipo": "favor",
+   "tipo": "refutacion",
+   "rol": "refutador1",
+   "nota": {
+    "de": "Clara Benlloch",
+    "para": "Íñigo Saldaña",
+    "texto": "Íñigo: Sofía concedió tres cosas. Brasil cuenta con SU regla, el sistema elige lo que compra y mide, y lo de Reading eran exámenes para casa. Y «no votamos una prohibición»: el chatbot sigue llegando igual, así que lo único que el voto cambia es la versión guiada. Ojo: no digas que el tutor de PNAS suma, empató."
+   },
+   "turnos": [
+    {
+     "equipo": "favor",
+     "rol": "refutador1",
+     "nombre": "Íñigo Saldaña",
+     "tipo": "discurso",
+     "texto": "Sofía nos ha traído un cuaderno con dos páginas, y tiene razón en lo esencial: aprende la de los tachones. Pero a ese cuaderno le falta algo, el bolígrafo rojo. Y un tachón que nadie corrige muchas veces se repite el viernes. Eso hacía el preceptor de Quintiliano: sentarse al lado de cada tachón.\n\nVoy a hacer tres cosas. Primero, pesar la nota prestada. Segundo, responder a la factura y a la brecha. Y tercero, reconstruir por qué la IA mejora quién enseña y cómo se enseña.\n\nPrimero, la nota prestada. Leamos entero el ensayo de PNAS que citaba Sofía [3110]. Quien practicó con el chat sin barandillas, al apagar la pantalla, sacaba cinco puntos donde quien nunca lo usó sacaba seis. Fijaos en la palabra: el chat. Ese daño es del chatbot sin guía, y la frase siguiente del estudio dice que, con el tutor con barandillas, esos efectos negativos se mitigan en gran medida [3110].\n\nY ahora, la pregunta que decide. Joaquín le preguntó a Sofía si, al decir no, ese chat deja de llegar al alumno, y Sofía contestó con honestidad: «No deja de llegarle». Clara le preguntó si el sistema puede elegir, y Sofía lo concedió: puede elegir lo que compra y mide. Dicho de otra forma, tal como entra hay dos inteligencias artificiales: la que llega sola a la mochila, votéis lo que votéis, y la que el sistema elige y mide. Vuestro voto solo decide sobre la segunda. Decir no, no borra el daño; borra la versión que lo mitiga.\n\nAdelante."
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador2",
+     "nombre": "Paula Esteve",
+     "tipo": "interpelacion",
+     "texto": "Íñigo, la pregunta dice «es». ¿Votamos qué inteligencia artificial debe comprar el sistema, o si la inteligencia artificial, tal como entra hoy en las aulas, es beneficiosa?",
+     "manos": [
+      {
+       "equipo": "contra",
+       "rol": "refutador2",
+       "nombre": "Paula Esteve",
+       "pregunta": "Íñigo, la pregunta dice «es». ¿Votamos qué inteligencia artificial debe comprar el sistema, o si la inteligencia artificial, tal como entra hoy en las aulas, es beneficiosa?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "introductor",
+       "nombre": "Sofía Llorca",
+       "pregunta": "Íñigo, el tutor guiado de la escuela, ¿impide que ese mismo alumno abra el chat sin guía en casa, por la tarde, para hacer los deberes?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "refutador1",
+       "nombre": "Daniel Mira",
+       "pregunta": "Íñigo, esa versión guiada que el sistema elige y mide, ¿a cuántos alumnos españoles llega hoy, comparado con los dos de cada tres jóvenes que ya estudian con IA?"
+      }
+     ]
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador1",
+     "nombre": "Íñigo Saldaña",
+     "tipo": "respuesta",
+     "texto": "Lo segundo, Paula. Hoy entra por dos puertas: el móvil, que ningún voto cierra, y el aula, donde ya la usa uno de cada tres profesores de secundaria [3114]. Pesamos las dos, y la del aula es la que el sistema puede guiar."
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador1",
+     "nombre": "Íñigo Saldaña",
+     "tipo": "discurso",
+     "texto": "Segundo punto, la factura de Reading y la brecha.\n\nSofía le concedió a Marta que esos exámenes eran para hacer en casa, sin vigilancia. Y un trabajo sin vigilar nunca ha sabido quién lo firma: antes era, a veces, el hermano mayor. La IA no ha disparado la copia: según una encuesta de Stanford [3111], en los institutos de Estados Unidos sigue donde estaba. Lo que no se vigila nunca certificó nada. Lo que certifica es el examen sin pantalla, y ahí Sofía concedió que Brasil cuenta: subió la nota del examen de acceso [3108].\n\nAhora, la brecha. Sofía citaba una revisión de Microsoft: sin barandillas, en matemáticas los más perjudicados son los alumnos más flojos. Exacto. Pero esa IA es, en sus palabras, la que llega gratis al que no puede pagarse una academia, y le seguirá llegando votéis lo que votéis. La única con barandillas es la que pone la escuela, y con ella ganó más quien menos tenía: en Brasil, la pública se acercó a la privada [3108]; en Stanford, el copiloto ayudó más a los alumnos de los tutores peor valorados [3102].\n\nRecapitulo en una frase: el daño, la factura y la brecha vienen de la IA sin guía, y la única que vuestro voto puede quitar es la guiada.\n\nAdelante."
+    },
+    {
+     "equipo": "contra",
+     "rol": "conclusor",
+     "nombre": "Héctor Molina",
+     "tipo": "interpelacion",
+     "texto": "Íñigo, en el examen sin pantalla, el tutor guiado de PNAS empató con quien nunca usó IA. Entonces, ¿qué aprendizaje suma la versión guiada que, según tú, nuestro voto quitaría?",
+     "manos": [
+      {
+       "equipo": "contra",
+       "rol": "conclusor",
+       "nombre": "Héctor Molina",
+       "pregunta": "Íñigo, en el examen sin pantalla, el tutor guiado de PNAS empató con quien nunca usó IA. Entonces, ¿qué aprendizaje suma la versión guiada que, según tú, nuestro voto quitaría?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "refutador1",
+       "nombre": "Daniel Mira",
+       "pregunta": "Íñigo, el copiloto de Stanford y el corrector de Brasil: ¿llegan hoy a tantos alumnos españoles como el chat con el que estudian casi dos de cada tres jóvenes?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "introductor",
+       "nombre": "Sofía Llorca",
+       "pregunta": "Íñigo, la encuesta de Stanford que citas sobre la copia, ¿midió si el profesor sabe distinguir un trabajo escrito con IA, o solo cuántos alumnos dicen copiar?"
+      }
+     ]
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador1",
+     "nombre": "Íñigo Saldaña",
+     "tipo": "respuesta",
+     "texto": "Dos cosas, Héctor. En Stanford los alumnos ni tocaron la IA, la usaba su tutor, y dominaron más temas de matemáticas [3102]. Y en Brasil subió un examen de acceso sin pantalla [3108]."
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador1",
+     "nombre": "Íñigo Saldaña",
+     "tipo": "discurso",
+     "texto": "Tercer punto, y es justo lo que preguntaba Héctor: ¿qué suma la versión guiada? Primero, suma en quién enseña. En un ensayo inglés, quienes prepararon sus clases con IA tardaron casi un tercio menos, con la misma calidad [3105]. Son horas devueltas al maestro. Segundo, suma en cómo se enseña. En Harvard, con un tutor bien diseñado se aprendió más del doble que en una buena clase de aprendizaje activo [3101].\n\nRecapitulo. El daño es del chat sin guía, y vuestro voto no lo borra. Lo único que borra un no es lo que suma, el maestro con tiempo, el tutor bien diseñado y la corrección que llega a todos.\n\nVolvamos al cuaderno de Sofía. Los tachones enseñan más con un bolígrafo rojo al lado. Durante veinte siglos, eso fue cosa de unos pocos. Hoy, por fin, ese bolígrafo puede llegar a todos los cuadernos."
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 6,
+   "key": "ref1_contra",
+   "nombre": "Primera refutación de Método (en contra)",
+   "seg": 300,
+   "equipo": "contra",
+   "tipo": "refutacion",
+   "rol": "refutador1",
+   "nota": {
+    "de": "Sofía Llorca",
+    "para": "Daniel Mira",
+    "texto": "Íñigo le respondió a Paula «lo segundo»: pesamos la IA tal como entra, también la del móvil. Esa resta [3251] y él no lo niega. Cita ese «lo segundo» contra su «vuestro voto solo decide la guiada». Sobre la guiada, ha concedido que en PNAS empata. Ojo: Brasil ya lo concedimos; pésalo por alcance, no lo niegues."
+   },
+   "turnos": [
+    {
+     "equipo": "contra",
+     "rol": "refutador1",
+     "nombre": "Daniel Mira",
+     "tipo": "discurso",
+     "texto": "Íñigo le ha puesto un bolígrafo rojo al cuaderno de Sofía y nos ha invitado a leer entero el ensayo de PNAS. Acepto, porque tengo una manía: preguntar qué dice exactamente el estudio. En ese ensayo, el bolígrafo rojo existió: era el tutor con barandillas. Y el estudio dice que con él el daño queda prácticamente borrado, aunque siguen sin observar ningún efecto positivo [3263]. Es decir, con el bolígrafo rojo el alumno se quedó en el seis de quien nunca usó la IA. No llegó al siete.\n\nSigo a Íñigo en su orden: qué estamos votando, la evaluación y la brecha, y qué suma la versión guiada.\n\nEmpiezo por lo que decide el debate. Íñigo os dijo: «vuestro voto solo decide sobre la segunda», la que el sistema elige y mide. Pero cuando Paula le preguntó si votábamos qué compra el sistema o la IA tal como entra hoy, contestó «lo segundo», y añadió: «pesamos las dos». Me quedo con esa respuesta. Si pesamos las dos puertas, la del móvil está en la balanza, y esa puerta resta: por cada seis puntos de quien nunca usó el chat, quien practicó con él sacó cinco [3251]. Y no es una puerta lateral: casi dos de cada tres jóvenes de dieciséis a veinticuatro años ya usan la IA generativa para estudiar [3253]. Decir no tampoco borra nada: no votamos una ley, votamos un balance. Y en ese balance, la puerta que más alumnos cruzan resta, y la mejor diseñada, en el mejor ensayo, empata.\n\nAdelante."
+    },
+    {
+     "equipo": "favor",
+     "rol": "conclusor",
+     "nombre": "Joaquín Ferrándiz",
+     "tipo": "interpelacion",
+     "texto": "Daniel, sin bolígrafo rojo, cinco; con él, seis. Para el alumno que ya tiene el chat en el móvil, ¿pasar de cinco a seis es un beneficio o no?",
+     "manos": [
+      {
+       "equipo": "favor",
+       "rol": "conclusor",
+       "nombre": "Joaquín Ferrándiz",
+       "pregunta": "Daniel, sin bolígrafo rojo, cinco; con él, seis. Para el alumno que ya tiene el chat en el móvil, ¿pasar de cinco a seis es un beneficio o no?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "introductor",
+       "nombre": "Clara Benlloch",
+       "pregunta": "Daniel, Sofía concedió que el examen de acceso de Brasil, sin pantalla, cuenta como beneficio. En tu balance, ¿en qué platillo lo pones?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "refutador2",
+       "nombre": "Marta Quiles",
+       "pregunta": "Daniel, en Stanford los alumnos ni tocaron la IA: la usaba su tutor, y dominaron más temas. Esa puerta, la del maestro, ¿también está en vuestra balanza?"
+      }
+     ]
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador1",
+     "nombre": "Daniel Mira",
+     "tipo": "respuesta",
+     "texto": "Joaquín, frente al cinco, sí; frente a quien nunca la usó, no. Y ese cinco lo trajo la misma herramienta [3251]: devolver lo que ella quita deja el saldo en cero [3263]. Y en casa nada le impide volver al chat."
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador1",
+     "nombre": "Daniel Mira",
+     "tipo": "discurso",
+     "texto": "Paso a la evaluación, donde Íñigo nos ha dado la razón sin querer: dijo que lo que certifica es el examen sin pantalla. Gracias, porque una herramienta beneficiosa no obliga a sacarla de la sala para saber qué ha aprendido el alumno, y hasta los autores de Harvard proponen evaluar en persona para evitar el atajo en deberes y trabajos [3210]. Eso es una factura. Íñigo dice que la copia sigue donde estaba; la cuestión es si se nota. En Reading, de cada cien exámenes para casa escritos por IA, noventa y cuatro pasaron sin que nadie lo notara [3257]. Y el bolígrafo rojo de Íñigo necesita saber de quién es la letra que corrige.\n\n¿Y los detectores? Según un estudio de Stanford, acusaron, de media, a seis de cada diez redacciones escritas por alumnos no nativos [3258]. La factura cae abajo, y eso me lleva a la brecha. Brasil suma, ya lo concedimos, pero es un corrector que eligió y midió el Estado. Al que no paga academia le llega esta noche el chat sin barandillas, que en matemáticas perjudica más a los más flojos, según una revisión de Microsoft [3260]. Y para ponerle barandillas hacen falta docentes: de los de secundaria que aún no la usan, tres de cada cuatro dicen no saber enseñar con ella [3262].\n\nAdelante."
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador2",
+     "nombre": "Marta Quiles",
+     "tipo": "interpelacion",
+     "texto": "Daniel, concedisteis que Brasil suma sin pantalla y que el sistema puede elegir lo que compra y mide. Entonces, ¿por qué no cuenta en vuestro balance la IA que el sistema sí elige?",
+     "manos": [
+      {
+       "equipo": "favor",
+       "rol": "refutador2",
+       "nombre": "Marta Quiles",
+       "pregunta": "Daniel, concedisteis que Brasil suma sin pantalla y que el sistema puede elegir lo que compra y mide. Entonces, ¿por qué no cuenta en vuestro balance la IA que el sistema sí elige?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "introductor",
+       "nombre": "Clara Benlloch",
+       "pregunta": "Daniel, la calculadora también se saca del examen para saber qué ha aprendido el alumno. ¿Sacar una herramienta del examen demuestra que no sirve para aprender?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "refutador1",
+       "nombre": "Íñigo Saldaña",
+       "pregunta": "Daniel, según Stanford, el copiloto ayudó más justo con los tutores peor valorados. ¿Hace falta un docente ya formado para que la IA guiada sume?"
+      }
+     ]
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador1",
+     "nombre": "Daniel Mira",
+     "tipo": "respuesta",
+     "texto": "Cuenta, Marta, y suma a quien la recibe. Pero cada uso pesa por su alcance: Brasil y el copiloto llegan a quien entra en esos programas; con IA generativa ya estudian casi dos de cada tres jóvenes [3253], y esa, sin barandillas, resta [3251]."
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador1",
+     "nombre": "Daniel Mira",
+     "tipo": "discurso",
+     "texto": "Queda lo último de Íñigo: qué suma la versión guiada. El ensayo inglés devolvió al profesor unos veinticinco minutos a la semana, y Clara reconoció que no midió el aprendizaje [3207]. El copiloto de Stanford sí suma: cuatro alumnos más de cada cien dominaron el tema, y nueve con los tutores peor valorados [3205], pero llega a quien tiene un tutor con copiloto. Harvard es un tutor a medida de una asignatura, y sus autores proponen evaluar en persona [3203][3210]. Suman a quien las recibe; no compensan la puerta que más alumnos cruzan.\n\nVolvamos al cuaderno. Con el bolígrafo rojo, en PNAS, el alumno se quedó en el seis, no en el siete [3263]. Pero el chat que abre esta noche un alumno en su cuarto no trae bolígrafo rojo: trae la página limpia. Por eso, no: la que aprende sigue siendo la página de los tachones."
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 7,
+   "key": "ref2_favor",
+   "nombre": "Segunda refutación de Ágora (a favor)",
+   "seg": 300,
+   "equipo": "favor",
+   "tipo": "refutacion",
+   "rol": "refutador2",
+   "nota": {
+    "de": "Íñigo Saldaña",
+    "para": "Marta Quiles",
+    "texto": "Marta: Daniel concedió que la IA guiada «suma a quien la recibe». Su alcance depende del sistema, y Brasil la extendió a más de cien mil alumnos [3108]. Su «saldo cero» compara con quien nunca la usó, pero el chat llega votemos lo que votemos: el contrafactual real es el cinco. No digas que PNAS guiado suma."
+   },
+   "turnos": [
+    {
+     "equipo": "favor",
+     "rol": "refutador2",
+     "nombre": "Marta Quiles",
+     "tipo": "discurso",
+     "texto": "Daniel cerraba con una frase que quiero devolverle entera: el chat que abre esta noche un alumno en su cuarto no trae bolígrafo rojo, trae la página limpia. Es verdad. Y fijaos en cuándo lo abre: esta noche, votéis lo que votéis. Ese chat no lo trae este debate, ni se lo lleva vuestro voto.\n\nLo ordeno en tres choques: con qué se compara el balance, cómo se certifica lo aprendido y a quién llega el beneficio.\n\nPrimero, el balance. Daniel nos dijo que no votamos una ley, sino un balance, y le doy la razón. Pero todo balance necesita un punto de partida, y Método ha elegido el seis, el del alumno que nunca usó la IA. Y ese punto se va vaciando, porque, como recordaba el propio Daniel, casi dos de cada tres jóvenes de dieciséis a veinticuatro años ya la usan para estudiar. Para muchos, la comparación honesta empieza en el cinco, el del chat sin guía.\n\nY ahí Daniel ya contestó. Joaquín le preguntó si pasar del cinco al seis era un beneficio, y su respuesta fue «frente al cinco, sí». Luego añadió que el cinco lo trajo la misma herramienta. No la misma. El cinco lo trae el chat sin guía, que llega solo; el seis, el tutor con barandillas, que según el ensayo de PNAS mitiga el daño en gran medida [3110], y que solo llega si el sistema lo pone. Lo que quita entra sin pedir permiso; lo que devuelve, solo si decís que sí.\n\nAdelante."
+    },
+    {
+     "equipo": "contra",
+     "rol": "conclusor",
+     "nombre": "Héctor Molina",
+     "tipo": "interpelacion",
+     "texto": "Marta, decís que lo que quita entra sin pedir permiso y llega a casi dos de cada tres jóvenes. Entonces, la IA tal como entra hoy, ¿suma o resta en el examen sin pantalla?",
+     "manos": [
+      {
+       "equipo": "contra",
+       "rol": "conclusor",
+       "nombre": "Héctor Molina",
+       "pregunta": "Marta, decís que lo que quita entra sin pedir permiso y llega a casi dos de cada tres jóvenes. Entonces, la IA tal como entra hoy, ¿suma o resta en el examen sin pantalla?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "refutador1",
+       "nombre": "Daniel Mira",
+       "pregunta": "Marta, ese cinco del chat sin guía, ¿lo trae la inteligencia artificial o algo que no es inteligencia artificial?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "introductor",
+       "nombre": "Sofía Llorca",
+       "pregunta": "Marta, ese tutor con barandillas que devuelve al seis, ¿a cuántos alumnos españoles llega hoy en su aula?"
+      }
+     ]
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador2",
+     "nombre": "Marta Quiles",
+     "tipo": "respuesta",
+     "texto": "Las dos cosas, Héctor, y por eso hay que separarlas. El chat sin guía resta, y entra votéis lo que votéis. La que elige el sistema suma: en Brasil subió la nota del examen de acceso, sin pantalla [3108]. Vuestro voto decide sobre esa."
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador2",
+     "nombre": "Marta Quiles",
+     "tipo": "discurso",
+     "texto": "Fijaos en lo que eso significa para el balance: la puerta del chat pesa lo mismo con un sí que con un no; la guiada, solo con un sí.\n\nSegundo choque, la certificación. Daniel decía que una herramienta beneficiosa no obliga a sacarla de la sala para saber qué ha aprendido el alumno. Tampoco entran en el examen los apuntes ni el profesor particular, y nadie dice que estudiar con ellos haga daño. Se aprende con ayuda; se certifica sin ella. Y añadía que el bolígrafo rojo necesita saber de quién es la letra que corrige. No, Daniel: el bolígrafo rojo corrige la práctica, y la práctica no se certifica, se corrige. Lo que dice de quién es la letra es el examen. En Brasil, en el examen de acceso, cada alumno escribió solo y sacó mejor nota en redacción [3108]. Esa letra era suya. Y lo de Reading, como concedió Sofía, eran trabajos para casa sin vigilar: práctica, no certificación.\n\nTercer choque, a quién llega. Daniel lo concedió: la IA guiada «suma a quien la recibe». ¿Y quién decide cuántos la reciben? El sistema. El chat llega solo; la guiada, hasta donde el sistema la lleve. Brasil la midió, la extendió, y ya pasa de cien mil inscritos [3108].\n\nAdelante."
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador2",
+     "nombre": "Paula Esteve",
+     "tipo": "interpelacion",
+     "texto": "Marta, tú dijiste que el chat sin guía resta, e Íñigo, que pesamos las dos puertas. Hoy, en España, ¿qué puerta cruzan más alumnos: la que resta o la guiada?",
+     "manos": [
+      {
+       "equipo": "contra",
+       "rol": "refutador2",
+       "nombre": "Paula Esteve",
+       "pregunta": "Marta, tú dijiste que el chat sin guía resta, e Íñigo, que pesamos las dos puertas. Hoy, en España, ¿qué puerta cruzan más alumnos: la que resta o la guiada?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "refutador1",
+       "nombre": "Daniel Mira",
+       "pregunta": "Marta, los trabajos y el TFG que cuentan para la nota final se hacen en casa. ¿Eso es práctica o es certificación?"
+      },
+      {
+       "equipo": "contra",
+       "rol": "introductor",
+       "nombre": "Sofía Llorca",
+       "pregunta": "Marta, comparaste la IA con los apuntes. Practicar con apuntes, ¿baja la nota del examen sin pantalla, como la bajó practicar con el chat en PNAS?"
+      }
+     ]
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador2",
+     "nombre": "Marta Quiles",
+     "tipo": "respuesta",
+     "texto": "La del chat, Paula, y lo concedo. Pero esa puerta la cruzan con un sí y con un no. Pesad por alcance, de acuerdo, pero por el alcance de lo que vuestro voto cambia, y eso es solo la guiada."
+    },
+    {
+     "equipo": "favor",
+     "rol": "refutador2",
+     "nombre": "Marta Quiles",
+     "tipo": "discurso",
+     "texto": "Y fijaos en quién gana con la guiada. Daniel recordaba que, en matemáticas, el chat sin barandillas perjudica más a los más flojos. De acuerdo, y por eso votamos que sí: al que no puede pagarse una academia, el chat le llega igual, y su única barandilla es la que pone la escuela. Con ella ganó más quien menos tenía: en Brasil, la pública se acercó a la privada en redacción [3108], y en Stanford el copiloto ayudó más a los alumnos de los tutores peor valorados [3102].\n\nRecapitulo. El chat pesa igual con un sí que con un no; la guiada, solo con un sí. Se aprende con ayuda y se certifica sin ella. Y cuántos reciben la guiada lo decide el sistema.\n\nVolvamos al cuaderno de Sofía. Un voto en contra no le quita al alumno la página limpia: le quita el bolígrafo rojo. Y la atención que soñaba Quintiliano volvería a ser cosa de unos pocos."
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 8,
+   "key": "ref2_contra",
+   "nombre": "Segunda refutación de Método (en contra)",
+   "seg": 300,
+   "equipo": "contra",
+   "tipo": "refutacion",
+   "rol": "refutador2",
+   "nota": {
+    "de": "Daniel Mira",
+    "para": "Paula Esteve",
+    "texto": "Marta concedió que la puerta del chat, la que resta, es la que más alumnos cruzan. Íñigo dijo «pesamos las dos». Cita a ambos: la pregunta dice «es», no «qué cambia vuestro voto». «Se aprende con ayuda»: el tutor guiado de PNAS empató, no sumó [3263]. No vuelvas a conceder Brasil."
+   },
+   "turnos": [
+    {
+     "equipo": "contra",
+     "rol": "refutador2",
+     "nombre": "Paula Esteve",
+     "tipo": "discurso",
+     "texto": "Marta cerraba con una frase que me quedo: un voto en contra no le quita al alumno la página limpia, le quita el bolígrafo rojo. Fijaos en lo que reconoce: la página limpia ya está en el cuaderno, y no la ha puesto este debate, sino la inteligencia artificial tal como entra hoy. Eso es justo lo que juzgáis.\n\nSigo los tres choques de Marta: qué votamos, cómo se certifica lo aprendido y a quién llega el beneficio.\n\nPrimer choque, qué votamos. La pregunta dice «es», y Marta nos pide ahora pesar solo lo que cambia vuestro voto. Pero cuando le pregunté a Íñigo si votábamos qué compra el sistema o la inteligencia artificial tal como entra hoy, contestó «lo segundo», y añadió: «pesamos las dos». Y cuando le pregunté a Marta qué puerta cruzan más alumnos, respondió: «la del chat, y lo concedo». Juntad las dos respuestas: pesamos las dos puertas, y la más ancha es la que resta. ¿Cuánto resta? En el examen sin pantalla, por cada seis puntos de quien nunca la usó, quien practicó con el chat sacó cinco [3251]. Y con la IA generativa ya estudian casi dos de cada tres jóvenes de dieciséis a veinticuatro años [3253].\n\nQue ese daño llegue votéis lo que votéis no lo saca de la balanza: cuando el uso que resta es el mayoritario, ese es el efecto de la herramienta. No votamos una ley que apague móviles; votamos si lo que entra es beneficioso.\n\nAdelante."
+    },
+    {
+     "equipo": "favor",
+     "rol": "introductor",
+     "nombre": "Clara Benlloch",
+     "tipo": "interpelacion",
+     "texto": "Paula, el dato del INE, ¿dice si esos jóvenes usan la IA como el chat sin guía de PNAS, o solo que la usan para estudiar?",
+     "manos": [
+      {
+       "equipo": "favor",
+       "rol": "conclusor",
+       "nombre": "Joaquín Ferrándiz",
+       "pregunta": "Paula, si el chat sin guía llega igual con un sí que con un no, ¿qué alumno sale perdiendo si el jurado vota que sí?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "introductor",
+       "nombre": "Clara Benlloch",
+       "pregunta": "Paula, el dato del INE, ¿dice si esos jóvenes usan la IA como el chat sin guía de PNAS, o solo que la usan para estudiar?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "refutador1",
+       "nombre": "Íñigo Saldaña",
+       "pregunta": "Paula, en PNAS, ¿el cinco lo sacó quien usó la IA, o quien usó el chat sin barandillas, cuyo daño el tutor mitigó en gran medida?"
+      }
+     ]
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador2",
+     "nombre": "Paula Esteve",
+     "tipo": "respuesta",
+     "texto": "Solo que la usan para estudiar, Clara, y nunca dijimos que copien. Pero qué puerta cruzan lo concedió Marta hace un momento: «la del chat». Y esa, sin barandillas, resta [3251]."
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador2",
+     "nombre": "Paula Esteve",
+     "tipo": "discurso",
+     "texto": "Segundo choque, la certificación. Marta decía: «se aprende con ayuda; se certifica sin ella». La primera mitad se midió. En PNAS, el tutor con barandillas empató en el examen sin pantalla con quien nunca usó la IA: ayudó, y no se aprendió más [3263]. Y el chat no son unos apuntes: los apuntes no te resuelven el ejercicio, y el chat sí.\n\nY «se certifica sin ella» es la factura que Marta no ha pesado. Deberes, trabajos y TFG cuentan para la nota y se hacen en casa. En Reading, de cada cien exámenes para casa escritos por IA, noventa y cuatro pasaron sin que nadie lo notara [3257]. Llevarlo todo al aula cuesta horas de profesor, y vigilarlo con detectores castiga a inocentes: acusaron de IA, de media, a seis de cada diez redacciones escritas por alumnos no nativos [3258]. Y ese coste no lo trae la escuela, sino la herramienta que juzgáis.\n\nTercer choque, a quién llega. Marta dice que a cuántos llega la guiada lo decide el sistema. Pero la lleva con profesores, y de los de secundaria que aún no la usan, tres de cada cuatro dicen no saber enseñar con ella [3262]. Y al que no paga academia le llega esta noche el chat sin barandillas, que en matemáticas perjudica más a los más flojos [3260]. No es una brecha: es un daño, y cae abajo.\n\nAdelante."
+    },
+    {
+     "equipo": "favor",
+     "rol": "conclusor",
+     "nombre": "Joaquín Ferrándiz",
+     "tipo": "interpelacion",
+     "texto": "Paula, si el chat sigue en casa votéis lo que votéis, la factura de llevar trabajos al aula, ¿desaparece con un no o la pagamos igual?",
+     "manos": [
+      {
+       "equipo": "favor",
+       "rol": "conclusor",
+       "nombre": "Joaquín Ferrándiz",
+       "pregunta": "Paula, si el chat sigue en casa votéis lo que votéis, la factura de llevar trabajos al aula, ¿desaparece con un no o la pagamos igual?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "refutador1",
+       "nombre": "Íñigo Saldaña",
+       "pregunta": "Paula, en Stanford el copiloto ayudó más a los alumnos de los tutores peor valorados. Para que la guiada sume, ¿hace falta un profesor ya formado?"
+      },
+      {
+       "equipo": "favor",
+       "rol": "introductor",
+       "nombre": "Clara Benlloch",
+       "pregunta": "Paula, concedisteis que en Brasil subió la nota del examen de acceso, sin pantalla. Esos alumnos practicaron con IA: ¿aprendieron más con ayuda, sí o no?"
+      }
+     ]
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador2",
+     "nombre": "Paula Esteve",
+     "tipo": "respuesta",
+     "texto": "La pagamos igual, Joaquín, y gracias: entonces es un coste de la inteligencia artificial, que es lo que juzgáis, no del voto. Una herramienta beneficiosa no obliga a rehacer cómo se examina."
+    },
+    {
+     "equipo": "contra",
+     "rol": "refutador2",
+     "nombre": "Paula Esteve",
+     "tipo": "discurso",
+     "texto": "Fijaos: cada «votéis lo que votéis» de Ágora confirma que ese daño viene con la herramienta, y eso es lo que juzgáis.\n\nHago el marcador con nuestra regla: qué sabe el alumno al apagar la pantalla, y a cuántos llega. Por la puerta más ancha, como concedió Marta, quien practicó con el chat saca cinco donde quien nunca lo usó saca seis [3251]. La mejor diseñada, en el mejor ensayo, empata: seis, no siete [3263]. Lo que suman sus programas, pesado por su alcance, no compensa la puerta de la mayoría. Certificar obliga a rehacer trabajos con horas de profesor. Y en matemáticas, sin barandillas, el que más pierde es el más flojo [3260].\n\nMarta dice que un no quita el bolígrafo rojo. Pero ese bolígrafo, cuando llega, deja al alumno en el seis. Volvamos al cuaderno: una herramienta que llena las mochilas de páginas limpias y, en el mejor caso, empata, no es beneficiosa. Por eso, no: la que aprende sigue siendo la página de los tachones."
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 9,
+   "key": "ref3_favor",
+   "nombre": "Refutación cruzada de Ágora (a favor)",
+   "seg": 90,
+   "equipo": "favor",
+   "tipo": "cruzada",
+   "rol": "refutador2",
+   "nota": {
+    "de": "Joaquín Ferrándiz",
+    "para": "Marta Quiles",
+    "texto": "Paula concedió a Clara que el INE solo dice que «la usan para estudiar», no que sea el chat sin guía: su «puerta más ancha resta» no está probado. Y a mí: la factura «la pagamos igual». Daniel: «frente al cinco, sí». Nada de evidencias nuevas."
+   },
+   "turnos": [
+    {
+     "equipo": "favor",
+     "rol": "refutador2",
+     "nombre": "Marta Quiles",
+     "tipo": "discurso",
+     "texto": "Paula decía que el bolígrafo rojo deja al alumno en el seis. Daniel ya dijo cuánto vale ese seis: «frente al cinco, sí». Tres choques deciden esta final.\n\nPrimero, el balance, con las dos puertas enteras. La del chat es la más ancha, pero Paula concedió a Clara que el INE solo dice que «la usan para estudiar», no que la usen sin guía, como en PNAS. Su anchura está medida; que toda ella reste, no. En la otra puerta, con su propia regla, Sofía concedió que Brasil cuenta [3108]. Su daño en la mayoría se supone; nuestro beneficio lo concedieron ellos.\n\nSegundo, la factura. Joaquín preguntó si desaparece con un no, y Paula contestó: «la pagamos igual». Lo que se paga igual con un sí que con un no no decide este voto.\n\nTercero, a quién llega. Paula decía que el daño cae abajo. Cae abajo con un sí y con un no; la barandilla, solo con un sí. Y con ella ganó más quien menos tenía, en la pública de Brasil [3108] y con los tutores peor valorados de Stanford [3102].\n\nUn daño que el diseño corrige, una factura que se paga igual y un beneficio que llega abajo. Vuestro voto no le quita al cuaderno la página limpia: decide si tiene bolígrafo rojo. Quintiliano lo quiso para todos. Hoy, por fin, nada lo impide."
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 10,
+   "key": "ref3_contra",
+   "nombre": "Refutación cruzada de Método (en contra)",
+   "seg": 90,
+   "equipo": "contra",
+   "tipo": "cruzada",
+   "rol": "refutador2",
+   "nota": {
+    "de": "Héctor Molina",
+    "para": "Paula Esteve",
+    "texto": "Marta dice que el daño de la mayoría «se supone». Recuérdale que ella misma dijo que el chat sin guía «resta» y que es «la del chat» la que más alumnos cruzan. Brasil y Stanford suman, pero a pocos. La factura «se paga igual» porque la trae la IA, y eso es lo que se juzga. No traigas datos nuevos."
+   },
+   "turnos": [
+    {
+     "equipo": "contra",
+     "rol": "refutador2",
+     "nombre": "Paula Esteve",
+     "tipo": "discurso",
+     "texto": "Marta citaba a Daniel: «frente al cinco, sí». Le faltó la otra mitad: «frente a quien nunca la usó, no». Tres choques deciden esta final.\n\nPrimero, el balance. Marta dice que nuestro daño «se supone». No: lo dijo ella. A Héctor le contestó que el chat sin guía «resta», y a mí, que la puerta que más alumnos cruzan es «la del chat». Esa es la puerta del cinco [3251], y la mejor diseñada, en el mejor ensayo, empata [3263]. Lo único que se supone es que llegue el bolígrafo rojo.\n\nSegundo, la factura. Le dije a Joaquín «la pagamos igual», y Marta concluye que no decide el voto. Pero Íñigo ya dijo qué votamos: «lo segundo», la inteligencia artificial tal como entra hoy. Si se paga igual, es porque la trae la herramienta, y eso es lo que juzgáis.\n\nTercero, a quién llega. Brasil y Stanford suman, lo hemos concedido, pero a quien entra en sus programas. Al que no paga academia le llega esta noche el chat sin barandillas, que en matemáticas perjudica más a los más flojos [3260]. Pesado por alcance, eso no compensa la puerta más ancha.\n\nÍñigo sentaba al preceptor de Quintiliano al lado de cada tachón. El chat de esta noche no se sienta al lado: lo borra. Por eso, no: la que aprende sigue siendo la página de los tachones."
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 11,
+   "key": "conclusion_contra",
+   "nombre": "Conclusión de Método (en contra)",
+   "seg": 180,
+   "equipo": "contra",
+   "tipo": "conclusion",
+   "rol": "conclusor",
+   "nota": {
+    "de": "Paula Esteve",
+    "para": "Héctor Molina",
+    "texto": "Héctor: Marta concedió que el chat sin guía «resta» y que es la puerta más ancha; Íñigo, que votamos la IA «tal como entra hoy». Repite el marcador: cinco con el chat, seis con la guiada. No digas que todos copian: el INE solo dice que la usan para estudiar."
+   },
+   "turnos": [
+    {
+     "equipo": "contra",
+     "rol": "conclusor",
+     "nombre": "Héctor Molina",
+     "tipo": "discurso",
+     "texto": "Este es el cuaderno de Sofía. Imaginad a su dueña a las siete de la tarde, atascada en un ejercicio y con el chat abierto al lado. Como ella, casi dos de cada tres jóvenes de dieciséis a veinticuatro años ya usan la IA generativa para estudiar [3253]. ¿Qué sabrá el viernes, cuando se apague la pantalla?\n\nEsto es una balanza, lo dijo Clara al empezar: discutimos si la IA aporta más de lo que resta. Cuando Paula preguntó qué votábamos, Íñigo respondió «lo segundo», la IA tal como entra hoy, y añadió: «pesamos las dos». Ágora os pide sacar del plato lo que llega «votéis lo que votéis», pero eso es justo lo que trae la herramienta, y es lo que juzgáis.\n\nEmpiezo por su plato, que no viene vacío. Brasil cuenta, porque es saber sin pantalla; pero es un corrector que eligió y midió el Estado, y suma a quien entra en él. Stanford suma, y más con los tutores peor valorados, pero solo a quien tiene un tutor con copiloto [3205]. El ensayo inglés devuelve tiempo al profesor, pero, como reconoció Clara, no midió si sus alumnos aprendieron más [3207]. Pesan, pero por su alcance.\n\nAhora, el nuestro. Primero, la nota prestada. Por la puerta más ancha, la del chat, como concedió Marta, quien practicó con él saca cinco donde quien nunca lo usó saca seis [3251]. Por la mejor diseñada, en el mejor ensayo, seis: dejó de restar, pero no llegó al siete [3263]. Segundo, la evaluación. En Reading, de cada cien exámenes para casa escritos por IA, noventa y cuatro pasaron sin que nadie lo notara [3257]; y los detectores acusaron, de media, a seis de cada diez redacciones de alumnos no nativos [3258]. Rehacer la evaluación cuesta horas de profesor, y esa factura la trae la herramienta. Tercero, el daño cae abajo: en matemáticas, sin barandillas, los más perjudicados son los alumnos más flojos [3260], y las barandillas dependen de un profesorado del que, como concedió Clara, solo uno de cada cuatro está formado en IA [3208].\n\nPesadlo con la regla del propio Ágora. Lo medido en aulas reales pesa más que lo temido: nuestro cinco está medido con casi mil alumnos; que el bolígrafo rojo llegue a todos se supone. Lo que se corrige con diseño, corregido, vuelve al seis, no al siete. Y, a igualdad, pesa lo que llega a quien menos tiene: a ese alumno, esta noche, le llega el chat.\n\nVolvamos al cuaderno. La página limpia saca mejor nota; la de los tachones es la que aprende. Una herramienta que llena las mochilas de páginas limpias y, en el mejor caso, empata, no es beneficiosa. Votad por los tachones: no.",
+     "objeto": {
+      "nombre": "un cuaderno de matemáticas abierto, con una página llena de tachones y otra limp",
+      "dibujo": {
+       "colores": [
+        "#2b2b2b",
+        "#fbfaf3",
+        "#7a7a7a",
+        "#d64541",
+        "#8fb8de"
+       ],
+       "pixeles": [
+        "1111111111",
+        "1323115551",
+        "1232112221",
+        "1424115551",
+        "1242112221",
+        "1424115551",
+        "1332112221",
+        "1233115551",
+        "1323112221",
+        "1111111111"
+       ]
+      }
+     }
+    }
+   ],
+   "completa": true
+  },
+  {
+   "n": 12,
+   "key": "conclusion_favor",
+   "nombre": "Conclusión de Ágora (a favor)",
+   "seg": 180,
+   "equipo": "favor",
+   "tipo": "conclusion",
+   "rol": "conclusor",
+   "nota": {
+    "de": "Marta Quiles",
+    "para": "Joaquín Ferrándiz",
+    "texto": "Héctor usa nuestra regla: devuélvesela. Lo medido es Brasil, un examen de acceso real; que toda la puerta del chat reste se supone (Paula: el INE solo dice «para estudiar»). Cita a Daniel: «frente al cinco, sí». No traigas datos nuevos. Cierra con Quintiliano."
+   },
+   "turnos": [
+    {
+     "equipo": "favor",
+     "rol": "conclusor",
+     "nombre": "Joaquín Ferrándiz",
+     "tipo": "discurso",
+     "texto": "Domingo por la noche. Aquella profesora de Clara sigue con sus treinta redacciones. Ha corregido diez; veinte esperan. Y en su cuarto, como decía Daniel, un alumno abre el chat. Ese chat no lo ha traído este debate. Lo que decidís es si mañana alguien le echa una mano.\n\nSeñoras y señores del jurado, compañeros de Método, tres choques deciden esta final, y los pesaré con la regla de Clara.\n\nPrimero, el balance, y empiezo por lo mejor de Método: la puerta más ancha, lo concedió Marta, es la del chat. ¿Cuánto resta? En PNAS, quien practicó con el chat sin guía sacó cinco donde quien nunca lo usó sacó seis [3110]. ¿Y a cuántos? Su anchura está medida; que reste entera, no: el INE, lo concedió Paula, solo dice que la usan para estudiar. En el otro plato, un examen de acceso real, sin pantalla, donde la pública recortó casi una décima parte de su distancia con la privada en redacción [3108]. Sofía lo admitió con su regla: «cuenta: es saber sin pantalla». Y lo medido pesa más que lo temido.\n\nSegundo, qué cambia vuestro voto. Hice tres preguntas a Método. ¿Deja de llegar el chat si decís que no? Sofía: «No deja de llegarle». ¿Y la factura de la evaluación? Paula: «La pagamos igual». ¿Pasar del cinco al seis es un beneficio? Daniel: «frente al cinco, sí; frente a quien nunca la usó, no». Paula lo llama un coste de la inteligencia artificial; sea, pero está en los dos platos. Y lo que el diseño corrige no es razón para quedarse fuera: con barandillas, dice el mismo ensayo, el daño se mitiga en gran medida [3110]. Al que ya practica con el chat, el no lo deja en el cinco; solo el sí puede llevarlo al seis.\n\nTercero, a quién llega. Sin barandillas, recordaba Daniel, en matemáticas pierde más el más flojo. Por eso mismo: a quien no paga academia el chat le llega igual, y su única barandilla la pone la escuela. Con ella ganó más quien menos tenía, en la pública de Brasil [3108] y con los tutores peor valorados en Stanford [3102], y eso, a igualdad, pesa más.\n\nNuestra tesis queda en pie: usada con diseño pedagógico y en manos del maestro, la IA mejora quién enseña, cómo se enseña y cómo se evalúa.\n\nSofía preguntaba de quién es la mano. Esta noche, en el cuarto, es la del alumno, solo. Mañana, en el aula, puede ser la de esa profesora, si votáis que sí.\n\n«Nada lo impide», escribió Quintiliano de esa atención en la escuela de todos. Y durante veinte siglos lo impidió todo: el dinero, el tiempo, el número. Hoy, por fin, nada lo impide. Que no lo impida vuestro voto."
+    }
+   ],
+   "completa": true
+  }
+ ],
+ "jurado": {
+  "ganador": "favor",
+  "votos": [
+   {
+    "juez": "Carmen Llorens",
+    "perfil": "Jueza de fondo",
+    "voto": "favor"
+   },
+   {
+    "juez": "Álex Moreno",
+    "perfil": "Juez de forma",
+    "voto": "favor"
+   },
+   {
+    "juez": "Isabel Garrigós",
+    "perfil": "Jueza principal",
+    "voto": "favor"
+   }
+  ],
+  "decision": "3-0",
+  "items": {
+   "nombres": [
+    "Contextualización de la pregunta",
+    "Veracidad y verosimilitud de los argumentos",
+    "Profundidad y complejidad de los argumentos",
+    "Diversidad y veracidad de evidencias, citas y ejemplos",
+    "Adecuación a la premisa del debate",
+    "Refuta los argumentos del contrario",
+    "Uso adecuado de la lógica y ausencia de falacias",
+    "Preguntas (concesión, realización y respuestas)",
+    "Comienzos cautivadores y finales contundentes",
+    "Naturalidad y expresividad",
+    "Dominio del espacio",
+    "Contacto visual y dominio de voz y silencios",
+    "Equilibrio entre los miembros del equipo"
+   ],
+   "favor": [
+    4.33,
+    4.33,
+    4.33,
+    5.0,
+    3.67,
+    4.67,
+    3.67,
+    5.0,
+    5.0,
+    4.67,
+    4.67,
+    4.67,
+    4.67
+   ],
+   "contra": [
+    4.0,
+    3.67,
+    4.33,
+    4.0,
+    4.67,
+    4.67,
+    3.67,
+    4.0,
+    5.0,
+    4.0,
+    4.67,
+    4.33,
+    4.67
+   ]
+  },
+  "puntuacion": {
+   "favor": {
+    "items": 58.68,
+    "penalizaciones": 0,
+    "total": 58.68,
+    "avisos": 0,
+    "leves": 0,
+    "graves": 0
+   },
+   "contra": {
+    "items": 55.68,
+    "penalizaciones": 0,
+    "total": 55.68,
+    "avisos": 1,
+    "leves": 0,
+    "graves": 0
+   }
+  },
+  "puntos_oradores": {
+   "Marta Quiles": 6,
+   "Paula Esteve": 6,
+   "Daniel Mira": 1,
+   "Joaquín Ferrándiz": 3,
+   "Íñigo Saldaña": 2
+  },
+  "mejor_orador": "Marta Quiles",
+  "mejores": [
+   "Marta Quiles",
+   "Paula Esteve",
+   "Joaquín Ferrándiz"
+  ],
+  "mejor_por_puesto": {
+   "introductor": "Clara Benlloch",
+   "refutador1": "Daniel Mira",
+   "refutador2": "Marta Quiles",
+   "conclusor": "Joaquín Ferrándiz"
+  },
+  "notas_intervenciones": [
+   {
+    "n": 1,
+    "orador": "Clara Benlloch",
+    "nota": 5.0,
+    "comentario": ""
+   },
+   {
+    "n": 2,
+    "orador": "Clara Benlloch",
+    "nota": 4.0,
+    "comentario": ""
+   },
+   {
+    "n": 3,
+    "orador": "Sofía Llorca",
+    "nota": 4.7,
+    "comentario": ""
+   },
+   {
+    "n": 4,
+    "orador": "Sofía Llorca",
+    "nota": 3.0,
+    "comentario": ""
+   },
+   {
+    "n": 5,
+    "orador": "Íñigo Saldaña",
+    "nota": 4.3,
+    "comentario": ""
+   },
+   {
+    "n": 6,
+    "orador": "Daniel Mira",
+    "nota": 5.0,
+    "comentario": ""
+   },
+   {
+    "n": 7,
+    "orador": "Marta Quiles",
+    "nota": 4.7,
+    "comentario": ""
+   },
+   {
+    "n": 8,
+    "orador": "Paula Esteve",
+    "nota": 5.0,
+    "comentario": ""
+   },
+   {
+    "n": 9,
+    "orador": "Marta Quiles",
+    "nota": 4.7,
+    "comentario": ""
+   },
+   {
+    "n": 10,
+    "orador": "Paula Esteve",
+    "nota": 4.3,
+    "comentario": ""
+   },
+   {
+    "n": 11,
+    "orador": "Héctor Molina",
+    "nota": 4.3,
+    "comentario": ""
+   },
+   {
+    "n": 12,
+    "orador": "Joaquín Ferrándiz",
+    "nota": 4.7,
+    "comentario": ""
+   }
+  ],
+  "incidencias_evidencias": [
+   {
+    "id": 3260,
+    "problema": "La «revisión de Microsoft» respalda lo de que los alumnos más flojos son los más perjudicados en matemáticas citando a Bastani et al. (2025), que es el mismo ensayo de PNAS de las fichas 3251 y 3263. Método la presentó como una fuente independiente. No es falsa, pero el daño y el argumento de la brecha descansan en un solo estudio, aunque parezcan tener tres apoyos."
+   },
+   {
+    "id": 3253,
+    "problema": "El INE solo dice que el 64,4 % de los jóvenes de 16 a 24 años usa IA generativa para la educación formal. No dice cómo la usan, y Paula lo concedió. Método le aplicó a esa población el efecto del GPT Base de PNAS (alumnos de instituto, problemas de matemáticas con GPT-4 sin restricciones). Es una extrapolación que no se demostró. Además, la franja de 16 a 24 años va bastante más allá de la población de instituto del ensayo."
+   },
+   {
+    "id": 3263,
+    "problema": "La ficha es correcta y Daniel la usó bien: la frase completa del estudio añade «aunque seguimos sin observar un efecto positivo». Ese inciso desmonta el «leamos entero» de Íñigo, que con la ficha 3110 se quedó en «se mitigan en gran medida». Ahora bien, Método la convierte en «la mejor diseñada, en el mejor ensayo, empata» y en «en el mejor caso, empata». La ficha no dice que PNAS sea el mejor ensayo, y la frase choca con que el propio Método concediera que Brasil (3108) y Stanford (3205) suman, y con el resultado de Harvard (3203), que no rebatieron."
+   },
+   {
+    "id": 3110,
+    "problema": "Clara dice que el chatbot sin guía «bajó la nota casi una quinta parte». La ficha dice un 17 %, que está más cerca de un sexto (Método lo dijo con exactitud: «cinco de cada seis»). Es un redondeo al alza leve que no sostiene ningún argumento principal, así que no lo penalizo."
+   },
+   {
+    "id": 3108,
+    "problema": "El dato es correcto: se cerró en torno al 9 % de la brecha entre pública y privada en redacción, y más de 100.000 alumnos se han inscrito desde 2020. Pero cuando Íñigo, Marta y Joaquín dicen «con ella ganó más quien menos tenía», leen de más: la brecha se acortó porque el programa se aplicó en la escuela pública. Eso prueba que beneficia a quien lo recibe, no que tenga más efecto en los más desfavorecidos dentro de una misma población."
+   },
+   {
+    "id": 3257,
+    "problema": "Sofía empezó hablando de «exámenes escritos enteros por IA» sin aclarar que eran para hacer en casa, sin vigilancia. La ficha habla de «entregas» en el sistema de exámenes. Lo concedió a la primera pregunta de Marta, así que no es un dato falso, pero la primera versión inducía a pensar en exámenes presenciales."
+   },
+   {
+    "id": 3210,
+    "problema": "Daniel presenta la propuesta de los autores de Harvard (evaluar en persona) como una «factura» de la IA. En la fuente es parte del buen uso que proponen (aula invertida con el tutor antes de clase). La cita es literal, pero le cambia el sentido."
+   },
+   {
+    "id": 3262,
+    "problema": "Comprobada y bien usada. Daniel la acota a los docentes «que aún no la usan», un matiz que la ficha no pone literalmente pero que corresponde a la pregunta de barreras de TALIS y rebaja la cifra en lugar de inflarla. No hay incidencia."
+   },
+   {
+    "id": 3111,
+    "problema": "La ficha tiene cita_localizada: false, pero la cita original en inglés coincide con lo que se tradujo (la copia se mantiene estable en el 72 % en los institutos de EE. UU.). Íñigo la usó bien. No hay incidencia. Además, la ficha recoge que más alumnos usan el chatbot para que les expliquen conceptos, y Ágora lo podría haber usado contra la extrapolación de la ficha 3253."
+   },
+   {
+    "id": 3263,
+    "problema": "Comprobada. Es el mismo ensayo de PNAS que [3110] y [3251]. Dice que el efecto negativo «queda prácticamente erradicado en el grupo GPT Tutor, aunque seguimos sin observar un efecto positivo», y que esos alumnos «percibieron que habían rendido significativamente mejor». Daniel y Sofía la citan bien («el seis, no el siete»; «creían haberlo hecho mejor»). Íñigo también cita bien [3110] («se mitigan en gran medida»). Las dos lecturas son fieles al estudio: el choque se decidió por cómo se pesó, no por un error de datos."
+   },
+   {
+    "id": 3251,
+    "problema": "Comprobada. La reducción del 17 % equivale al «cinco donde quien nunca lo usó saca seis», y la subida del 48 % a «casi la mitad más de nota». Correcto."
+   },
+   {
+    "id": 3253,
+    "problema": "Comprobada: el INE da un 64,4 % de jóvenes de 16 a 24 años que usan IA generativa para la educación formal, así que «casi dos de cada tres» es correcto. Pero la ficha no dice cómo la usan. Su etiqueta («es el chatbot generalista sin barandillas») es una inferencia del equipo, y Paula lo concedió ante Clara. No es un dato falso, pero es el eslabón débil del caso En contra."
+   },
+   {
+    "id": 3262,
+    "problema": "Daniel y Paula dicen «de los de secundaria que aún no la usan, tres de cada cuatro dicen no saber enseñar con ella». La cita solo dice que «el 75 % declara no tener los conocimientos necesarios para enseñar con IA», sin la restricción a quienes no la usan. Esa restricción probablemente viene del indicador de TALIS y, en todo caso, rebaja la afirmación en vez de inflarla. No la penalizo."
+   },
+   {
+    "id": 3108,
+    "problema": "Comprobada: es de J-PAL (MIT). Dice 0,09 desviaciones típicas en el examen de acceso, en torno al 9 % de la brecha entre pública y privada en redacción, y más de 100.000 inscritos desde 2020. Clara y Joaquín la citan bien («casi una décima parte»)."
+   },
+   {
+    "id": 3111,
+    "problema": "En esta ficha «cita_localizada» es false. El contenido (la tasa de copia en secundaria sigue estable en el 72 %, Stanford) es verosímil y coincide con cómo la usa Íñigo. No decide ningún choque y no la penalizo."
+   },
+   {
+    "id": 3210,
+    "problema": "En esta ficha «cita_localizada» es false. Daniel la usa para decir que los autores de Harvard proponen evaluar en persona, y eso concuerda con la cita traducida. No la penalizo."
+   },
+   {
+    "id": 3253,
+    "problema": "La ficha del INE es exacta: el 64,4 % de los jóvenes de 16 a 24 años usa IA generativa para la educación formal. Pero no dice cómo la usan. Que sea «el chatbot sin barandillas» lo pone el tag de Método, no la cita, y Paula le concedió a Clara que el dato «solo dice que la usan para estudiar». Es una extrapolación, no un dato falso, así que no hay penalización. Aun así, decide el alcance del daño en el choque 2."
+   },
+   {
+    "id": 3263,
+    "problema": "Lo dice literalmente: con GPT Tutor el efecto negativo «queda prácticamente erradicado, aunque seguimos sin observar un efecto positivo», y sus alumnos creían haber rendido mejor. Cuando Método dice que la versión guiada «empata», lee bien la ficha. Ágora también lee bien [3110] («se mitiga en gran medida»), pero se queda con la mitad de la frase."
+   },
+   {
+    "id": 3110,
+    "problema": "En el examen cruzado, Clara dijo que el chat sin guía «bajó la nota casi una quinta parte». La ficha dice un 17 %, que está más cerca de una sexta parte (Método lo expresó bien: cinco de cada seis). Es un redondeo generoso que no sostiene ningún argumento, así que no lo penalizo."
+   },
+   {
+    "id": 3262,
+    "problema": "Daniel y Paula dijeron «de los de secundaria que aún no la usan, tres de cada cuatro dicen no saber enseñar con ella». La ficha dice «el 75 % declara no tener los conocimientos necesarios para enseñar con IA», sin la precisión «que aún no la usan». Esa precisión rebaja el alcance del dato en vez de inflarlo, así que no hay penalización, pero conviene citar lo que dice la ficha."
+   },
+   {
+    "id": 3260,
+    "problema": "La cita es exacta, pero en matemáticas de secundaria la revisión de Microsoft apoya su conclusión en el mismo ensayo de PNAS (Bastani et al., 2025). No es una prueba independiente de que los alumnos más flojos sean los más perjudicados, aunque Método la presentó como si lo fuera. Nadie lo señaló."
+   },
+   {
+    "id": 3111,
+    "problema": "La ficha tiene «cita_localizada»: false. Lo que afirmó Íñigo (la tasa de copia en secundaria sigue en sus niveles históricos) coincide con la traducción, así que no hay penalización. Ágora no aprovechó la segunda frase de la cita (cada vez más alumnos usan la IA para que les expliquen conceptos), que le habría servido contra la extrapolación del INE."
+   },
+   {
+    "id": 3108,
+    "problema": "Exacta: 0,09 desviaciones típicas en el examen de acceso, cierre de cerca del 9 % de la brecha entre la pública y la privada y más de 100.000 alumnos inscritos desde 2020. Es la prueba de beneficio sin pantalla que Método aceptó con su propia regla, y la que decide el choque 2."
+   },
+   {
+    "id": 3210,
+    "problema": "La cita es exacta. Los autores de Harvard proponen evaluar en persona como solución de diseño, y Daniel lo presenta como una «factura». Es una lectura legítima, no una tergiversación."
+   },
+   {
+    "id": 3257,
+    "problema": "Exacta: el 94 % de las entregas pasó sin detectarse y con mejor nota. Sofía habló de «exámenes»; eran exámenes para hacer en casa, y ella misma lo concedió en el examen cruzado. No hay penalización."
+   }
+  ],
+  "acta": "### Carmen Llorens · Jueza de fondo · vota Ágora\n\n## Gana Ágora, por poco y por el fondo\n\nHa sido una final muy igualada. Los dos equipos manejaron bien las evidencias y aprovecharon las concesiones del rival. Gana Ágora porque su balance positivo está **medido**, y el balance negativo de Método depende de una **extrapolación** y de un estribillo que contradicen sus propias concesiones.\n\n### 1. ¿Qué entra en la balanza? (el «es» y las dos puertas): gana Método, con matices\nMétodo leyó la pregunta de forma más literal: «es», tal como entra hoy. Y fue a la raíz del marco de Ágora: el jurado no vota una ley, así que el daño que llega «votéis lo que votéis» sigue siendo efecto de la herramienta. Además, convirtió en el eje de su segunda mitad la respuesta de Íñigo a Paula («lo segundo… pesamos las dos»). Ágora tenía una salida coherente, la comparación con la alternativa real: el chat está en los dos platos y se compensa. Joaquín llegó a formularla («está en los dos platos»), pero el equipo pasó a hablar de «vuestro voto» como si fuera una decisión de política. Esa confusión le costó. Le doy el choque a Método: el chat sin guía se queda en la balanza. Lo que este choque no resuelve es **cuánto pesa**.\n\n### 2. ¿Cuánto pesa cada plato? (aprendizaje): gana Ágora con claridad\nEl plato negativo de Método es un solo ensayo, PNAS: -17 % con GPT Base y empate con el tutor. La ficha de Microsoft (3260) cita ese mismo estudio. La anchura de la puerta viene del INE, que, como Paula concedió a Clara, no dice cómo usan la IA esos jóvenes. Que **la mayoría** reste es una inferencia, no una medición. En el plato de Ágora hay varios ensayos con ganancias por encima del grupo de control: Harvard (ganancias de más del doble), Stanford (+4 puntos, +9 con los tutores peor valorados) y Brasil (+0,09 desviaciones típicas en un examen de acceso sin pantalla). Método **concedió** Brasil y Stanford y nunca rebatió el fondo de Harvard. Por eso su estribillo («la mejor diseñada, en el mejor ensayo, empata»; «en el mejor caso, empata») no se sostiene: contradice lo que concedieron y escoge PNAS como «el mejor ensayo» sin justificarlo. El cierre de Marta en la refutación cruzada resume el choque: «Su daño en la mayoría se supone; nuestro beneficio lo concedieron ellos».\n\n### 3. Certificación y «factura»: tablas, con ligera ventaja de Método en lo que queda\nMarta consiguió que se reconociera que los trabajos de Reading eran para casa. Y desmontó el principio de Daniel («una herramienta beneficiosa no obliga a sacarla de la sala»): los apuntes y el profesor particular tampoco entran en el examen. La réplica de Paula («los apuntes no resuelven el ejercicio») es parcial. Queda en pie un coste real, rehacer deberes, trabajos y TFG, que Ágora solo contestó con el argumento de que «se paga igual». Pero nadie lo cuantificó, así que pesa poco.\n\n### 4. Equidad: gana Ágora\nLas pruebas de Método sobre los alumnos más flojos se refieren a la IA **sin** barandillas, y vuelven a ser PNAS. Ágora aportó pruebas directas de IA guiada en poblaciones desfavorecidas (Stanford) y de un despliegue a escala en la red pública (Brasil). Le resto que leyera de más el «ganó más quien menos tenía» de Brasil, y que el «nada lo impide» quede sin probar cuando Clara concedió que solo uno de cada cuatro docentes está formado.\n\n### Conclusión\nMétodo convenció en el marco: el chat entra en la balanza. Pero no demostró que su peso supere lo que Ágora sí midió, y su tesis de que «en el mejor caso empata» queda refutada por sus propias concesiones. El fondo queda 32 a 30 para Ágora. La forma está igualada y no cambia nada.\n\n### Álex Moreno · Juez de forma · vota Ágora\n\n**Gana Ágora (a favor), por poco.** Ha sido una final de nivel muy alto. Las dos bancadas citaron bien y ninguna se pasó de tiempo. Me ha decidido la forma en que cada equipo convirtió las concesiones del rival en argumentos, y la claridad con la que se entendía cada choque a la primera.\n\n**1. Qué se vota: el «es» frente al «votéis lo que votéis». Ventaja ligera para Método.** Método leyó la pregunta en presente («tal como entra») y aprovechó muy bien la respuesta de Íñigo a Paula: «lo segundo… pesamos las dos». Paula juntó esa frase con la concesión de Marta («la del chat, y lo concedo») y le dio la vuelta al estribillo de Ágora: «cada votéis lo que votéis confirma que ese daño viene con la herramienta». Fue el mejor giro de Método. Ágora tuvo una incoherencia: Íñigo dijo primero que el voto solo decidía sobre la IA guiada y luego que pesaban las dos. Marta lo recompuso con una frase clara («el chat pesa igual con un sí que con un no; la guiada, solo con un sí»), y eso le bastó para que el choque no fuera decisivo.\n\n**2. Qué sabe el alumno al apagar la pantalla. Lo gana Ágora.** El «seis, no el siete» de Daniel fue la mejor refutación individual del debate, y la ficha [3263] lo respalda. Pero el caso En contra necesitaba que la puerta ancha restara entera. Ese eslabón cayó cuando Clara preguntó por el INE y Paula concedió que «solo dice que la usan para estudiar». Marta lo remató: «su daño en la mayoría se supone; nuestro beneficio lo concedieron ellos». Además, Sofía concedió que Brasil cuenta según su propia regla (saber sin pantalla, en un examen de acceso real [3108]), y Daniel concedió que el copiloto de Stanford suma. Ágora salió de este choque con beneficios medidos y reconocidos por el rival.\n\n**3. Certificación. Lo gana Ágora.** Reading [3257] impactaba, pero Sofía concedió que eran trabajos para casa. Marta lo resumió en la frase más clara del debate: «se aprende con ayuda; se certifica sin ella». Con el ejemplo de los apuntes y el profesor particular desmontó la idea de que una herramienta beneficiosa no obliga a sacarla del examen. Joaquín obtuvo de Paula el «la pagamos igual». Método respondió que entonces es un coste de la IA, y el giro es ingenioso, pero ya no explicaba por qué esa factura cambia el balance.\n\n**4. Equidad y alcance. Lo gana Ágora.** Método alegó que la IA guiada solo llega a quien está en los programas. Ágora usó la revisión de Microsoft del propio Método [3260] («sin barandillas, pierde más el más flojo») para concluir que la única barandilla de ese alumno la pone la escuela. Lo apoyó con dos datos: en Brasil, la pública se acercó a la privada en redacción, y en Stanford el copiloto ayudó más con los tutores peor valorados. Método nunca probó que el alcance de lo guiado sea pequeño: Brasil lo extendió a más de 100.000 alumnos.\n\n**Forma (ítems 9 a 13).** Los dos equipos tuvieron comienzos y finales excelentes. El cuaderno de Sofía fue el exordio más original y la imagen que dominó toda la final. Que Ágora la adoptara y le añadiera el «bolígrafo rojo» muestra una agilidad notable. Ágora sonó más natural y más trabado entre compañeros: la profesora del domingo de Clara vuelve en Joaquín, y Quintiliano abre y cierra el caso. Método repitió demasiado sus fórmulas: «Esa, sin barandillas, resta [3251]» en tres respuestas seguidas del examen cruzado, y «la que aprende sigue siendo la página de los tachones» cinco veces. Además, sus recapitulaciones (Daniel al final, el marcador de Paula y la parte central de Héctor) amontonaron cifras. Ágora llegó al final con frases que respiraban: «Lo que quita entra sin pedir permiso; lo que devuelve, solo si decís que sí»; «Que no lo impida vuestro voto».\n\n### Isabel Garrigós · Jueza principal · vota Ágora\n\n**Ganador: Ágora (a favor), por poco: 60 a 58 en la hoja.**\n\nHa sido una final muy igualada y de mucho nivel. Ningún equipo se ha pasado de tiempo (ninguna desviación llega a 10 s). He comprobado todas las fichas que deciden los choques y sostienen lo que se dijo. Solo anoto un aviso a Método por refutar en la exposición inicial.\n\n### 1. Qué se pesa: el marco. Lo gana Método.\nLa pregunta es evaluativa («¿es…?»). La carta incluye expresamente al alumno que hace los deberes con ChatGPT. Ágora trató el voto como si decidiera una política: el chat llega «votéis lo que votéis» y el voto solo decide sobre la IA guiada. Método respondió bien: «no votamos una ley, votamos un balance».\n\nAdemás, a Paula le preguntaron qué se votaba e Íñigo contestó «lo segundo», es decir, la IA tal como entra hoy, y añadió «pesamos las dos». Después Marta pidió pesar solo «el alcance de lo que vuestro voto cambia». Método aprovechó esa incoherencia en cuatro discursos. Por tanto, el chat sin guía entra en la balanza y cuenta contra la IA. Que llegue igual con un sí que con un no no lo saca del plato.\n\n### 2. El balance de lo que se sabe sin pantalla. Lo gana Ágora, por poco.\nAun con el marco de Método, había que pesar los dos platos.\n\n**El plato de Método.** PNAS mide que quien practicó con el chat sin guía saca cinco donde quien no lo usó saca seis [3251], y el tutor con barandillas empata [3263]. Marta concedió que el chat sin guía resta y que es la puerta que más alumnos cruzan. Pero Método nunca justificó el salto de «casi dos de cada tres jóvenes usan la IA para estudiar» [3253] a «casi dos de cada tres pierden lo que se pierde en PNAS». Paula le concedió a Clara que el INE «solo dice que la usan para estudiar». El daño está medido; su alcance, supuesto.\n\n**El plato de Ágora.** Método concedió, con su propia regla, que lo de Brasil «cuenta: es saber sin pantalla»: un examen de acceso real, cerca del 9 % de la brecha entre la pública y la privada y más de 100.000 alumnos [3108]. También concedió que el copiloto de Stanford suma [3205] y que el sistema puede elegir lo que compra y mide.\n\nLa frase en la que Método apoyó su caso, «la mejor diseñada, en el mejor ensayo, empata», escoge solo el ensayo que le conviene: el propio Método aceptó que Stanford suma, y a Harvard [3101] solo respondió que «es un tutor a medida de una asignatura». Héctor le dio la vuelta con acierto a la regla de Ágora («nuestro cinco está medido; que el bolígrafo rojo llegue a todos se supone»). Pero ese argumento también vale contra Método: lo que no está medido es cuántos alumnos se quedan en el cinco.\n\n### 3. La factura de certificar. Tablas, con poco peso.\nMétodo mostró un coste real: en Reading, el 94 % de las entregas hechas con IA pasaron sin detectarse [3257], y los detectores marcaron como hechas con IA el 61 % de las redacciones de alumnos no nativos [3258]. Paula transformó con habilidad su «la pagamos igual» en «es un coste de la herramienta», algo que con el marco del choque 1 se sostiene.\n\nÁgora le restó peso: los trabajos de Reading eran para casa y sin vigilancia (lo concedió Sofía), la copia en secundaria no ha subido [3111] y «se aprende con ayuda; se certifica sin ella». Ágora no contestó lo de los detectores. El coste queda en el plato de Método, pero pesa poco.\n\n### 4. A quién llega. Lo gana Ágora.\nLas pruebas de Ágora están medidas precisamente en quien menos tiene: la escuela pública de Brasil [3108] y los tutores peor valorados en comunidades desfavorecidas [3102]. Método las concedió. Su propia prueba [3260] se apoya, en matemáticas, en el mismo ensayo de PNAS. Al argumento de los docentes sin formación [3208][3262] respondió Clara: en Stanford la barandilla venía puesta en la herramienta y ayudó más con los tutores peor valorados.\n\n### Balance\nMétodo ganó el marco y fue el equipo más coherente de principio a fin. Aun así, dentro de su propio marco no consiguió que su plato pesara más: el daño medido tiene un alcance supuesto, y el beneficio medido lo concedió con su propia regla.\n\nÁgora respondió a la pregunta en las tres dimensiones de la carta (quién enseña, cómo se enseña y cómo se evalúa), con pruebas más variadas. Sus preguntas consiguieron las concesiones en las que se apoyó la conclusión de Joaquín. En la hoja, Ágora saca ventaja en evidencias (ítem 4), preguntas (8) y naturalidad (10); Método, en adecuación a la premisa (5).",
+  "feedback_equipos": {
+   "favor": "**Carmen Llorens (jueza de fondo):** **Fondo, como equipo.** Vuestro mayor activo fue la evidencia positiva medida (Harvard, Stanford, Brasil, EEF), que usasteis con exactitud. El mayor fallo fue el marco. Pasar de «si el sistema dice no» a «vuestro voto» le dio a Método el argumento de que el jurado no vota una ley. Defended siempre la comparación con la alternativa real (el mismo chat, con o sin versión guiada) y no os salgáis de ella. La tesis condicional («usada con diseño… en manos del maestro») necesita justificarse frente al «es» desde la exposición inicial, no solo con la metáfora de la herramienta. El eje «quién enseña» (tiempo del docente, estrés por la corrección) desapareció en la segunda mitad, y era el beneficio que el chat no contamina. No tocasteis la protección de datos de los menores, que la carta plantea, y teníais las fichas 3112 y 3113.\n\n**Clara Benlloch.** Gran exposición inicial: regla de ponderación, tres ejes ligados a la carta y una justificación honesta de por qué os apartáis de su definición. Cuidado con la precisión: un 17 % no es «casi una quinta parte», y a una jueza de fondo eso le resta crédito. Tu interpelación a Paula sobre el INE fue la mejor pregunta del debate. En las respuestas del examen cruzado concediste con honestidad. Ten preparado el «pero» del empate del tutor de PNAS: Harvard midió un postest por encima del grupo de control.\n\n**Íñigo Saldaña.** La idea de las dos puertas fue buena. Pero la respuesta «lo segundo… pesamos las dos» le dio a Método la palanca de toda la segunda mitad. Cuando te pregunten «qué votamos», contesta con vuestro marco completo: tal como entra, comparada con su alternativa real. No invites a «leer entero» un estudio cuya frase siguiente («sin efecto positivo») favorece al rival. Lo de Brasil dilo con exactitud: la brecha se acortó porque el programa llegó a la escuela pública.\n\n**Marta Quiles.** La mejor del equipo. El argumento de que el seis se va vaciando, la analogía de los apuntes y una refutación cruzada muy precisa. Cuando concediste «la del chat», tenías que añadir en ese mismo momento la salvedad del INE (no se sabe cómo la usan). Y te faltó decir con todas las letras que «en el mejor caso empata» contradice su propia concesión de Brasil y Stanford, y que nunca contestaron a Harvard.\n\n**Joaquín Ferrándiz.** Tus tres preguntas sacaron concesiones decisivas («No deja de llegarle», «frente al cinco, sí», «la pagamos igual»). La conclusión fue clara, pero te pasaste 3 segundos y cerraste con «que no lo impida vuestro voto», que te devuelve al marco que Método había atacado. Cierra con la comparación que defendéis.\n\n**Forma.** El arco de Quintiliano y el cierre circular funcionan, pero un eslogan («hoy, por fin, nada lo impide») que choca con una concesión propia (formación del 26 %) resta credibilidad ante una jueza de fondo.\n\n**Álex Moreno (juez de forma):** Equipo: el marco de «votéis lo que votéis» fue vuestra mejor arma y también vuestro flanco. En una pregunta que empieza por «¿Es…?», anclad el marco desde el primer minuto en la definición de herramienta: la IA del sistema educativo es la que el sistema usa, y el chat del móvil se pesa pero pesa igual en los dos platos. Así nadie puede presentarlo como una evasión del «es». El hilo de Quintiliano y la profesora del domingo dio una cohesión ejemplar: mantened esa costumbre de recoger las imágenes de los compañeros.\n\nClara Benlloch: exordio de primera. La anécdota de Quintiliano y la frase «Nada lo impedía. Salvo todo: el dinero, el tiempo, el número» tienen ritmo y vuelven al final. Estructurar con las tres preguntas de la carta fue la mejor contextualización del debate. En el examen cruzado fuiste honesta y supiste dar la vuelta a tus concesiones, pero la respuesta a Héctor («las barandillas vienen puestas en la herramienta», con el copiloto de Stanford) estira el ejemplo, porque ese copiloto lo usa el tutor, no el alumno. El párrafo de Brasil acumula tres datos seguidos: deja respirar uno.\n\nÍñigo Saldaña: «a ese cuaderno le falta el bolígrafo rojo» fue el mejor uso de la imagen del rival en toda la final, y la estructura se seguía sin esfuerzo. Pero el «lo segundo… pesamos las dos» se convirtió en la palanca de todo Método, y además chocaba con tu «vuestro voto solo decide sobre la segunda». Prepara una respuesta fija a la pregunta de qué se vota que no conceda el marco del rival.\n\nMarta Quiles: la mejor oradora de la final. Abriste devolviendo la frase de Daniel y dejaste dos frases para recordar: «se aprende con ayuda; se certifica sin ella» y «lo que quita entra sin pedir permiso…». La analogía de los apuntes fue impecable. Cuando concediste «la del chat», tenías que haber puesto en ese mismo momento el límite que luego encontró Clara (el INE no dice cómo la usan). La refutación cruzada fue modélica.\n\nJoaquín Ferrándiz: las tres preguntas que hiciste («no deja de llegarle», «frente al cinco, sí», «la pagamos igual») fueron el esqueleto del caso, y en la conclusión lo dijiste con orgullo y con razón. Abrir con la profesora de Clara y cerrar con «Que no lo impida vuestro voto» fue muy bueno. Ante el «seis, no siete» de Héctor podías haber añadido que Harvard [3101] y Brasil [3108] pasan del siete: mostrarlo habría cerrado el choque del todo.\n\n**Isabel Garrigós (jueza principal):** **Ágora: lo principal.** Habéis ganado por las pruebas y por las preguntas, no por el marco. Antes del próximo debate, acordad entre los cuatro una sola respuesta a «¿qué estamos votando?» y que todos la digan igual. Aquí Íñigo dijo «lo segundo, pesamos las dos» y Marta pidió pesar «solo lo que cambia vuestro voto». Método convirtió esa contradicción en su mejor arma. Con una pregunta evaluativa («¿es…?»), plantear el voto como una decisión política («votéis lo que votéis») es arriesgado. La respuesta más sólida era: «el chat sin guía resta, sí, pero no sabéis a cuántos alumnos afecta de esa forma; el beneficio, en cambio, está medido y lo habéis concedido».\n\n**Clara Benlloch.** El exordio de Quintiliano es original y lo cerrasteis entre todos con «nada lo impide», sin forzarlo. Os apartasteis de la definición de la carta y lo justificasteis bien («la pregunta dice herramienta»). Os organizasteis con sus tres preguntas sin limitaros a repetirlas. En el examen cruzado fuiste honesta y breve, pero concediste tres cosas sin dejar fijado cómo leerlas: que el ensayo inglés no midió aprendizaje, que solo uno de cada cuatro profesores está formado y que el tutor empata. Método las usó hasta el final. Cuando concedas algo, añade en la misma respuesta por qué no decide el debate. Tu tesis («usada con diseño pedagógico…») suena condicional ante una pregunta en presente; apóyala en lo que ya existe (el 35 % del profesorado, Brasil a escala). Y el 17 % no es «casi una quinta parte»: dilo con el número.\n\n**Íñigo Saldaña.** Ha sido el mejor discurso de Ágora. Leíste PNAS entero, usaste en el momento las concesiones de Sofía y le quitaste a lo de Reading la mitad de su fuerza. El bolígrafo rojo como respuesta al cuaderno es una imagen muy buena. Tu fallo fue la interpelación de Paula: contestar «lo segundo» sin añadir vuestro marco le dio a Método la frase que repitió durante cuatro discursos. Tenías en [3111] el dato de que cada vez más alumnos usan la IA para que les expliquen conceptos; habría desmontado el paso del INE a PNAS mucho antes de que lo hiciera Clara.\n\n**Marta Quiles.** El argumento del punto de partida del balance (para muchos alumnos la comparación empieza en el cinco) y «se aprende con ayuda; se certifica sin ella» son las mejores ideas de Ágora en el debate. Pero concediste «la del chat» y que «el chat sin guía resta», y en la refutación cruzada dijiste que el daño «se supone». Paula te respondió con tus propias palabras. La respuesta que te protegía era: «La cruzan más, pero nadie ha medido cuántos la usan como en PNAS». En forma, ordenas muy bien en tres choques. Evita estirarte hasta 5:08.\n\n**Joaquín Ferrándiz.** Tus tres preguntas (¿deja de llegar el chat?, ¿pasar de cinco a seis es un beneficio?, ¿la factura desaparece con un no?) sostuvieron la conclusión, y en la conclusión las usaste con exactitud. Ganó el debate. Te faltó responder a la frase en la que se apoyó Método: si «la mejor diseñada empata», ¿qué pasa con Harvard [3101], donde el tutor duplicó la mejora? Tampoco contestaste a los detectores. Tu «está en los dos platos» mezcla el sí/no con el beneficio/perjuicio; aclara a qué plato te refieres. El cierre («Que no lo impida vuestro voto») es contundente.\n\n**Forma del equipo.** Discursos con mucho ritmo y frases cortas, y un exordio retomado al final que da unidad al equipo. Usad menos «votéis lo que votéis»: a la quinta vez dejó de sonar a argumento y pasó a sonar a muletilla.",
+   "contra": "**Carmen Llorens (jueza de fondo):** **Fondo, como equipo.** Teníais el caso más compacto: una sola regla (qué sabe el alumno al apagar la pantalla, pesado por alcance), coherente en los cuatro oradores, y un uso excelente de las concesiones del rival. Os faltó demostrar el peso de vuestro plato. El daño de la mayoría descansa en PNAS (fichas 3251 y 3263, y la 3260 cita el mismo estudio) más el INE, que no dice cómo se usa la IA. Teníais pruebas independientes en vuestro fichero (3254: casi la mitad de las conversaciones buscan respuestas directas; 3252: pereza metacognitiva; 3255 y 3264: auditorías de los metaanálisis) que habrían cerrado ese hueco. Y el estribillo «en el mejor caso, empata» es incompatible con conceder que Brasil y Stanford suman. Formuladlo como «el único ensayo que mide qué queda al retirar la IA» y responded a Harvard en el fondo, no solo por su alcance.\n\n**Sofía Llorca.** Un exordio material excelente, sostenido hasta la conclusión. Pero en el examen cruzado concediste cuatro cosas (no deja de llegarle, el sistema puede elegir, lo de Reading era para casa, Brasil cuenta) que vertebraron el caso de Ágora. Prepara respuestas que concedan el hecho sin conceder el marco. Presentar Reading como «exámenes escritos» sin decir «para casa» te obligó a corregirte. Y evita refutar en la exposición inicial: guarda «¿de quién es esa mano?» para los refutadores o conviértelo en contextualización propia.\n\n**Daniel Mira.** La mejor primera refutación. La lectura completa de la ficha 3263 y la precisión con TALIS (3262) son lo que premio. Dos puntos flojos: a Harvard no le diste respuesta de fondo («tutor a medida» no anula una ganancia medida frente al grupo de control), y «una herramienta beneficiosa no obliga a sacarla de la sala» es un principio general falso (calculadora, apuntes) que Marta desmontó. En la interpelación de Joaquín, el «frente al cinco, sí» era honesto, pero acabó siendo munición del rival.\n\n**Paula Esteve.** Tu interpelación a Íñigo fue la pregunta más rentable del debate, y le diste bien la vuelta a «la pagamos igual». Pero en la refutación cruzada, «lo dijo ella» mezcla «el chat sin guía resta en PNAS» con «lo que usa el 64 % resta», y una jueza de lógica lo nota. También vuelves a dar por sentado el punto de partida (quien nunca usó la IA) sin justificar por qué es el correcto frente al argumento de Marta de que ese grupo se está vaciando.\n\n**Héctor Molina.** Conclusión muy bien construida («su plato / el nuestro») y un buen giro al usar la regla de Ágora contra ellos. Pero «corregido, vuelve al seis, no al siete» ignora los ensayos que concedisteis que suman. Tu pregunta sobre la formación docente en el examen cruzado fue útil.\n\n**Forma.** Equipo muy equilibrado y con una sola voz. Vigilad los segundos de más (Sofía 4:06, Daniel 5:07, Paula 5:05), que no os penalizan pero sí os acercan al aviso.\n\n**Álex Moreno (juez de forma):** Equipo: el cuaderno es la imagen más original del torneo y marcó la final entera. El fallo estructural fue el puente entre «casi dos de cada tres jóvenes usan la IA para estudiar» [3253] y «esa puerta resta» [3251]: nada lo probaba, y Ágora lo atacó. Teníais en vuestro fichero [3254] (casi la mitad de las conversaciones de estudiantes buscaban respuestas directas) y no la usasteis: era justo ese puente. Variad los estribillos. Uno da identidad, pero repetido cinco veces («la página de los tachones») o tres («Esa, sin barandillas, resta») suena leído.\n\nSofía Llorca: exordio material sobresaliente, y «la IA les prestó la nota y se cobró el aprendizaje» se recuerda. Las tres etiquetas (nota prestada, certificar sale caro, la factura) eran muy claras. Evita responder a Clara en la exposición: solo lo anoto como aviso. El examen cruzado fue el punto débil del equipo: cuatro respuestas, cuatro concesiones, y todas acabaron siendo argumentos de Ágora. Concede menos y con marco propio. Por ejemplo, a «¿deja de llegarle?» podías haber contestado: «No, y precisamente por eso es el efecto real de la herramienta», que es lo que Paula encontró después.\n\nDaniel Mira: «tengo una manía: preguntar qué dice exactamente el estudio» suena natural y te da credibilidad. Recuperar [3263] con el «no llegó al siete» fue la mejor refutación individual del debate, y citar literalmente a Íñigo fue certero. El último bloque (25 minutos, 4 y 9 puntos, Harvard, evaluar en persona) amontona cifras: elige una y explica por qué importa. Además, «frente al cinco, sí» le dio una frase a Ágora. Ensaya respuestas a interpelaciones que empiecen por tu conclusión.\n\nPaula Esteve: tu segunda refutación fue la mejor de Método. Juntar las dos concesiones de Ágora («pesamos las dos» y «la del chat») y rematar con «cada votéis lo que votéis confirma…» fue estrategia de primer nivel. En la interpelación de Clara sobre el INE te faltaba la ficha que tendiera el puente: llévala preparada. El marcador final sonó telegráfico. En la refutación cruzada, el «le faltó la otra mitad» es un gran comienzo, y «el chat no se sienta al lado: lo borra», un gran cierre.\n\nHéctor Molina: girar contra Ágora su propia regla de peso fue la mejor idea de la conclusión, y «Votad por los tachones: no» es un final contundente. La parte central repasó cuatro fichas seguidas ([3257], [3258], [3260], [3208]) y perdió ritmo. En una conclusión, elige los dos choques que ganas y déjalos respirar. Fuiste el tercero en sacar el cuaderno, así que podías haberle dado una vuelta nueva en vez de repetirlo.\n\n**Isabel Garrigós (jueza principal):** **Método: lo principal.** Habéis sido el equipo más coherente y habéis ganado el choque del marco gracias a una pregunta excelente de Paula. Perdéis por el alcance del daño. Vuestro caso necesitaba demostrar que el uso del chat que resta, el de PNAS, es el uso mayoritario, y solo teníais el INE, que no dice cómo se usa la IA. Buscad una prueba sobre cómo la usan los alumnos (si para que les resuelva el ejercicio o para que se lo explique). Si no la tenéis, argumentad que basta con que una parte reste un 17 % para superar un +0,09 DT. Además, la frase «la mejor diseñada, en el mejor ensayo, empata» escoge solo el ensayo que os conviene después de conceder Stanford y Brasil. Reformuladla: «la mejor barandilla sobre el chat del propio alumno empata». Y no presentéis la revisión de Microsoft [3260] como una prueba independiente: en matemáticas cita el mismo PNAS.\n\n**Sofía Llorca.** El cuaderno con tachones es un exordio material original y bien elegido; el equipo lo mantuvo hasta la última frase. Tu regla («qué sabe el alumno cuando se apaga la pantalla, y a cuántos llega») ordenó todo vuestro caso. Pero en la exposición inicial respondiste a Clara («¿de quién es esa mano?», «Clara lo ha reconocido»): eso es refutar y te lo anoto como aviso. En el examen cruzado concediste cuatro cosas: que el chat no deja de llegar, que Brasil cuenta, que lo de Reading era para casa y que el sistema puede elegir. Ágora construyó sobre ellas su conclusión, y la última contradice tu propia frase «el sistema no elige: la recibe». Formula la tesis de modo que aguante las preguntas, por ejemplo: «el sistema elige poco de lo que entra».\n\n**Daniel Mira.** Fue una refutación de altísimo nivel. Aceptaste leer PNAS entero y lo usaste en contra de Ágora con [3263], recogiste el «lo segundo» y cubriste todas sus pruebas. Respondiste con honestidad a Joaquín («frente al cinco, sí»), pero esa media frase se la llevó Ágora. Da la respuesta ya con vuestro marco: «el seis es el techo, no un beneficio sobre no usarla». A Harvard le dedicaste una línea («a medida de una asignatura»); merecía una respuesta sobre el resultado. Y cita lo que dice la ficha: «de los que aún no la usan» no está en [3262].\n\n**Paula Esteve.** Has sido la mejor oradora del debate. Tu pregunta a Clara sobre el tutor de PNAS, tu interpelación a Íñigo («lo segundo») y la pregunta a Marta («la del chat») decidieron el marco. Convertir «la pagamos igual» en «es un coste de la herramienta» fue muy hábil, y en la refutación cruzada respondiste al «se supone» de Marta con sus propias palabras. Lo que te faltó fue apoyar el alcance del daño después de conceder que el INE «solo dice que la usan para estudiar»: ahí perdisteis el balance. En forma, varía las fórmulas («por cada seis, cinco», «casi dos de cada tres», «la página de los tachones»). Repetidas tantas veces dejan de sonar a argumento y pasan a sonar a consigna.\n\n**Héctor Molina.** Es una conclusión muy bien construida. Usar contra Ágora su propia regla de tres tiempos fue la mejor idea de vuestro cierre, y recogiste con exactitud las concesiones. Al aplicar el segundo punto de esa regla («lo corregido vuelve al seis») solo hablaste de PNAS; Ágora tenía herramientas corregidas que suman (Stanford, Brasil), y ahí hacía falta un contraste. Al pesar por alcance, da cifras: Brasil son más de 100.000 alumnos, y si el beneficio «llega solo a quien entra en el programa», di frente a cuántos alumnos dañados lo comparas. El cierre «Votad por los tachones: no» es contundente.\n\n**Forma del equipo.** Tenéis una línea muy clara y los cuatro decís lo mismo. Ese es vuestro punto fuerte. Revisad la exposición inicial para que no refute, y en los exámenes cruzados ensayad cómo conceder sin dejarle al rival la frase hecha."
+  },
+  "feedback": "#### Ágora (a favor)\n\n**Carmen Llorens (jueza de fondo):** **Fondo, como equipo.** Vuestro mayor activo fue la evidencia positiva medida (Harvard, Stanford, Brasil, EEF), que usasteis con exactitud. El mayor fallo fue el marco. Pasar de «si el sistema dice no» a «vuestro voto» le dio a Método el argumento de que el jurado no vota una ley. Defended siempre la comparación con la alternativa real (el mismo chat, con o sin versión guiada) y no os salgáis de ella. La tesis condicional («usada con diseño… en manos del maestro») necesita justificarse frente al «es» desde la exposición inicial, no solo con la metáfora de la herramienta. El eje «quién enseña» (tiempo del docente, estrés por la corrección) desapareció en la segunda mitad, y era el beneficio que el chat no contamina. No tocasteis la protección de datos de los menores, que la carta plantea, y teníais las fichas 3112 y 3113.\n\n**Clara Benlloch.** Gran exposición inicial: regla de ponderación, tres ejes ligados a la carta y una justificación honesta de por qué os apartáis de su definición. Cuidado con la precisión: un 17 % no es «casi una quinta parte», y a una jueza de fondo eso le resta crédito. Tu interpelación a Paula sobre el INE fue la mejor pregunta del debate. En las respuestas del examen cruzado concediste con honestidad. Ten preparado el «pero» del empate del tutor de PNAS: Harvard midió un postest por encima del grupo de control.\n\n**Íñigo Saldaña.** La idea de las dos puertas fue buena. Pero la respuesta «lo segundo… pesamos las dos» le dio a Método la palanca de toda la segunda mitad. Cuando te pregunten «qué votamos», contesta con vuestro marco completo: tal como entra, comparada con su alternativa real. No invites a «leer entero» un estudio cuya frase siguiente («sin efecto positivo») favorece al rival. Lo de Brasil dilo con exactitud: la brecha se acortó porque el programa llegó a la escuela pública.\n\n**Marta Quiles.** La mejor del equipo. El argumento de que el seis se va vaciando, la analogía de los apuntes y una refutación cruzada muy precisa. Cuando concediste «la del chat», tenías que añadir en ese mismo momento la salvedad del INE (no se sabe cómo la usan). Y te faltó decir con todas las letras que «en el mejor caso empata» contradice su propia concesión de Brasil y Stanford, y que nunca contestaron a Harvard.\n\n**Joaquín Ferrándiz.** Tus tres preguntas sacaron concesiones decisivas («No deja de llegarle», «frente al cinco, sí», «la pagamos igual»). La conclusión fue clara, pero te pasaste 3 segundos y cerraste con «que no lo impida vuestro voto», que te devuelve al marco que Método había atacado. Cierra con la comparación que defendéis.\n\n**Forma.** El arco de Quintiliano y el cierre circular funcionan, pero un eslogan («hoy, por fin, nada lo impide») que choca con una concesión propia (formación del 26 %) resta credibilidad ante una jueza de fondo.\n\n**Álex Moreno (juez de forma):** Equipo: el marco de «votéis lo que votéis» fue vuestra mejor arma y también vuestro flanco. En una pregunta que empieza por «¿Es…?», anclad el marco desde el primer minuto en la definición de herramienta: la IA del sistema educativo es la que el sistema usa, y el chat del móvil se pesa pero pesa igual en los dos platos. Así nadie puede presentarlo como una evasión del «es». El hilo de Quintiliano y la profesora del domingo dio una cohesión ejemplar: mantened esa costumbre de recoger las imágenes de los compañeros.\n\nClara Benlloch: exordio de primera. La anécdota de Quintiliano y la frase «Nada lo impedía. Salvo todo: el dinero, el tiempo, el número» tienen ritmo y vuelven al final. Estructurar con las tres preguntas de la carta fue la mejor contextualización del debate. En el examen cruzado fuiste honesta y supiste dar la vuelta a tus concesiones, pero la respuesta a Héctor («las barandillas vienen puestas en la herramienta», con el copiloto de Stanford) estira el ejemplo, porque ese copiloto lo usa el tutor, no el alumno. El párrafo de Brasil acumula tres datos seguidos: deja respirar uno.\n\nÍñigo Saldaña: «a ese cuaderno le falta el bolígrafo rojo» fue el mejor uso de la imagen del rival en toda la final, y la estructura se seguía sin esfuerzo. Pero el «lo segundo… pesamos las dos» se convirtió en la palanca de todo Método, y además chocaba con tu «vuestro voto solo decide sobre la segunda». Prepara una respuesta fija a la pregunta de qué se vota que no conceda el marco del rival.\n\nMarta Quiles: la mejor oradora de la final. Abriste devolviendo la frase de Daniel y dejaste dos frases para recordar: «se aprende con ayuda; se certifica sin ella» y «lo que quita entra sin pedir permiso…». La analogía de los apuntes fue impecable. Cuando concediste «la del chat», tenías que haber puesto en ese mismo momento el límite que luego encontró Clara (el INE no dice cómo la usan). La refutación cruzada fue modélica.\n\nJoaquín Ferrándiz: las tres preguntas que hiciste («no deja de llegarle», «frente al cinco, sí», «la pagamos igual») fueron el esqueleto del caso, y en la conclusión lo dijiste con orgullo y con razón. Abrir con la profesora de Clara y cerrar con «Que no lo impida vuestro voto» fue muy bueno. Ante el «seis, no siete» de Héctor podías haber añadido que Harvard [3101] y Brasil [3108] pasan del siete: mostrarlo habría cerrado el choque del todo.\n\n**Isabel Garrigós (jueza principal):** **Ágora: lo principal.** Habéis ganado por las pruebas y por las preguntas, no por el marco. Antes del próximo debate, acordad entre los cuatro una sola respuesta a «¿qué estamos votando?» y que todos la digan igual. Aquí Íñigo dijo «lo segundo, pesamos las dos» y Marta pidió pesar «solo lo que cambia vuestro voto». Método convirtió esa contradicción en su mejor arma. Con una pregunta evaluativa («¿es…?»), plantear el voto como una decisión política («votéis lo que votéis») es arriesgado. La respuesta más sólida era: «el chat sin guía resta, sí, pero no sabéis a cuántos alumnos afecta de esa forma; el beneficio, en cambio, está medido y lo habéis concedido».\n\n**Clara Benlloch.** El exordio de Quintiliano es original y lo cerrasteis entre todos con «nada lo impide», sin forzarlo. Os apartasteis de la definición de la carta y lo justificasteis bien («la pregunta dice herramienta»). Os organizasteis con sus tres preguntas sin limitaros a repetirlas. En el examen cruzado fuiste honesta y breve, pero concediste tres cosas sin dejar fijado cómo leerlas: que el ensayo inglés no midió aprendizaje, que solo uno de cada cuatro profesores está formado y que el tutor empata. Método las usó hasta el final. Cuando concedas algo, añade en la misma respuesta por qué no decide el debate. Tu tesis («usada con diseño pedagógico…») suena condicional ante una pregunta en presente; apóyala en lo que ya existe (el 35 % del profesorado, Brasil a escala). Y el 17 % no es «casi una quinta parte»: dilo con el número.\n\n**Íñigo Saldaña.** Ha sido el mejor discurso de Ágora. Leíste PNAS entero, usaste en el momento las concesiones de Sofía y le quitaste a lo de Reading la mitad de su fuerza. El bolígrafo rojo como respuesta al cuaderno es una imagen muy buena. Tu fallo fue la interpelación de Paula: contestar «lo segundo» sin añadir vuestro marco le dio a Método la frase que repitió durante cuatro discursos. Tenías en [3111] el dato de que cada vez más alumnos usan la IA para que les expliquen conceptos; habría desmontado el paso del INE a PNAS mucho antes de que lo hiciera Clara.\n\n**Marta Quiles.** El argumento del punto de partida del balance (para muchos alumnos la comparación empieza en el cinco) y «se aprende con ayuda; se certifica sin ella» son las mejores ideas de Ágora en el debate. Pero concediste «la del chat» y que «el chat sin guía resta», y en la refutación cruzada dijiste que el daño «se supone». Paula te respondió con tus propias palabras. La respuesta que te protegía era: «La cruzan más, pero nadie ha medido cuántos la usan como en PNAS». En forma, ordenas muy bien en tres choques. Evita estirarte hasta 5:08.\n\n**Joaquín Ferrándiz.** Tus tres preguntas (¿deja de llegar el chat?, ¿pasar de cinco a seis es un beneficio?, ¿la factura desaparece con un no?) sostuvieron la conclusión, y en la conclusión las usaste con exactitud. Ganó el debate. Te faltó responder a la frase en la que se apoyó Método: si «la mejor diseñada empata», ¿qué pasa con Harvard [3101], donde el tutor duplicó la mejora? Tampoco contestaste a los detectores. Tu «está en los dos platos» mezcla el sí/no con el beneficio/perjuicio; aclara a qué plato te refieres. El cierre («Que no lo impida vuestro voto») es contundente.\n\n**Forma del equipo.** Discursos con mucho ritmo y frases cortas, y un exordio retomado al final que da unidad al equipo. Usad menos «votéis lo que votéis»: a la quinta vez dejó de sonar a argumento y pasó a sonar a muletilla.\n\n#### Método (en contra)\n\n**Carmen Llorens (jueza de fondo):** **Fondo, como equipo.** Teníais el caso más compacto: una sola regla (qué sabe el alumno al apagar la pantalla, pesado por alcance), coherente en los cuatro oradores, y un uso excelente de las concesiones del rival. Os faltó demostrar el peso de vuestro plato. El daño de la mayoría descansa en PNAS (fichas 3251 y 3263, y la 3260 cita el mismo estudio) más el INE, que no dice cómo se usa la IA. Teníais pruebas independientes en vuestro fichero (3254: casi la mitad de las conversaciones buscan respuestas directas; 3252: pereza metacognitiva; 3255 y 3264: auditorías de los metaanálisis) que habrían cerrado ese hueco. Y el estribillo «en el mejor caso, empata» es incompatible con conceder que Brasil y Stanford suman. Formuladlo como «el único ensayo que mide qué queda al retirar la IA» y responded a Harvard en el fondo, no solo por su alcance.\n\n**Sofía Llorca.** Un exordio material excelente, sostenido hasta la conclusión. Pero en el examen cruzado concediste cuatro cosas (no deja de llegarle, el sistema puede elegir, lo de Reading era para casa, Brasil cuenta) que vertebraron el caso de Ágora. Prepara respuestas que concedan el hecho sin conceder el marco. Presentar Reading como «exámenes escritos» sin decir «para casa» te obligó a corregirte. Y evita refutar en la exposición inicial: guarda «¿de quién es esa mano?» para los refutadores o conviértelo en contextualización propia.\n\n**Daniel Mira.** La mejor primera refutación. La lectura completa de la ficha 3263 y la precisión con TALIS (3262) son lo que premio. Dos puntos flojos: a Harvard no le diste respuesta de fondo («tutor a medida» no anula una ganancia medida frente al grupo de control), y «una herramienta beneficiosa no obliga a sacarla de la sala» es un principio general falso (calculadora, apuntes) que Marta desmontó. En la interpelación de Joaquín, el «frente al cinco, sí» era honesto, pero acabó siendo munición del rival.\n\n**Paula Esteve.** Tu interpelación a Íñigo fue la pregunta más rentable del debate, y le diste bien la vuelta a «la pagamos igual». Pero en la refutación cruzada, «lo dijo ella» mezcla «el chat sin guía resta en PNAS» con «lo que usa el 64 % resta», y una jueza de lógica lo nota. También vuelves a dar por sentado el punto de partida (quien nunca usó la IA) sin justificar por qué es el correcto frente al argumento de Marta de que ese grupo se está vaciando.\n\n**Héctor Molina.** Conclusión muy bien construida («su plato / el nuestro») y un buen giro al usar la regla de Ágora contra ellos. Pero «corregido, vuelve al seis, no al siete» ignora los ensayos que concedisteis que suman. Tu pregunta sobre la formación docente en el examen cruzado fue útil.\n\n**Forma.** Equipo muy equilibrado y con una sola voz. Vigilad los segundos de más (Sofía 4:06, Daniel 5:07, Paula 5:05), que no os penalizan pero sí os acercan al aviso.\n\n**Álex Moreno (juez de forma):** Equipo: el cuaderno es la imagen más original del torneo y marcó la final entera. El fallo estructural fue el puente entre «casi dos de cada tres jóvenes usan la IA para estudiar» [3253] y «esa puerta resta» [3251]: nada lo probaba, y Ágora lo atacó. Teníais en vuestro fichero [3254] (casi la mitad de las conversaciones de estudiantes buscaban respuestas directas) y no la usasteis: era justo ese puente. Variad los estribillos. Uno da identidad, pero repetido cinco veces («la página de los tachones») o tres («Esa, sin barandillas, resta») suena leído.\n\nSofía Llorca: exordio material sobresaliente, y «la IA les prestó la nota y se cobró el aprendizaje» se recuerda. Las tres etiquetas (nota prestada, certificar sale caro, la factura) eran muy claras. Evita responder a Clara en la exposición: solo lo anoto como aviso. El examen cruzado fue el punto débil del equipo: cuatro respuestas, cuatro concesiones, y todas acabaron siendo argumentos de Ágora. Concede menos y con marco propio. Por ejemplo, a «¿deja de llegarle?» podías haber contestado: «No, y precisamente por eso es el efecto real de la herramienta», que es lo que Paula encontró después.\n\nDaniel Mira: «tengo una manía: preguntar qué dice exactamente el estudio» suena natural y te da credibilidad. Recuperar [3263] con el «no llegó al siete» fue la mejor refutación individual del debate, y citar literalmente a Íñigo fue certero. El último bloque (25 minutos, 4 y 9 puntos, Harvard, evaluar en persona) amontona cifras: elige una y explica por qué importa. Además, «frente al cinco, sí» le dio una frase a Ágora. Ensaya respuestas a interpelaciones que empiecen por tu conclusión.\n\nPaula Esteve: tu segunda refutación fue la mejor de Método. Juntar las dos concesiones de Ágora («pesamos las dos» y «la del chat») y rematar con «cada votéis lo que votéis confirma…» fue estrategia de primer nivel. En la interpelación de Clara sobre el INE te faltaba la ficha que tendiera el puente: llévala preparada. El marcador final sonó telegráfico. En la refutación cruzada, el «le faltó la otra mitad» es un gran comienzo, y «el chat no se sienta al lado: lo borra», un gran cierre.\n\nHéctor Molina: girar contra Ágora su propia regla de peso fue la mejor idea de la conclusión, y «Votad por los tachones: no» es un final contundente. La parte central repasó cuatro fichas seguidas ([3257], [3258], [3260], [3208]) y perdió ritmo. En una conclusión, elige los dos choques que ganas y déjalos respirar. Fuiste el tercero en sacar el cuaderno, así que podías haberle dado una vuelta nueva en vez de repetirlo.\n\n**Isabel Garrigós (jueza principal):** **Método: lo principal.** Habéis sido el equipo más coherente y habéis ganado el choque del marco gracias a una pregunta excelente de Paula. Perdéis por el alcance del daño. Vuestro caso necesitaba demostrar que el uso del chat que resta, el de PNAS, es el uso mayoritario, y solo teníais el INE, que no dice cómo se usa la IA. Buscad una prueba sobre cómo la usan los alumnos (si para que les resuelva el ejercicio o para que se lo explique). Si no la tenéis, argumentad que basta con que una parte reste un 17 % para superar un +0,09 DT. Además, la frase «la mejor diseñada, en el mejor ensayo, empata» escoge solo el ensayo que os conviene después de conceder Stanford y Brasil. Reformuladla: «la mejor barandilla sobre el chat del propio alumno empata». Y no presentéis la revisión de Microsoft [3260] como una prueba independiente: en matemáticas cita el mismo PNAS.\n\n**Sofía Llorca.** El cuaderno con tachones es un exordio material original y bien elegido; el equipo lo mantuvo hasta la última frase. Tu regla («qué sabe el alumno cuando se apaga la pantalla, y a cuántos llega») ordenó todo vuestro caso. Pero en la exposición inicial respondiste a Clara («¿de quién es esa mano?», «Clara lo ha reconocido»): eso es refutar y te lo anoto como aviso. En el examen cruzado concediste cuatro cosas: que el chat no deja de llegar, que Brasil cuenta, que lo de Reading era para casa y que el sistema puede elegir. Ágora construyó sobre ellas su conclusión, y la última contradice tu propia frase «el sistema no elige: la recibe». Formula la tesis de modo que aguante las preguntas, por ejemplo: «el sistema elige poco de lo que entra».\n\n**Daniel Mira.** Fue una refutación de altísimo nivel. Aceptaste leer PNAS entero y lo usaste en contra de Ágora con [3263], recogiste el «lo segundo» y cubriste todas sus pruebas. Respondiste con honestidad a Joaquín («frente al cinco, sí»), pero esa media frase se la llevó Ágora. Da la respuesta ya con vuestro marco: «el seis es el techo, no un beneficio sobre no usarla». A Harvard le dedicaste una línea («a medida de una asignatura»); merecía una respuesta sobre el resultado. Y cita lo que dice la ficha: «de los que aún no la usan» no está en [3262].\n\n**Paula Esteve.** Has sido la mejor oradora del debate. Tu pregunta a Clara sobre el tutor de PNAS, tu interpelación a Íñigo («lo segundo») y la pregunta a Marta («la del chat») decidieron el marco. Convertir «la pagamos igual» en «es un coste de la herramienta» fue muy hábil, y en la refutación cruzada respondiste al «se supone» de Marta con sus propias palabras. Lo que te faltó fue apoyar el alcance del daño después de conceder que el INE «solo dice que la usan para estudiar»: ahí perdisteis el balance. En forma, varía las fórmulas («por cada seis, cinco», «casi dos de cada tres», «la página de los tachones»). Repetidas tantas veces dejan de sonar a argumento y pasan a sonar a consigna.\n\n**Héctor Molina.** Es una conclusión muy bien construida. Usar contra Ágora su propia regla de tres tiempos fue la mejor idea de vuestro cierre, y recogiste con exactitud las concesiones. Al aplicar el segundo punto de esa regla («lo corregido vuelve al seis») solo hablaste de PNAS; Ágora tenía herramientas corregidas que suman (Stanford, Brasil), y ahí hacía falta un contraste. Al pesar por alcance, da cifras: Brasil son más de 100.000 alumnos, y si el beneficio «llega solo a quien entra en el programa», di frente a cuántos alumnos dañados lo comparas. El cierre «Votad por los tachones: no» es contundente.\n\n**Forma del equipo.** Tenéis una línea muy clara y los cuatro decís lo mismo. Ese es vuestro punto fuerte. Revisad la exposición inicial para que no refute, y en los exámenes cruzados ensayad cómo conceder sin dejarle al rival la frase hecha."
+ },
+ "volver": {
+  "url": "../../../torneo.html",
+  "texto": "Volver al torneo"
+ },
+ "banco": "../../evidencias.html"
+}
